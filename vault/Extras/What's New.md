@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-11-29a: Ask what you see
+> **Ask the class** is for more than the lessons. When you meet Greek you don't get, on a sign, a menu, a page, in church or on TV, ask right then, in writing or on video, before you forget it. Your questions are what the class talks about when it meets. How to do it is in [[12 Student Questions]]. Nothing you did has changed.
+
 > [!tip] 2026-11-27b: Say it, one line at a time
 > The **Say it** step now gives you one line at a time from its English: you hear their line, then say yours. After the scene comes a short pattern with one everyday verb. You see it with each person, then change one thing at a time: who, then not, then what. If the verb ending is off, the app says so and lets you try again. **Show it** is always there. Nothing you did has changed.
 

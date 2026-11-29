@@ -5,6 +5,13 @@ Video questions from Greekquent students, each with the teacher's answer. Tap **
 ```greekquent-questions
 ```
 
+> [!tip]- Ask what you see
+> This is for the Greek you meet outside the lessons: a sign or a menu in Greece, a line in a book, a word in church, something on Greek TV.
+> - Ask it right then, before you forget it: **Class**, then **Ask the class**.
+> - Type it, or tap **Ask on video instead**. To film the thing itself, tap **Use phone camera** and turn the camera around.
+> - No signal? Take a photo or a video with your camera and ask when you are back online.
+> - You don't need an answer on the spot. Your questions are what the class talks about when it meets again, so a summer in Greece comes back as a fall of conversations.
+
 > [!tip]- Ask your own
 > 1. Tap **Class**, then **Ask the class**, then **Ask on video instead**.
 > 2. Record up to **45 seconds**: say the word, then ask your question.

@@ -1,5 +1,5 @@
 {
-"release": "2026-11-27b",
+"release": "2026-11-29a",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -50,11 +50,11 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "209f70f0eec98d061fc2e9b87562899e52ac9ed87232021d79182f38156a0522",
-"size": 757107
+"sha256": "f89557b5861285bd71262907906593ae7ce1706dcca06418b70602cb4fa378b7",
+"size": 757533
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
-"sha256": "735b851bf86e7ea7f262fd5e9f3ca7725f32039b14600b62829b579daa962f6d",
+"sha256": "e400c7f351ee3578d9185f2afb25d71e6577c9e9811eb1c26089caf695599b96",
 "size": 375
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
@@ -62,8 +62,8 @@
 "size": 272119
 },
 ".obsidian/plugins/greekquent-student-layout/styles.css": {
-"sha256": "3f4b454bf251631c0e21e794327baf3743813d203ae4f8933c8f9baf4171ef8b",
-"size": 104666
+"sha256": "339f4e9cbeced7388fa6437366eb41baa94172d111b680818d671d00daf59c40",
+"size": 105324
 },
 ".obsidian/plugins/greekquent-student-layout/verbs.json": {
 "sha256": "00e00b6ade1bfc6dc9bdc85b7daef690e8a4a0e3cbb2b57ae0c9e0596c27767d",
@@ -130,8 +130,8 @@
 "size": 4527
 },
 "Extras/12 Student Questions.md": {
-"sha256": "d55e04a0ba6401db7ea1f97d5edccac93b9e39d0c8e9823017079d4db73addc2",
-"size": 1248
+"sha256": "9bca456472259378603021e245a59a3909f7ac1b51e010bc5d0a38155833b617",
+"size": 1882
 },
 "Extras/13 Focus tips.md": {
 "sha256": "3f290a3fd789d1017ad0b828dbb89ed844c5a15dcbcbb7d34521382834aaa59e",
@@ -162,8 +162,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "1732c1e5e1326d007b5f3bd623643775e48906e1f91d5c9886570404855f271f",
-"size": 67687
+"sha256": "c5d3c3e9444b5bf0236dd1507aa252ec9139ba29d9b698405b3b9daa4abd5e1c",
+"size": 68056
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "b2a5eff8014aad49700f518504d68027fd2179c16a4797b42e8070cfa55f779d",

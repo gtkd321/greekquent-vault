@@ -2,7 +2,10 @@
 
 Back to [[Today]].
 
-> [!tip] 2026-11-29a: Ask what you see
+> [!tip] 2026-12-02a: Green takes one more day
+> A yellow word now turns green after you get it right on **two** different days, not one. After the first you'll see "Once more on another day makes it green." Words that are already green stay green, and you can still tap a color yourself.
+
+> [!tip] 2026-12-02a: Ask what you see
 > **Ask the class** is for more than the lessons. When you meet Greek you don't get, on a sign, a menu, a page, in church or on TV, ask right then, in writing or on video, before you forget it. Your questions are what the class talks about when it meets. How to do it is in [[12 Student Questions]]. Nothing you did has changed.
 
 > [!tip] 2026-11-27b: Say it, one line at a time

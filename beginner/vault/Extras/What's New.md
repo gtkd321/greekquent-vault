@@ -2,6 +2,15 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-05a: Touch a word on a lesson page
+> On a lesson page, touch any Greek word and it says that word. Nothing else on the page has changed.
+
+> [!tip] 2026-12-05a: A line is said once
+> On some phones the Greek voice could say a word or a line twice in a row. That is fixed. Nothing you did has changed.
+
+> [!tip] 2026-12-05a: The story puzzle takes more right answers
+> When you build a line, a place now moves as one piece, so it can go first or last: **Κάτω από το τραπέζι είναι το βιβλίο** and **Το βιβλίο είναι κάτω από το τραπέζι** are both right. And **πάνω** can be left out before στο, στη or στην, because **στο τραπέζι** already says on the table. The puzzle says "Also right" and shows the line.
+
 > [!tip] 2026-12-02a: Green takes one more day
 > A yellow word now turns green after you get it right on **two** different days, not one. After the first you'll see "Once more on another day makes it green." Words that are already green stay green, and you can still tap a color yourself.
 

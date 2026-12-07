@@ -174,7 +174,8 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 > - Read the main scene aloud once a day.
 > - Say today's phrases with their gestures to someone at home.
 > - Spot today's letters on Greek signs, menus, or labels online.
-> - Read and listen: open **Beginners' Greek** to Unit 7 and read the sections listed next (and the alphabet pages). Then open [Beginners' Greek audio](https://library.teachyourself.com/id007706138/Beginners-Greek-Audio) or the free Teach Yourself app and choose **Unit 7 Τι ωραία πολυθρόνα! (likes, colours, furniture): 07.01–07.06 (Vocab Builder, New Words and Expressions 1, Conversation 1) · 0.05 Alphabet 5**. Play each one twice: once reading along in the book, once with the book closed, saying it along.
+> - Read and listen: read your next section of **Beginners' Greek**. The book is read in order, half a unit at a time, and your Today page names the unit and the tracks (**Read the book**). Open [Beginners' Greek audio](https://library.teachyourself.com/id007706138/Beginners-Greek-Audio) or the free Teach Yourself app and play each track twice: once reading along in the book, once with the book closed, saying it along.
+> - The alphabet: read the alphabet pages and play **0.05 Alphabet 5**.
 > - Greek out there (these pages change every week): [Headlines: περίπτερο](https://news.google.com/search?q=%CF%80%CE%B5%CF%81%CE%AF%CF%80%CF%84%CE%B5%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el) · [Watch](https://www.youtube.com/results?search_query=Super%20Easy%20Greek%20shopping) · [Super Easy Greek videos](http://bit.ly/SuperEasyGreekPlaylist2)
 >
 > **Can you do this without the page?** Say two of today's phrases with the gesture, and one true sentence about yourself.

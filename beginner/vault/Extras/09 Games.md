@@ -47,6 +47,15 @@ Links: [[Today]] · [[00 Greekquent Index]] · [[07 Fluent in a Year]]
 > - Levels 2 and 3 show the difference: after Βλέπω the word changes (τον καφέ), after Λείπει it stays (ο καφές). On Android you can say the answer instead of tapping.
 > - 8 of 10 opens the next level. Right on the first try earns φόρα. Missed ones can go to Review.
 
+> [!summary]- Greekquent Τι ψάχνεις; (ο or τον: what are you looking for)
+> [Open Τι ψάχνεις;](obsidian://greekquent?open=lost) (works offline)
+> - A hotel front desk with a shelf of found things, all from the 1,500: ο χάρτης, η τσάντα, το κινητό. One of them is yours.
+> - **Level 1, Ο ή τον;:** a line with a gap. Pick the small word: Ψάχνω **τον** χάρτη, but **Ο** χάρτης είναι εδώ.
+> - **Level 2, Τι ψάχνεις;:** one thing glows. Pick or say the whole line: Ψάχνω τον χάρτη. Θέλω την τσάντα. Δεν βρίσκω το κινητό.
+> - **Level 3, Ποιος ψάχνει ποιον;:** Τον γιατρό ψάχνει η Μαρία. Who is looking for whom? The ending tells you, not the order.
+> - The rule in one line: when something is done to a thing, ο turns into τον and the -ς drops, η turns into την, and το stays. Teachers call it the accusative. Every answer says why.
+> - 8 of 10 opens the next level. Right on the first try earns φόρα. Missed ones can go to Review.
+
 > [!summary]- Greekquent Γιαγιά (find the notebooks, don't get fed)
 > [Open Greekquent Γιαγιά](obsidian://greekquent?open=giagia) (works offline)
 > - One player, made for kids and remote students. Works on iPhone and Android (d-pad or swipe) and with arrow keys on a computer.

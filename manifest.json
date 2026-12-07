@@ -1,5 +1,5 @@
 {
-"release": "2026-12-05a",
+"release": "2026-12-07a",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -37,6 +37,10 @@
 "sha256": "78cb523fcba56bc70c2fa3e3bb4f1ecdd2a74d10427fb5d4763c40e98c5700a5",
 "size": 29459
 },
+".obsidian/plugins/greekquent-student-layout/apps/lost.html": {
+"sha256": "74330c726a45cdd87cdfbffdde84cc629057bb1126ef1e9eb9be5c9bd02d113f",
+"size": 38974
+},
 ".obsidian/plugins/greekquent-student-layout/apps/storylines.html": {
 "sha256": "42ffa2101f55bb285a4919b51afd080485b17d21d71837582253a32e82648e22",
 "size": 270760
@@ -46,11 +50,11 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "75202f0275eb812bdc8586e89af1978a5d67a07eafa1880b4471e26c728420b1",
-"size": 764577
+"sha256": "83a684362e442e6f7c97e4cb5efeef25a8fe85160356b7aea306187d00f3e284",
+"size": 781178
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
-"sha256": "dfe1a0edfefc71cde6f38855d87e609a5cf2313b63a8a3a5415bdf1125888014",
+"sha256": "98c6f3aca78d51288da1b58c7478d1c98c95a0b23c8ccc915df8fe5fbf44d64c",
 "size": 375
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
@@ -58,8 +62,8 @@
 "size": 272119
 },
 ".obsidian/plugins/greekquent-student-layout/styles.css": {
-"sha256": "f22a6f587552bee9f2d4445b8b0e28b89c7af3dfcf06d73c75db7222b19e5d6e",
-"size": 105910
+"sha256": "bb00ceadd7ff6257ad0e3e3a55f0c9ac598f4167230a5013fffd25b9d2c7866e",
+"size": 109430
 },
 ".obsidian/plugins/greekquent-student-layout/verbs.json": {
 "sha256": "00e00b6ade1bfc6dc9bdc85b7daef690e8a4a0e3cbb2b57ae0c9e0596c27767d",
@@ -106,16 +110,16 @@
 "size": 8514
 },
 "Extras/05 Listening and News.md": {
-"sha256": "e5b070537b08aa1d61adf56b6839bcb815c869fcde665dec206f9756850be352",
-"size": 17616
+"sha256": "8d196d915ab69789c2c91894fbab096a920a805c212ff6263f00a32712b09ab2",
+"size": 17312
 },
 "Extras/07 Fluent in a Year.md": {
 "sha256": "a895cdb26afeb7c1dd374b2779b8f886f71ec94370a88c28400e33cb4a5eef84",
 "size": 6751
 },
 "Extras/09 Games.md": {
-"sha256": "84e80bf7e985778c2a1bb64867b469a4c3f797cfbf85420308cc2a6f0828c5d7",
-"size": 7913
+"sha256": "e0d68f0d37e29c111bc9d47716b3b8acfc42b4c1447cc7d55403dc13d639def1",
+"size": 9022
 },
 "Extras/10 Greekquent Groups-student.md": {
 "sha256": "a8add3c67d6ee4045f8e730aea4f6af6265038e1378d68a1a464faa688fe2a70",
@@ -158,8 +162,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "7721e1ba30cae1915ad7bddb690253c78c02e366b5abe258f42b4944e97607da",
-"size": 69895
+"sha256": "e9005ce2837854cd296bd83ee03a253cf201fa2c9e91a6604bcce1c6f7b8f1b9",
+"size": 71590
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "b2a5eff8014aad49700f518504d68027fd2179c16a4797b42e8070cfa55f779d",
@@ -414,88 +418,88 @@
 "size": 5680
 },
 "Scripts/Beginner/L01 What's in your bag-student.md": {
-"sha256": "2eb4beee09cc3f7bbaec81464fe7afdf75ec57559b50ca2aca5410c212caa719",
-"size": 9601
+"sha256": "4120a96aee9a532766f0fa0ab7ce573bf25b0218e281d1ff24357bb5f41c545d",
+"size": 9581
 },
 "Scripts/Beginner/L02 Guest at a Greek home-student.md": {
-"sha256": "6e45f71a332bcc361cf1d6f99429b1676ada9e7fa88ae70700b5a136b4656e49",
-"size": 10536
+"sha256": "3a18b2d327a00b93d55cb918ca5c62aae192465af4d2f6ec1bcc0e65d0bf0ccc",
+"size": 10519
 },
 "Scripts/Beginner/L03 Making plans-student.md": {
-"sha256": "ed113732658ef34f8af0e8a7c6795ae163f06c52f455c0bfc93e46aaf341bd61",
-"size": 10856
+"sha256": "d3f4ab673cb80dc9496818ceefbdc7b2e8f7fa6cd931c12a599d4e7d5f24b14d",
+"size": 10843
 },
 "Scripts/Beginner/L04 Postcards and the cafe-student.md": {
-"sha256": "cefc291a1292d980461220a55a689f4501badf2d986376d1d5ed5afbca470365",
-"size": 11787
+"sha256": "092bab26f016c90777837418048545e667d47884e446369066b6477462000517",
+"size": 11744
 },
 "Scripts/Beginner/L05 Lost items and the shop-student.md": {
-"sha256": "de6fa957eb4ba27813ff855f69143e2da9f7983ce99cc7f06d831c72340bb8de",
-"size": 13358
+"sha256": "b73392238b12466ba1f0e55ba2d47195f6f5fdc9a666f1bcde1faa375ec0c2ba",
+"size": 13322
 },
 "Scripts/Beginner/L06 Coffee plans at the kafeneio-student.md": {
-"sha256": "fc6b9bac406bdee1d3d600aea2435266681d51b4d58a5dfc963794cdaeec8708",
-"size": 11255
+"sha256": "24cdfecaedf5b5d33c55e6fd4452f00f73294098ae2a9569ce9dbd4ee972fa91",
+"size": 11224
 },
 "Scripts/Beginner/L07 Introductions and Christmas-student.md": {
-"sha256": "cd98bae8ac5413e31fa7116a6153dadfcbda2b16bf1fbc93f77174f86b2ee07a",
-"size": 12004
+"sha256": "f3fc704adf8d6e43d7c07635a98f0932740792fdc4966d34310e271c844cdfce",
+"size": 11942
 },
 "Scripts/Beginner/L08 Vasilopita - who has the coin-student.md": {
-"sha256": "5c990abfb0bc8b63fee32651567a93978dcccea36b2d216a0e98319933b96c59",
-"size": 10722
+"sha256": "c1c05ccf4b9405951f4ded040d0d81b31ee363dde4cb6d029210f8bf67afe6eb",
+"size": 10664
 },
 "Scripts/Beginner/L09 My family-student.md": {
-"sha256": "7b4416e069cf6e28d81efc53fde5dc6a350914087b335c2b601539449841b812",
-"size": 12599
+"sha256": "a20d65dede9dacf8c6111c307337a4b1a9588bab9a1dec98f5010c2055df9fed",
+"size": 12497
 },
 "Scripts/Beginner/L10 My day-student.md": {
-"sha256": "d8353b4f36adcfe416ac1d43b2bda4f499d3fb328c326ed5795d5e0d636ceb22",
-"size": 11949
+"sha256": "d67b819f85c6d0a7eb881cad31d2bf8ac6c90d68e003f96fa19e2ed4c3b47b03",
+"size": 11881
 },
 "Scripts/Beginner/L11 Going places-student.md": {
-"sha256": "68f42b74e855fdf85563099011933a6198b50e015f5f171f9642f88cc3b008ec",
-"size": 12230
+"sha256": "79eb00a63d4d63fd3623a98dcb7e428d5d02e869086a717fff45f084e710a2d7",
+"size": 12175
 },
 "Scripts/Beginner/L12 Laiki street market-student.md": {
-"sha256": "4ac302ccbaa7b1d7860451587d6c74a5257760b555931dd864421eb0a71c9b9b",
-"size": 12597
+"sha256": "c6d8afcdc0e55baf3c8d883288cb6bf7ddc76e0f77423971dee3e74b9321db1e",
+"size": 12549
 },
 "Scripts/Beginner/L13 At the taverna-student.md": {
-"sha256": "b4434ef7900afd907d4acd5d34563994e32ad36c96485c563c72fd36d5177ec2",
-"size": 12604
+"sha256": "026a59ab771685c9b904ec72aee2fdbbe5d3deb8fdde773c7de2fbe25f0610b9",
+"size": 12541
 },
 "Scripts/Beginner/L14 Time and days-student.md": {
-"sha256": "32e32dfca5efa40cc0143307c9af8f976cc87be2231b20085953fc91aa9c191c",
-"size": 11650
+"sha256": "4f22d27bf49c3604e5fea01de7761cf224df70757bf83e12e80b915b47c53729",
+"size": 11567
 },
 "Scripts/Beginner/L15 Do you speak Greek-student.md": {
-"sha256": "513dbbf92f4727331bf70720cb109b26837f7e258af8f496c1cfbda9ff93d6c1",
-"size": 13079
+"sha256": "996a8462b2169f890d0594ba7e958089aace145f75cafeaad2ae52924baadfa5",
+"size": 12994
 },
 "Scripts/Beginner/L16 Mid-year review-student.md": {
 "sha256": "dafd5b45bf3ecc63461a4659927ecb65075ae656943853600033be30b77fac68",
 "size": 12925
 },
 "Scripts/Beginner/L17 Weekend plans-student.md": {
-"sha256": "761858f6c72558a830ba63e0b2a1d13162250162d1847adf71def80f130d456f",
-"size": 13167
+"sha256": "4bd98efa1eeffbabd43cad48b4cd0e4269350dd31bbcaff1eec3751ae0ce2c4d",
+"size": 13118
 },
 "Scripts/Beginner/L18 Clean Monday kites and weather-student.md": {
-"sha256": "9fc1820c6e53e799ba73b9143501a742b7aac8b094c303cbec1a14d88499bf58",
-"size": 11642
+"sha256": "c7357556d91998faca2530ab2321437a279a1e33a51ee4a8b21d559c2bd101dd",
+"size": 11534
 },
 "Scripts/Beginner/L19 March 25th and directions-student.md": {
-"sha256": "0570cc988e5df09324887afd18d74f075aa9abc06324ad4889ccb1345f39139b",
-"size": 12791
+"sha256": "c371f86b0d77c2787b69eea30ed84e712cda43f948eb728e629f894065d8f624",
+"size": 12888
 },
 "Scripts/Beginner/L20 My house-student.md": {
-"sha256": "6d7e5e34ddb16d667937a80f0f07c3166f498eb90505b2ba63fff4129e78794b",
-"size": 13223
+"sha256": "678ae39dcf8627ab4749fc5d254d190fe010570535784d59db2f97dbeb9d04d9",
+"size": 13081
 },
 "Scripts/Beginner/L21 Likes and hobbies-student.md": {
-"sha256": "a0c25293d148e10952d50082a38a4ba2f90b79d85495bca4c90abbe0bae90143",
-"size": 12504
+"sha256": "fca2a207eaf7b0dd33f1b745f9a5f86df718d493b9115fe9947f456d35b55f17",
+"size": 12460
 },
 "Scripts/Beginner/L22 Yesterday I wanted-student.md": {
 "sha256": "cccc0c40292eaa9f290b162ff828b339901d14846f4cfe4b9116cbd6de3dd111",

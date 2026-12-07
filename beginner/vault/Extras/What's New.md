@@ -2,6 +2,18 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-07a: A new game, Τι ψάχνεις;
+> A hotel front desk, a shelf of lost things, and one small change: **ο χάρτης** is here, but you look for **τον χάρτη**. Three levels: pick ο or τον, say the whole line, then work out who is looking for whom. It is on the [[09 Games|Games]] page, and on the word cards of the things on the shelf (tap **More**).
+
+> [!tip] 2026-12-07a: The book, in order
+> **Read the book** on Today now goes through Beginners' Greek in order, one half of a unit at a time, starting from where you are. It no longer jumps to the unit that matches the lesson. If you already read ahead, the app has counted the sections it gave you before, and next it fills in the ones it skipped. To fix the list yourself, tap **More** on the card, then **Where I am in the book**, and tick what you have read. Nothing you did has changed.
+
+> [!tip] 2026-12-07a: Can't talk now
+> On a bus, in a library? In **Quiz my words** and **Go deeper**, a question that asks you to speak or to listen now has a small link under it: **Can't talk now** or **Can't listen now**. Tap it and the question becomes a silent one (build the word, or pick the meaning), and stays that way until you close the app. The word is still checked, and nothing is marked wrong for tapping the link.
+
+> [!tip] 2026-12-07a: Drill this verb
+> On the word card of an everyday verb (έχω, θέλω, πάω and about forty more), tap **More**, then **Drill this verb**. You see the verb with each person, then change one thing at a time: who, then not. It is the same short drill that ends the Say it step, now for the verb you choose, and with different words each time you open it.
+
 > [!tip] 2026-12-05a: Touch a word on a lesson page
 > On a lesson page, touch any Greek word and it says that word. Nothing else on the page has changed.
 

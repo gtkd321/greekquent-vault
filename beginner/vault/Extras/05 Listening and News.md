@@ -9,42 +9,42 @@ Two ways the course reaches outside the classroom: the Teach Yourself audio for 
 > The class book is **Beginners' Greek** by Aristarhos Matsukas (Teach Yourself, 2025, ISBN 9781399821438), previously published as Get Started in Greek ([book page](https://us.teachyourself.com/products/beginners-greek)). The audio is free in the **Teach Yourself Library** app ([iPhone/iPad](https://apps.apple.com/us/app/teach-yourself-library/id1143087176) · [Android](https://play.google.com/store/apps/details?id=net.trellisys.papertrell.shelf9ec79a53123947bea89b912e71161bfd)) or streamed on the [Teach Yourself audio page](https://library.teachyourself.com/id007706138/Beginners-Greek-Audio). Files can't be saved to a computer, and there are no links to individual tracks, so every lesson gives one stable link plus a line of text naming the exact track numbers to choose (for example 03.04 Conversation 1).
 >
 > 1. Students install the app once, in week 1, and add the free Beginners' Greek audio.
-> 2. Each lesson note has an **Assign reading and audio** line, and the student page and textbook repeat it: the book sections to read and the tracks to play.
+> 2. Each lesson note has an **Assign reading and audio** line: the section a class is on if it began at Unit 1, and the unit the lesson's topic is in. The student page sends each student to their own next section, named on their Today page.
 > 3. Routine: read the sections in the book, then play each track twice, once reading along and once with the book closed, saying it along (shadowing). About 10 minutes.
 > 4. Next class, a 3-minute "From the homework" box in the warm-up replays one conversation from it, and pairs read it aloud with one detail swapped.
 > 5. Don't copy or re-upload the audio or the book pages. Point students to the book and the app.
 >
-> Track numbers match the web player list: 0.01–0.07 alphabet and pronunciation, then Units 1–10. Units are matched to lessons by topic from the book's contents page (for example Unit 10 Στη λαϊκή αγορά with Lesson 12 Laiki, Unit 8 daily routine with Lessons 10 and 14). Most units are split over two lessons: Vocab Builder to Conversation 1, then the rest. Lessons without a matching unit replay earlier conversations and retell them. To change a lesson, edit `PLAN` in `audio.py`.
+> Track numbers match the web player list: 0.01–0.07 alphabet and pronunciation, then Units 1–10. **The book is read in order**, half a unit a week (Vocab Builder to Conversation 1, then the rest), because each unit builds on the ones before it. A class that starts at Unit 1 finishes Unit 10 at Lesson 21; Lessons 16 and 22 to 26 replay conversations already read. Each student keeps their own place in the app (Today, **Read the book**, then **Where I am in the book** under More), so a student who joins late or misses a week still reads in order. The last column says which unit each lesson's topic is in: use it in class only once the students have read that far. Until 2026-12-07 the reading followed the topic column instead, which sent students to Unit 6 and Unit 7 before Units 2, 4 and 5.
 
 > [!abstract]- Lesson to unit map
-> | Lesson | Assign |
-> |---|---|
-> | [[L01 What's in your bag-student|L01 What's in your bag]] | Unit 1 Γεια σου! Τι κάνεις; (greetings): 01.01–01.03 (Vocab Builder, New Words and Expressions 1, Conversation 1) · 0.01 Alphabet |
-> | [[L02 Guest at a Greek home-student|L02 Guest at a Greek home]] | Unit 6 Καλώς ορίσατε! (welcome, drinks): 06.01–06.06 (Vocab Builder, New Words and Expressions 1, Conversation 1) · 0.02 Alphabet 2 |
-> | [[L03 Making plans-student|L03 Making plans]] | Unit 3 Τι δουλειά κάνεις; (jobs): 03.01–03.04 (Vocab Builder, New Words and Expressions 1, Conversation 1) · 0.03 Alphabet 3 |
-> | [[L04 Postcards and the cafe-student|L04 Postcards and the cafe]] | Unit 3 Τι δουλειά κάνεις; (jobs): 03.05–03.08 (New Words and Expressions 2, Conversation 2, Conversation 3, Listen Again Conversation 2) · 0.04 Alphabet 4 |
-> | [[L05 Lost items and the shop-student|L05 Lost items and the shop]] | Unit 7 Τι ωραία πολυθρόνα! (likes, colours, furniture): 07.01–07.06 (Vocab Builder, New Words and Expressions 1, Conversation 1) · 0.05 Alphabet 5 |
-> | [[L06 Coffee plans at the kafeneio-student|L06 Coffee plans at the kafeneio]] | Unit 6 Καλώς ορίσατε! (welcome, drinks): 06.07–06.09 (New Words and Expressions 2, Conversation 2, Listen Again Conversation 2) · 0.06 Alphabet 6 · 0.07 Pronunciation |
-> | [[L07 Introductions and Christmas-student|L07 Introductions and Christmas]] | Unit 1 Γεια σου! Τι κάνεις; (greetings): 01.04–01.06 (New Words and Expressions 2, Conversation 2, Listen Again Conversation 2) |
-> | [[L08 Vasilopita - who has the coin-student|L08 Vasilopita - who has the coin]] | Unit 5 Μια μεγάλη οικογένεια (family, 11-100): 05.01–05.04 (Vocab Builder, New Words and Expressions 1, Conversation 1) |
-> | [[L09 My family-student|L09 My family]] | Unit 5 Μια μεγάλη οικογένεια (family, 11-100): 05.05–05.11 (New Words and Expressions 2, Conversation 2, Language Discovery, Practice, Listen Again Conversation 2) |
-> | [[L10 My day-student|L10 My day]] | Unit 8 Πώς περνάς την ημέρα σου; (daily routine, time): 08.01–08.05 (Vocab Builder, New Words and Expressions 1, Conversation 1) |
-> | [[L11 Going places-student|L11 Going places]] | Unit 2 Μιλάτε Ελληνικά; (where from, languages): 02.01–02.06 (Vocab Builder, New Words and Expressions 1, Conversation 1) |
-> | [[L12 Laiki street market-student|L12 Laiki street market]] | Unit 10 Στη λαϊκή αγορά (market, prices): 10.01–10.05 (Vocab Builder, New Words and Expressions 1, Conversation 1) |
-> | [[L13 At the taverna-student|L13 At the taverna]] | Unit 10 Στη λαϊκή αγορά (market, prices): 10.06–10.09 (New Words and Expressions 2, Conversation 2, Language Discovery, Practice) |
-> | [[L14 Time and days-student|L14 Time and days]] | Unit 8 Πώς περνάς την ημέρα σου; (daily routine, time): 08.06–08.13 (Language Discovery, New Words and Expressions 2, Conversation 2, Practice) |
-> | [[L15 Do you speak Greek-student|L15 Do you speak Greek]] | Unit 2 Μιλάτε Ελληνικά; (where from, languages): 02.07–02.10 (New Words and Expressions 2, Conversation 2, Listen Again Conversation 2, Conversation 3) |
-> | [[L16 Mid-year review-student|L16 Mid-year review]] | 01.06 Listen Again Conversation 2 · 05.11 Listen Again Conversation 2 · 06.09 Listen Again Conversation 2 (mid-year review: replay three Listen Again tracks) |
-> | [[L17 Weekend plans-student|L17 Weekend plans]] | Unit 9 Έχεις χόμπι; (free time, music, films): 09.01–09.04 (Vocab Builder, New Words and Expressions 1, Conversation 1) |
-> | [[L18 Clean Monday kites and weather-student|L18 Clean Monday kites and weather]] | Unit 7 Τι ωραία πολυθρόνα! (likes, colours, furniture): 07.07–07.11 (New Words and Expressions 2, Conversation 2, Language Discovery, Listen Again Conversation 2, Practice) |
-> | [[L19 March 25th and directions-student|L19 March 25th and directions]] | 02.06 Conversation 1 · 02.08 Conversation 2 (replay Unit 2: where people come from and live, then give directions) |
-> | [[L20 My house-student|L20 My house]] | Unit 4 Μένω σε διαμέρισμα (home, 0-10): 04.01–04.09 (Vocab Builder, New Words and Expressions 1, Conversation 1, Language Discovery, New Words and Expressions 2, Conversation 2, Listen Again Conversation 2) |
-> | [[L21 Likes and hobbies-student|L21 Likes and hobbies]] | Unit 9 Έχεις χόμπι; (free time, music, films): 09.05–09.09 (New Words and Expressions 2, Conversation 2, Practice) |
-> | [[L22 Yesterday I wanted-student|L22 Yesterday I wanted]] | 03.04 Conversation 1 · 03.06 Conversation 2 (replay Unit 3, then retell it in the past with ήθελα and είχα) |
-> | [[L23 Last weekend-student|L23 Last weekend]] | 09.04 Conversation 1 · 09.06 Conversation 2 (replay Unit 9, then retell it as last weekend) |
-> | [[L24 Holy Week-student|L24 Holy Week]] | 06.06 Conversation 1 · 06.08 Conversation 2 (replay Unit 6: welcoming guests, as at an Easter visit) |
-> | [[L25 Christ is risen and the pharmacy-student|L25 Christ is risen and the pharmacy]] | 05.04 Conversation 1 · 05.06 Conversation 2 (replay Unit 5 and shadow it) |
-> | [[L26 Capstone and celebration-student|L26 Capstone and celebration]] | Student's choice: replay a favourite conversation from Units 1-10 and perform it |
+> | Lesson | Read, in order | The lesson's topic in the book |
+> |---|---|---|
+> | [[L01 What's in your bag-student|L01 What's in your bag]] | Unit 1, first half (01.01–01.03) · 0.01 Alphabet | Unit 1 Γεια σου! Τι κάνεις; (greetings) |
+> | [[L02 Guest at a Greek home-student|L02 Guest at a Greek home]] | Unit 1, second half (01.04–01.06) · 0.02 Alphabet 2 | Unit 6 Καλώς ορίσατε! (welcome, drinks) |
+> | [[L03 Making plans-student|L03 Making plans]] | Unit 2, first half (02.01–02.06) · 0.03 Alphabet 3 | Unit 3 Τι δουλειά κάνεις; (jobs) |
+> | [[L04 Postcards and the cafe-student|L04 Postcards and the cafe]] | Unit 2, second half (02.07–02.10) · 0.04 Alphabet 4 | Unit 3 Τι δουλειά κάνεις; (jobs) |
+> | [[L05 Lost items and the shop-student|L05 Lost items and the shop]] | Unit 3, first half (03.01–03.04) · 0.05 Alphabet 5 | Unit 7 Τι ωραία πολυθρόνα! (likes, colours, furniture) |
+> | [[L06 Coffee plans at the kafeneio-student|L06 Coffee plans at the kafeneio]] | Unit 3, second half (03.05–03.08) · 0.06 Alphabet 6 · 0.07 Pronunciation | Unit 6 Καλώς ορίσατε! (welcome, drinks) |
+> | [[L07 Introductions and Christmas-student|L07 Introductions and Christmas]] | Unit 4, first half (04.01–04.05) | Unit 1 Γεια σου! Τι κάνεις; (greetings) |
+> | [[L08 Vasilopita - who has the coin-student|L08 Vasilopita - who has the coin]] | Unit 4, second half (04.06–04.09) | Unit 5 Μια μεγάλη οικογένεια (family, 11-100) |
+> | [[L09 My family-student|L09 My family]] | Unit 5, first half (05.01–05.04) | Unit 5 Μια μεγάλη οικογένεια (family, 11-100) |
+> | [[L10 My day-student|L10 My day]] | Unit 5, second half (05.05–05.11) | Unit 8 Πώς περνάς την ημέρα σου; (daily routine, time) |
+> | [[L11 Going places-student|L11 Going places]] | Unit 6, first half (06.01–06.06) | Unit 2 Μιλάτε Ελληνικά; (where from, languages) |
+> | [[L12 Laiki street market-student|L12 Laiki street market]] | Unit 6, second half (06.07–06.09) | Unit 10 Στη λαϊκή αγορά (market, prices) |
+> | [[L13 At the taverna-student|L13 At the taverna]] | Unit 7, first half (07.01–07.06) | Unit 10 Στη λαϊκή αγορά (market, prices) |
+> | [[L14 Time and days-student|L14 Time and days]] | Unit 7, second half (07.07–07.11) | Unit 8 Πώς περνάς την ημέρα σου; (daily routine, time) |
+> | [[L15 Do you speak Greek-student|L15 Do you speak Greek]] | Unit 8, first half (08.01–08.05) | Unit 2 Μιλάτε Ελληνικά; (where from, languages) |
+> | [[L16 Mid-year review-student|L16 Mid-year review]] | All ten units read by Lesson 21 | Replay: 01.06 Listen Again Conversation 2 · 05.11 Listen Again Conversation 2 · 06.09 Listen Again Conversation 2 (mid-year review: replay three Listen Again tracks) |
+> | [[L17 Weekend plans-student|L17 Weekend plans]] | Unit 8, second half (08.06–08.13) | Unit 9 Έχεις χόμπι; (free time, music, films) |
+> | [[L18 Clean Monday kites and weather-student|L18 Clean Monday kites and weather]] | Unit 9, first half (09.01–09.04) | Unit 7 Τι ωραία πολυθρόνα! (likes, colours, furniture) |
+> | [[L19 March 25th and directions-student|L19 March 25th and directions]] | Unit 9, second half (09.05–09.09) | Replay: 02.06 Conversation 1 · 02.08 Conversation 2 (replay Unit 2: where people come from and live, then give directions) |
+> | [[L20 My house-student|L20 My house]] | Unit 10, first half (10.01–10.05) | Unit 4 Μένω σε διαμέρισμα (home, 0-10) |
+> | [[L21 Likes and hobbies-student|L21 Likes and hobbies]] | Unit 10, second half (10.06–10.09) | Unit 9 Έχεις χόμπι; (free time, music, films) |
+> | [[L22 Yesterday I wanted-student|L22 Yesterday I wanted]] | All ten units read by Lesson 21 | Replay: 03.04 Conversation 1 · 03.06 Conversation 2 (replay Unit 3, then retell it in the past with ήθελα and είχα) |
+> | [[L23 Last weekend-student|L23 Last weekend]] | All ten units read by Lesson 21 | Replay: 09.04 Conversation 1 · 09.06 Conversation 2 (replay Unit 9, then retell it as last weekend) |
+> | [[L24 Holy Week-student|L24 Holy Week]] | All ten units read by Lesson 21 | Replay: 06.06 Conversation 1 · 06.08 Conversation 2 (replay Unit 6: welcoming guests, as at an Easter visit) |
+> | [[L25 Christ is risen and the pharmacy-student|L25 Christ is risen and the pharmacy]] | All ten units read by Lesson 21 | Replay: 05.04 Conversation 1 · 05.06 Conversation 2 (replay Unit 5 and shadow it) |
+> | [[L26 Capstone and celebration-student|L26 Capstone and celebration]] | All ten units read by Lesson 21 | Student's choice: replay a favourite conversation from Units 1-10 and perform it |
 
 > [!note]- Intermediate: Complete Greek (more reading)
 > **Complete Greek** by Aristarhos Matsukas (Teach Yourself, 2019) is the next book after Beginners' Greek: 12 units, A1 to about B1/B2. The book is sold separately; its audio is free in the same Teach Yourself Library app ([Complete Greek audio](https://library.teachyourself.com/id004325540/Complete-Greek-free-resources)).

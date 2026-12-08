@@ -2,6 +2,30 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
+> Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
+
+> [!tip] 2026-12-07b: είναι or ένα?
+> They look alike and mean different things: **είναι** is "is", **ένα** is "a, one". Both word cards now show them side by side. Touch each to hear it.
+
+> [!tip] 2026-12-07b: Letters say their names
+> In **Letters and sounds**, tap a letter and you hear its name: άλφα, βήτα, πι. That is all it says now. The sample words are gone from this step.
+
+> [!tip] 2026-12-07b: Phonetics everywhere
+> How to say a word now shows under the Greek everywhere: in the **Word web**, on buttons and chips (Build a sentence, the choices on a word card), and in pop-ups. One switch turns it all off or on: **More**, then **Options**, then **Phonetics**.
+
+> [!tip] 2026-12-07b: Search: Word card
+> When you search in **Words** and a word comes up, its button now says **Word card** and opens the card. Touching the word does the same. The Word web is one tap away on the card. The **Share** buttons in Ask the class now just say Share: pick your class chat.
+
+> [!tip] 2026-12-07b: The article, in one chart
+> Word number 1, **ο, η, το**, now has a small chart on its card: the three kinds of word, one or many, and the change after a verb (ο φίλος, τον φίλο, οι φίλοι, τους φίλους). Touch any Greek on a word card and it says it.
+
+> [!tip] 2026-12-07b: iPhone: sound with the ringer off
+> On an iPhone the app now asks to play its sound like a video does, so the Greek voice should play with the ring switch set to silent. To keep it quiet, use **More**, then **Greek voice: on (turn off)**, or **Can't listen now**. Android never needed this.
+
+> [!tip] 2026-12-07b: Word card opens the word card
+> In **Words**, when you search and the app translates what you typed, the **Word card** button now opens the word's card. It used to open the word web. Nothing you did has changed.
+
 > [!tip] 2026-12-07a: A new game, Τι ψάχνεις;
 > A hotel front desk, a shelf of lost things, and one small change: **ο χάρτης** is here, but you look for **τον χάρτη**. Three levels: pick ο or τον, say the whole line, then work out who is looking for whom. It is on the [[09 Games|Games]] page, and on the word cards of the things on the shelf (tap **More**).
 

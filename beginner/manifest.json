@@ -1,5 +1,5 @@
 {
-"release": "2026-12-07a",
+"release": "2026-12-07b",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -30,20 +30,20 @@
 "size": 28555
 },
 ".obsidian/plugins/greekquent-student-layout/apps/fridge.html": {
-"sha256": "bbd8d0a1279e2ffe4bb6b78bf095f60eb360a4bf619b67f180c381da71fce062",
-"size": 37965
+"sha256": "b183a3da44852d45ad0048bc8871948874a3711fe164ea63ec79e1fd5c2cfd40",
+"size": 38086
 },
 ".obsidian/plugins/greekquent-student-layout/apps/giagia.html": {
-"sha256": "af6f4befad73c8da343dc7c66d7de84365377dd81cfc59509bc93c1bf8835e68",
-"size": 146759
+"sha256": "8202313ca1951454da2112624e9f171d39e5d81950ce3052cda8e12ae64097fe",
+"size": 146880
 },
 ".obsidian/plugins/greekquent-student-layout/apps/hello.html": {
 "sha256": "78cb523fcba56bc70c2fa3e3bb4f1ecdd2a74d10427fb5d4763c40e98c5700a5",
 "size": 29459
 },
 ".obsidian/plugins/greekquent-student-layout/apps/lost.html": {
-"sha256": "74330c726a45cdd87cdfbffdde84cc629057bb1126ef1e9eb9be5c9bd02d113f",
-"size": 38974
+"sha256": "bcb71100bf951ec3bcdb546d1ebacd200d2f02fb2cf34b128e55e3c4b99b34bd",
+"size": 39095
 },
 ".obsidian/plugins/greekquent-student-layout/apps/storylines.html": {
 "sha256": "42ffa2101f55bb285a4919b51afd080485b17d21d71837582253a32e82648e22",
@@ -54,11 +54,11 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "83a684362e442e6f7c97e4cb5efeef25a8fe85160356b7aea306187d00f3e284",
-"size": 781178
+"sha256": "9018edb494f6dc19157055bff294023b85010548f5f49523be9115cca7b6614d",
+"size": 791129
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
-"sha256": "98c6f3aca78d51288da1b58c7478d1c98c95a0b23c8ccc915df8fe5fbf44d64c",
+"sha256": "4eac3ee9d0061f756ac1f3c39ca5fee6d54ee1e235f94f96664173594cebf0e6",
 "size": 375
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
@@ -66,8 +66,8 @@
 "size": 272119
 },
 ".obsidian/plugins/greekquent-student-layout/styles.css": {
-"sha256": "bb00ceadd7ff6257ad0e3e3a55f0c9ac598f4167230a5013fffd25b9d2c7866e",
-"size": 109430
+"sha256": "bca96f3c20c24e516cde1dbf33108acf1f5eebd8483dfd159d8923075fa7c917",
+"size": 112099
 },
 ".obsidian/plugins/greekquent-student-layout/verbs.json": {
 "sha256": "00e00b6ade1bfc6dc9bdc85b7daef690e8a4a0e3cbb2b57ae0c9e0596c27767d",
@@ -166,8 +166,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "856e36368bfc274271c3d2d0d4a1924a961e483410bd18b06c01315aa9861181",
-"size": 70845
+"sha256": "84811619b32a8a37663fe72c1694aeb6f55177fe72fc5f9d02b1d9510ff3242c",
+"size": 73114
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "b2a5eff8014aad49700f518504d68027fd2179c16a4797b42e8070cfa55f779d",
@@ -826,8 +826,8 @@
 "size": 1273
 },
 "Words/ένας, μία, ένα.md": {
-"sha256": "cf93fcbc29f65735e62df721d84a27c23b0a5f492394bb4255ff381239a240b2",
-"size": 5893
+"sha256": "98d7b3c2efe7350a8c12cceb3a9c57f8faf78dfbdb4d4f9e564b325a4fd036bd",
+"size": 6214
 },
 "Words/ένοχος.md": {
 "sha256": "72acf230cfa69a23b42d6f4b72b12259665d1c7f1ec41e35e22071ec5657ac74",
@@ -2190,8 +2190,8 @@
 "size": 1509
 },
 "Words/είμαι.md": {
-"sha256": "13d5b7e3046ad0414c237f0003b61b7db8b8a56d2fdaedb7ae1b18fda7946199",
-"size": 7048
+"sha256": "7e2ef3e5e2c38b397758c30e6b2926a053493a264efa23744af40f24ef444cac",
+"size": 7369
 },
 "Words/είσοδος.md": {
 "sha256": "21cd17ab5dc4d61273ad4c37c5338f8dbb53341cc6daee0c71050741287cbe27",
@@ -4254,8 +4254,8 @@
 "size": 1189
 },
 "Words/ο, η, το.md": {
-"sha256": "ed8a7c3fff6776a87508fee5435288634cea3ef9621bfe629225d6816edec8c6",
-"size": 7293
+"sha256": "3bed0d175ffd2b5dea255b23aa87159c9898e196f0a595a3810ddd3d0721351b",
+"size": 7914
 },
 "Words/οδηγία.md": {
 "sha256": "594134ef72184b84e388cae2fe23fceb93c8294faba837e87013eecea2e12444",

@@ -1,5 +1,5 @@
 {
-"release": "2026-12-07c",
+"release": "2026-12-07d",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -50,11 +50,11 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "1034cd60b51b728988be55ba4dd8ea55c5d263db7b51089c8db7430eb97bd9c7",
-"size": 791776
+"sha256": "dfafd3cf45c7d533c079906679f81a265010d442dfbd991002bba1888372cebf",
+"size": 792336
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
-"sha256": "f8870ebf4cc7c15bd2c1ac7e2649813e0c25a19d0e90cdb9935b1ebae9a9227d",
+"sha256": "cc36b48d377af27acc237feaabdd15cccbfb533449154a0d45c68b8f8b172215",
 "size": 374
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
@@ -118,8 +118,8 @@
 "size": 6751
 },
 "Extras/09 Games.md": {
-"sha256": "e0d68f0d37e29c111bc9d47716b3b8acfc42b4c1447cc7d55403dc13d639def1",
-"size": 9022
+"sha256": "a5ed1635960c7d1a0373e4f2e3d3c8f534a35600d3219b8613d2f7c4ccb2cb30",
+"size": 9026
 },
 "Extras/10 Greekquent Groups-student.md": {
 "sha256": "a8add3c67d6ee4045f8e730aea4f6af6265038e1378d68a1a464faa688fe2a70",
@@ -162,8 +162,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "ddae0548dae5f1e4a91e385661156b191e449a5b620bb0a601cdac2cb2efe297",
-"size": 74159
+"sha256": "08e3a877aa511616b4c86284f1c632d092e3c93aa24f38c193b588b41921d307",
+"size": 74502
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "b2a5eff8014aad49700f518504d68027fd2179c16a4797b42e8070cfa55f779d",

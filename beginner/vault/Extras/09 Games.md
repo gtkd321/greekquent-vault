@@ -6,7 +6,7 @@ Links: [[Today]] · [[00 Greekquent Index]] · [[07 Fluent in a Year]]
 > [Open Build with your words](obsidian://greekquent?open=build)
 > - Ready-made pieces from your word cards: **θέλω κάτι**, **λίγο νερό**, **στο σπίτι**. Each one is already correct Greek.
 > - Pieces with your red and yellow words come first, with a small color dot. At most one piece has a new word.
-> - Join two or three with και, αλλά, γιατί or μετά, hear it, and save it to My pairs. There is no wrong answer, and building never changes a color.
+> - Join two or three with και, αλλά, γιατί or μετά, hear it, and save it to My sentences. There is no wrong answer, and building never changes a color.
 > - On Today it is the last card on days without a video, once you have a few colored words.
 
 > [!summary]- Greekquent Buzzer (fastest fingers)

@@ -5,6 +5,9 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-07c: Search finds every word
+> Searching in **Words** now looks through all 1,500, even while **Mine** is on. So a word you have not colored yet comes up with its **Tap** button, and you can rate it right there. You can also type a word the way it sounds: **thelo** finds θέλω.
+
 > [!tip] 2026-12-07b: είναι or ένα?
 > They look alike and mean different things: **είναι** is "is", **ένα** is "a, one". Both word cards now show them side by side. Touch each to hear it.
 

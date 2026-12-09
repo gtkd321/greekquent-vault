@@ -5,6 +5,9 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-09c: A different ending each day
+> Today now closes a different way each day: a Greek video on some days, and on the others a game in turn (play the scene, Γιαγιά, the crossword, Τι λέμε;). To see every video, open the ··· on that step.
+
 > [!tip] 2026-12-09b: One Build a sentence
 > There is now one builder, and every button that opens it says **Build a sentence**. From a doing word you pick who, what and how. From any other word, or from Words, you tap ready-made pieces, with that word's pieces first. Writing your own is one tap lower.
 

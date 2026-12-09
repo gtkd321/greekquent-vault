@@ -27,7 +27,7 @@ Five a day. The words are the next most frequent on the list, pulled toward the 
 
 > [!todo]- Mon · day 25 of 300
 > **Today's line:** Μαμά, θα πάω στο χωριό! Με τον Νίκο. — Με αυτόν; Είναι φίλος σου ή...; — Μαμά! Φίλος μου είναι, μόνο φίλος! (Mom, I'm going to the village! With Nikos. — With him? Is he your friend or...? — Mom! He's my friend, just a friend!)
-> - [[να]] **to (verb particle)** (#3): Θέλω να πιώ ένα καφέ. (I want to drink a coffee.)
+> - [[να]] **to (do something)** (#3): Θέλω να πιώ ένα καφέ. (I want to drink a coffee.)
 > - [[είμαι]] **I am** (#4): Ωραία ημέρα, δεν είναι; (It's a beautiful day, isn't it?)
 > - [[θα]] **will (future particle)** (#7): Θα ήθελα να πάει εκεί. (I'd like him to go there.)
 > - [[αυτός]] **he, this** (#9): Δεν έχω χρόνο γι' αυτό. (I've got no time for that.)

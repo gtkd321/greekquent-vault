@@ -173,7 +173,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 
 
 > [!abstract]- Word links
-> [[πάω]] (I go) · [[σε]] (in, at, to) · [[δουλειά|η δουλειά]] (work, job) · [[εκκλησία|η εκκλησία]] (church) · [[θάλασσα|η θάλασσα]] (sea) · [[χωριό|το χωριό]] (village) · [[πάμε]] (let's go) · [[ο, η, το]] (the) · [[φούρνος|ο φούρνος]] (bakery, oven) · [[πού]] (where) · [[θέλω]] (I want) · [[να]] (to (verb particle)) · [[μπορώ]] (I can) · [[ναι]] (yes) · [[δεν]] (not) · [[έχω]] (I have) · [[εσύ]] (you (singular)) · [[μετά]] (after) · [[μαζί]] (together) · [[Κυριακή|η Κυριακή]] (Sunday) · [[γεια]] (hi, bye) · [[σπίτι|το σπίτι]] (house, home) · [[Σάββατο|το Σάββατο]] (Saturday) · [[έρχομαι]] (I come) · [[και]] (and) · [[τι]] (what) · [[ωραία]] (nice(ly), great) · [[σου]] (you, your) · [[καλοκαίρι|το καλοκαίρι]] (summer)
+> [[πάω]] (I go) · [[σε]] (in, at, to) · [[δουλειά|η δουλειά]] (work, job) · [[εκκλησία|η εκκλησία]] (church) · [[θάλασσα|η θάλασσα]] (sea) · [[χωριό|το χωριό]] (village) · [[πάμε]] (let's go) · [[ο, η, το]] (the) · [[φούρνος|ο φούρνος]] (bakery, oven) · [[πού]] (where) · [[θέλω]] (I want) · [[να]] (to (do something)) · [[μπορώ]] (I can) · [[ναι]] (yes) · [[δεν]] (not) · [[έχω]] (I have) · [[εσύ]] (you (singular)) · [[μετά]] (after) · [[μαζί]] (together) · [[Κυριακή|η Κυριακή]] (Sunday) · [[γεια]] (hi, bye) · [[σπίτι|το σπίτι]] (house, home) · [[Σάββατο|το Σάββατο]] (Saturday) · [[έρχομαι]] (I come) · [[και]] (and) · [[τι]] (what) · [[ωραία]] (nice(ly), great) · [[σου]] (you, your) · [[καλοκαίρι|το καλοκαίρι]] (summer)
 
 ---
 ← [[L10 My day-student|L10 My day]] · [[L12 Laiki street market-student|L12 Laiki street market]] →

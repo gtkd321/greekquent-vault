@@ -5,6 +5,12 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-09b: One Build a sentence
+> There is now one builder, and every button that opens it says **Build a sentence**. From a doing word you pick who, what and how. From any other word, or from Words, you tap ready-made pieces, with that word's pieces first. Writing your own is one tap lower.
+
+> [!tip] 2026-12-09b: το or να?
+> English "to" is not το. **το** is "the" (το νερό). **να** is "to" before a doing word (να πάω). Both word cards now show them side by side.
+
 > [!tip] 2026-12-09a: The text game takes fuller answers
 > In the story's text game, a right word now counts inside a fuller answer: **γεια σας** for γεια, **το κλειδί** for κλειδί, **θέλω το κινητό μου** for θέλω. Other right ways to say it count too (καλημέρα, ευχαριστώ πολύ).
 

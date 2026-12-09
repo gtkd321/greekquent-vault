@@ -157,3 +157,12 @@ body.gq-nonav .notice-container { bottom: calc(env(safe-area-inset-bottom) + 12p
 
 .gq-headres { display: flex; gap: 4px; align-items: center; padding: 0 6px; font-size: 13px; flex: none; }
 .gq-headres svg { width: 20px; height: 20px; }
+
+/* One search at the top left of every screen (it drives the Words list). The screen's name gives way to it; the bottom bar already says where you are. */
+#gq-hsearch { flex: 1 1 auto; min-width: 0; height: 38px; padding: 0 14px; border: 1px solid var(--background-modifier-border); border-radius: 999px; background: var(--background-secondary); color: var(--text-normal); font: inherit; font-size: 16px; -webkit-appearance: none; appearance: none; }
+#gq-hsearch::placeholder { color: var(--text-muted); }
+#gq-hsearch:focus { outline: 2px solid var(--interactive-accent); outline-offset: 1px; }
+#gq-hsearch[hidden] { display: none; }
+body.gq-hsearch #gq-title { display: none; }
+body.gq-hsearch .gq-words-head input[type=search] { display: none; }
+body.gq-hsearch .gq-headmore { margin-left: 0; }

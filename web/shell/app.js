@@ -136,6 +136,33 @@ function frame() {
     const v = G.app.workspace.main.view, on = G.plugin && G.plugin.tabFor ? G.plugin.tabFor(v) : '';
     for (const r of G.ribbon) if (r.btn && r.title !== 'More') { if (r.title === on) r.btn.setAttribute('aria-current', 'page'); else r.btn.removeAttribute('aria-current'); }
   };
+  // One search for the whole app, at the top left of every screen. It is the Words search: typing opens Words and filters the list there,
+  // so there is one place that finds a word (English, Greek or the say-it spelling). It appears once Words is unlocked.
+  const hs = createEl('input', { type: 'search', attr: { id: 'gq-hsearch', placeholder: 'Find a word', 'aria-label': 'Find a word: English or Greek', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'search' } });
+  title.after(hs);
+  const inner = () => document.querySelector('#gq-main .gq-words-head input[type=search]');
+  const wordsBtn = () => G.ribbon.find(r => r.title === 'Words');
+  let hsTm = 0, hsRun = 0;
+  const hsGo = async () => {
+    const run = ++hsRun, val = hs.value, r = wordsBtn(); if (!r) return;
+    if (!inner()) { if (!val.trim()) return; if (G.plugin) { G.plugin.wv = G.plugin.wv || null; if (G.plugin.wv) { G.plugin.wv.q = val.trim(); G.plugin.wv.block = 0; } } await r.cb(); for (let k = 0; k < 40 && !inner(); k++) await new Promise(z => setTimeout(z, 50)); }
+    if (run !== hsRun) return;
+    const q = inner(); if (!q) return;
+    if (q.value !== hs.value) { q.value = hs.value; q.dispatchEvent(new Event('input')); }
+    if (document.activeElement !== hs) hs.focus({ preventScroll: true });
+  };
+  hs.addEventListener('input', () => { clearTimeout(hsTm); hsTm = setTimeout(hsGo, 150); });
+  hs.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(hsTm); hsGo().then(() => hs.blur()); } });
+  hs.addEventListener('focus', () => { try { hs.select(); } catch (e) {} });
+  hs.addEventListener('blur', () => { const q = inner(); if (q && q.value === hs.value) q.dispatchEvent(new Event('blur')); });
+  G.hsSync = () => {
+    const r = wordsBtn(), on = !!(r && r.el && !r.el.classList.contains('gq-hide'));
+    document.body.classList.toggle('gq-hsearch', on); hs.hidden = !on;
+    if (!on || document.activeElement === hs) return;
+    const q = inner(), wv = G.plugin && G.plugin.wv;
+    if (q) hs.value = q.value; else if (!(G.plugin && G.plugin.tabFor && G.plugin.tabFor(G.app.workspace.main.view) === 'Words')) { hs.value = ''; if (wv) wv.q = ''; }
+  };
+  const nav0 = G.navSync; G.navSync = () => { nav0(); G.hsSync(); };
   G.navSync();
   $('#gq-sheet-close').onclick = () => G.app.workspace.closeSheet();
   $('#gq-sheet-bg').onclick = () => G.app.workspace.closeSheet();

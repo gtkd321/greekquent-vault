@@ -5,6 +5,9 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-09a: The text game takes fuller answers
+> In the story's text game, a right word now counts inside a fuller answer: **γεια σας** for γεια, **το κλειδί** for κλειδί, **θέλω το κινητό μου** for θέλω. Other right ways to say it count too (καλημέρα, ευχαριστώ πολύ).
+
 > [!tip] 2026-12-07d: One name: Build a sentence
 > "Pairs" is gone as a word. You **build**, and what you save goes to **My sentences**. Ready-made phrases are still **Chunks**. There is one way in, and length decides the points: one or two Greek words earn 1 φόρα, three words or more earn 3. Everything you saved before is still there.
 

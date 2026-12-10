@@ -15,6 +15,7 @@ tags: [greek-student, intermediate]
 ## Scene
 
 - T: **Πες μου λίγα λόγια για σένα: από πού είσαι, τι δουλειά κάνεις;** — Tell me a little about yourself: where are you from, what do you do?
+- T: **Και πώς πάει η δουλειά σου;** — And how is work going?
 - T: **Πώς είναι η οικογένειά σου; Πού μένουν;** — What's your family like? Where do they live?
 - T: **Πώς είναι μια συνηθισμένη μέρα για σένα;** — What's a normal day like for you?
 - T: **Τι σου αρέσει να τρως σε μια ταβέρνα;** — What do you like to eat at a taverna?

@@ -32,3 +32,13 @@ Back to [[00 Greekquent Index]]
 | 24 | Apr 26 | [[L24 Holy Week-student\|Holy Week]] | [[L24 Holy Week-student\|beginner]] | [[K24 Red eggs and candles-student\|Red eggs and candles]] | [[I24 Holy Week day by day-student\|Holy Week, day by day]] | έχω, θέλω | 97% | 32 |
 | 25 | May 3 | [[L25 Christ is risen and the pharmacy-student\|Christ is risen and the pharmacy]] | [[L25 Christ is risen and the pharmacy-student\|beginner]] | [[K25 Teddy goes to the doctor-student\|Teddy goes to the doctor]] | [[I25 Pharmacy visit with real symptoms-student\|Pharmacy visit with real symptoms]] | μπορώ, έχετε; | 96% | 44 |
 | 26 | May 10 | [[L26 Capstone and celebration-student\|Capstone and celebration]] | [[L26 Capstone and celebration-student\|beginner]] | [[K26 The big show-student\|The big show]] | [[I26 Capstone my Greek year-student\|Capstone: my Greek year]] | all | 99% | 60 |
+
+## Check my sentence with a free AI
+
+Wrote a Greek sentence? A free AI chat (ChatGPT, Gemini or Claude) can check it with you. It gives a hint, not the answer, so you fix it yourself. In **Build a sentence**, touch **Check my sentence**: it copies this for you. Or copy it from here, put your sentence in, and paste it in the chat.
+
+```
+You are my Greek tutor. I'm a beginner. Check this Greek sentence: «WRITE YOUR SENTENCE HERE» (I meant: WHAT YOU WANTED TO SAY, IN ENGLISH). Don't correct it for me and don't rewrite it. If it's right, say so in one short line and ask me one follow-up question in simple Greek. If something is wrong, tell me only which word has the problem and give one short hint, then ask me to try again. Give me up to 3 tries; after the third, show the correct sentence. Keep every reply under 3 lines and end each one with a question so we keep going.
+```
+
+Answer its question in Greek. That is more practice.

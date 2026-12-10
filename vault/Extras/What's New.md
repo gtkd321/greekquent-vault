@@ -5,6 +5,10 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-10a
+> - **Check my sentence.** In **Build a sentence**, touch **Check my sentence**, then ChatGPT, Gemini or Claude. A free AI chat checks your Greek. It gives you a hint, not the answer, and lets you try again. The words are copied for you: if the chat box is empty, paste.
+> - **Longer scenes: words with a second meaning.** Some everyday words mean more than one thing. **Κάνει κρύο** is "it's cold", **πώς πάει;** is "how is it going?", and **παίρνω τηλέφωνο** is "I call". The longer scenes from lesson 14 on use them again and again, so they stick.
+
 > [!tip] 2026-12-09e
 > - **Translate a sentence.** Type a whole sentence in the search box, in English or Greek. You get the translation, can hear it, and see which of its words are in the 1,500.
 > - **Topics.** Words that belong together: family, home, food, body, time and more. In Words, touch **Topics**, or type a topic such as "family". A word card shows what the word goes with.

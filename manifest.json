@@ -1,5 +1,5 @@
 {
-"release": "2026-12-10a",
+"release": "2026-12-10b",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -50,11 +50,11 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "b3406972659455992c9fbf1c97de9aa800d916a37640e74babb862b3bb4f3193",
-"size": 813074
+"sha256": "cc51f53e4a20f836295260e60bdfe976cc433a37cf7584cbdd04ecf9beaae586",
+"size": 815948
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
-"sha256": "36c3fea9d9504c53b87389ef5ce9a3b41d8f994edcc20c8fa87a3969ac9acbec",
+"sha256": "7e57cd7d1f1af68ff91b8fcabddae7f11f00cebcda26012e5e047dc41a1c8234",
 "size": 374
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
@@ -62,8 +62,8 @@
 "size": 272119
 },
 ".obsidian/plugins/greekquent-student-layout/styles.css": {
-"sha256": "9b3a635a7220204b3d9cd94dc99a9b6a4934f5a14e8d6e08eb9842c6706840ed",
-"size": 113766
+"sha256": "b14838f6d1d07f5e4b139a84888965b65954524aeda0a356dd7d89b4f1dcbaa2",
+"size": 113973
 },
 ".obsidian/plugins/greekquent-student-layout/verbs.json": {
 "sha256": "00e00b6ade1bfc6dc9bdc85b7daef690e8a4a0e3cbb2b57ae0c9e0596c27767d",
@@ -166,8 +166,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "8ffb5af97c62e646660843f7ff51b09c809153fd63df8fde33a4ed3a45b8b48e",
-"size": 76826
+"sha256": "1e2c2a2fb5ba7936c1acee956f6db2aefb16ab3f59c4503465c943ab1f1eec89",
+"size": 77429
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "270a87b8416f52e2fe5bc2df29fccd7be6b751cacea5a357906f5da98c1c57ba",
@@ -418,8 +418,8 @@
 "size": 9543
 },
 "Scripts/01 Lesson Scripts.md": {
-"sha256": "a6dd87d5dd47dbedb92bf895b6903c47a9d08053e71c01d70588fc764025250b",
-"size": 5680
+"sha256": "f4c629d66f1de687b750283049ea885aada40a7409360180ae5e28a98e27fa21",
+"size": 6619
 },
 "Scripts/Beginner/L01 What's in your bag-student.md": {
 "sha256": "47836f37ccadb721ef50d3c186ec199febe99da233320a8188bde4012b4efd30",
@@ -578,52 +578,52 @@
 "size": 5227
 },
 "Scripts/Intermediate/I14 Booking a doctor's appointment by phone-student.md": {
-"sha256": "e4b9f4bbdf53b9c3c6be002f2a4e70be8abc7f4dfe2badc9a817d2fae0cabcb9",
-"size": 5318
+"sha256": "317d8ca2bb80a6cfe57c20443efa1123e2a0689fba0b88e7b43efd02a270557f",
+"size": 5522
 },
 "Scripts/Intermediate/I15 Talking about learning Greek-student.md": {
-"sha256": "d80bf258defd8bbd0d458b2405da3753ba863d429ce8845cc9ab45cb5bd9d19a",
-"size": 5591
+"sha256": "253a8902d3a36d07045331b344c81f774f7c0fc8b5b3e1c206d24c46d7dc9524",
+"size": 6220
 },
 "Scripts/Intermediate/I16 Mid-year oral check interview and story-student.md": {
-"sha256": "f6ba291351716ebed03ac9ad75819d5cf3856ba202fd79af38531fca2f768268",
-"size": 5450
+"sha256": "260c6d2e17da969031d8a0caed9ce893ce25fcc8ab9d2f31898f1ea89d1b106e",
+"size": 5535
 },
 "Scripts/Intermediate/I17 Summer plans a month in Greece-student.md": {
-"sha256": "435996fa0962fb4c1d4afdb10cf901321ebe2ad8f3be7d7d22b66cb88699785b",
-"size": 5150
+"sha256": "bcddc3ae394e65e3417874ba0402d0103e1a5cbc01cbede46f31995f851ca0f5",
+"size": 5503
 },
 "Scripts/Intermediate/I18 The forecast and Clean Monday customs-student.md": {
-"sha256": "aa23a55583bf8d7cf7fde123160e3766622af04d664c86928c2a5b6887dc69e1",
-"size": 5256
+"sha256": "0947dcaf2b6dab6822dabf0a471211bd3b74b4f14d4958b4fdc282685791acec",
+"size": 5504
 },
 "Scripts/Intermediate/I19 Detailed directions in Athens on a parade day-student.md": {
 "sha256": "81fdd8716df5422b7205c962b7ed4290e556f47f35c17612fb687d37e8cac93e",
 "size": 5381
 },
 "Scripts/Intermediate/I20 Renting a village house for the summer-student.md": {
-"sha256": "889cca320bd7e7402c427ac4919c4b4ba5b81ba92fd0f7b5a55b48a7c6dd26c9",
-"size": 5318
+"sha256": "42cbde0e8c4f5de2b4be9fe5a910e437139bada2d48f199b54773df27af04f69",
+"size": 5656
 },
 "Scripts/Intermediate/I21 Hobbies in depth-student.md": {
-"sha256": "8b5d7b2921f69130b6b1fbb21e5ee9052ef563e290c8baf917d8daeac6f36824",
-"size": 4886
+"sha256": "de55f83dc3d067cbdadf590d4fc3400e49f44773c641cd0eff826a116bb72590",
+"size": 5272
 },
 "Scripts/Intermediate/I22 Childhood summers-student.md": {
-"sha256": "e19dfd2f58010f300517adec51045bdfe2a866cad909052a04445f223ac57449",
-"size": 4989
+"sha256": "2f92bded80f8d7ea18683f934f223a6d86fa0b6a85b5c4ea8f7da7d02d1a5a2d",
+"size": 5333
 },
 "Scripts/Intermediate/I23 A travel story that went wrong-student.md": {
-"sha256": "3286e8cb2412540f9988949a93472bdbca8cc72a406f0be9e90e8828a9d11535",
-"size": 5131
+"sha256": "919517d9d9b2a4670c93552f92668fa17153168642a1dd066d6b7c60bfb42808",
+"size": 5373
 },
 "Scripts/Intermediate/I24 Holy Week day by day-student.md": {
 "sha256": "2c8ca0959dc68310b04fe549a55c5fde63d12aba3c318cd0cb53bd66042222b1",
 "size": 5019
 },
 "Scripts/Intermediate/I25 Pharmacy visit with real symptoms-student.md": {
-"sha256": "d628f7eee4639a448cf3504f3459a049207fbb3f1abb77e9e002f8f641d22304",
-"size": 5573
+"sha256": "41b91c8bef55c86add39af0bcb3c51f47f75156bfee235232000dec91ba839a4",
+"size": 5838
 },
 "Scripts/Intermediate/I26 Capstone my Greek year-student.md": {
 "sha256": "70caec439f46ff552e1e696b970b3ede1d8836bfd25af99378b9970d7ee8ddc3",
@@ -4406,8 +4406,8 @@
 "size": 1108
 },
 "Words/πάω.md": {
-"sha256": "0596ecec4b57971e16c777b980b3fcf671036f776597e94f78d932dd62c22bbc",
-"size": 5899
+"sha256": "271df927d5eb47ca3e5ad44a56b64dac26e89a433c790874272820747a2f69c4",
+"size": 6005
 },
 "Words/πέμπτος.md": {
 "sha256": "e5fbcca629d528e5c5da132d949577d4d9f95ff16b629259bda4080d9d021151",

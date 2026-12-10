@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Two adults meet at church and talk about where their families come from, their jobs, and how they celebrate Christmas.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

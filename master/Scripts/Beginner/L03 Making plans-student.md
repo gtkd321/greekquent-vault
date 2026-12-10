@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 3: Making plans
 
-**Week of** Nov 9 · **This week:** -ώ stressed verb
+**Week of** Nov 9 · **This week:** -ώ stressed verb · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

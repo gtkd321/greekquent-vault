@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults give and follow directions with landmarks and traffic lights, and handle closed streets on Independence Day.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

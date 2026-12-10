@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults show each other photos from a Greek trip, then order coffee the way Greeks actually do.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

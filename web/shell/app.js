@@ -128,6 +128,9 @@ function frame() {
   // Resources (verb tables and other reference pages) stay at the top right on every screen.
   const rs = head.createEl('button', { cls: 'gq-headmore gq-headres', attr: { 'aria-label': 'Resources: verb tables and more' } });
   rs.innerHTML = icon('book');
+  // The alphabet chart, one touch away on every screen.
+  const ab = createEl('button', { cls: 'gq-headmore gq-headabc', text: '\u0391\u03b1', attr: { 'aria-label': 'Alphabet chart' } });
+  rs.before(ab); ab.onclick = () => G.plugin && G.plugin.alphabetPop && G.plugin.alphabetPop();
   rs.onclick = () => G.plugin && G.plugin.resourcesPop && G.plugin.resourcesPop();
   G.navSync = () => {
     let n = 0;

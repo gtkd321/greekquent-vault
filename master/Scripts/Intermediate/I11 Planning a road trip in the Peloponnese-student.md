@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults plan a summer road trip: transportation, stops, where to stay, and what to book.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

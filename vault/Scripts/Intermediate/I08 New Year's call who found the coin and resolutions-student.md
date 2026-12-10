@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults call each other on New Year's Day to swap stories and talk about resolutions with θέλω να.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

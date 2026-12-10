@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 15: Do you speak Greek
 
-**Week of** Feb 22 · **This week:** ξέρω, λέω, μιλάω
+**Week of** Feb 22 · **This week:** ξέρω, λέω, μιλάω · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

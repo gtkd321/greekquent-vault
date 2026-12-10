@@ -5,6 +5,13 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-09e
+> - **Translate a sentence.** Type a whole sentence in the search box, in English or Greek. You get the translation, can hear it, and see which of its words are in the 1,500.
+> - **Topics.** Words that belong together: family, home, food, body, time and more. In Words, touch **Topics**, or type a topic such as "family". A word card shows what the word goes with.
+> - **Levels.** Word cards and lessons now show an exam level (about A1 or A2). Touch it to see all six levels, A1 to C2. The labels are estimates.
+> - **Looked-up words come back.** A word you look up from the 1,500 now joins **Quiz my words**, so it starts to climb from red to green.
+> - **Alphabet chart.** Touch **Αα** at the top of any screen: every letter, how to say its name, and its sound.
+
 > [!tip] 2026-12-09d: Find a word from anywhere
 > In the web app the search box now sits at the top left of every screen. Type English, Greek or how it sounds, and the Words list opens on what you typed.
 

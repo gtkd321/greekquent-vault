@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Two adults meet at a Greek community event and move from names to family and what they have in their lives. They use the polite εσείς form.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

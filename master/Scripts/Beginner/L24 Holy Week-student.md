@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 24: Holy Week
 
-**Week of** Apr 26 · **This week:** Greetings and customs
+**Week of** Apr 26 · **This week:** Greetings and customs · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

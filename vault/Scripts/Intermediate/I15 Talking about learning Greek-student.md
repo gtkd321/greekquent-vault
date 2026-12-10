@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults compare what's hard about Greek and how they practice, and explain a word without using English.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

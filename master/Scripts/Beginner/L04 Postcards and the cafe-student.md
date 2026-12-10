@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 4: Postcards and the cafe
 
-**Week of** Nov 16 · **This week:** Τι…; + το/τον/τη
+**Week of** Nov 16 · **This week:** Τι…; + το/τον/τη · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

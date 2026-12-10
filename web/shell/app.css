@@ -166,3 +166,6 @@ body.gq-nonav .notice-container { bottom: calc(env(safe-area-inset-bottom) + 12p
 body.gq-hsearch #gq-title { display: none; }
 body.gq-hsearch .gq-words-head input[type=search] { display: none; }
 body.gq-hsearch .gq-headmore { margin-left: 0; }
+
+.gq-headabc { font-size: 16px; font-weight: 650; font-family: inherit; }
+.gq-headabc + .gq-headmore { margin-left: 0; }

@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 9: My family
 
-**Week of** Jan 11 · **This week:** plurals: έχουμε/έχετε/έχουν
+**Week of** Jan 11 · **This week:** plurals: έχουμε/έχετε/έχουν · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

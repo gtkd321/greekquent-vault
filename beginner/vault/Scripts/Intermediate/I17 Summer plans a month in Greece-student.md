@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults talk about summer plans, using both futures: θα βοηθάω (will be helping, again and again) and θα δω (will see, once).
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

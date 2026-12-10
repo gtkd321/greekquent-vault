@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 18: Clean Monday kites and weather
 
-**Week of** Mar 15 · **This week:** κάνει κρύο/ζέστη, βρέχει
+**Week of** Mar 15 · **This week:** κάνει κρύο/ζέστη, βρέχει · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

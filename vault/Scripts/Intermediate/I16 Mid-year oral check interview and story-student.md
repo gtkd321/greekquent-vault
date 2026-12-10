@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults do a longer interview (3–4 sentences per answer) and read a short story aloud, then retell it.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

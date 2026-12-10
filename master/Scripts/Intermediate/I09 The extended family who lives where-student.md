@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults talk about extended families spread between Greece and America: cousins, twins, and a 90-year-old grandmother who still cooks.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

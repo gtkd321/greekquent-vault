@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 23: Last weekend
 
-**Week of** Apr 19 · **This week:** common aorist chunks: πήγα, έκανα, είδα, είπα, ήμουν
+**Week of** Apr 19 · **This week:** common aorist chunks: πήγα, έκανα, είδα, είπα, ήμουν · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

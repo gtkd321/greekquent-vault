@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults talk about how they got into their hobbies, their goals, and what they love and hate about them.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

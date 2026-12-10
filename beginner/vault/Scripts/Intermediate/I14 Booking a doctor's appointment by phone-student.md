@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults call a doctor's office to book an appointment, working through times, days, a name, and a phone number.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

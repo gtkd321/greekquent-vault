@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 10: My day
 
-**Week of** Jan 18 · **This week:** κάνω; θέλω να + verb
+**Week of** Jan 18 · **This week:** κάνω; θέλω να + verb · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

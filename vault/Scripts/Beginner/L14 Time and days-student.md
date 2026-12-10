@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 14: Time and days
 
-**Week of** Feb 15 · **This week:** Τι ώρα είναι; days of the week
+**Week of** Feb 15 · **This week:** Τι ώρα είναι; days of the week · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

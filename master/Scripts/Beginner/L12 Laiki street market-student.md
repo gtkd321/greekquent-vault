@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 12: Laiki street market
 
-**Week of** Feb 1 · **This week:** numbers to 100; Πόσο κάνει;
+**Week of** Feb 1 · **This week:** numbers to 100; Πόσο κάνει; · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

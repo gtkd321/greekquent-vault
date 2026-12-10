@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 25: Christ is risen and the pharmacy
 
-**Week of** May 3 · **This week:** πονάει…; Μπορείτε να μου δώσετε…;
+**Week of** May 3 · **This week:** πονάει…; Μπορείτε να μου δώσετε…; · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

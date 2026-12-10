@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 21: Likes and hobbies
 
-**Week of** Apr 5 · **This week:** μου αρέσει / μου αρέσουν
+**Week of** Apr 5 · **This week:** μου αρέσει / μου αρέσουν · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

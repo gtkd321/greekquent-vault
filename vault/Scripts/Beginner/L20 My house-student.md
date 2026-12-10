@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 20: My house
 
-**Week of** Mar 29 · **This week:** adjectives -ος/-η/-ο; colors
+**Week of** Mar 29 · **This week:** adjectives -ος/-η/-ο; colors · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

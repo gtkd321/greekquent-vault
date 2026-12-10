@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** An adult guest arrives for dinner. Practice Greek hospitality: offering, polite refusals, and giving in gracefully.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

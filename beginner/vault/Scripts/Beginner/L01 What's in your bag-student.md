@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 1: What's in your bag
 
-**Week of** Oct 26 · **This week:** έχω (I have)
+**Week of** Oct 26 · **This week:** έχω (I have) · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

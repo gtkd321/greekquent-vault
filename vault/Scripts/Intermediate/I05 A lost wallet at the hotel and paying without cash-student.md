@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults report a lost wallet at a hotel front desk, then run into a cash-only shop.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

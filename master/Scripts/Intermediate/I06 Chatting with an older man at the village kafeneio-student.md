@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults sit with a regular at a village kafeneio. It mixes all four anchor verbs with natural small talk.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

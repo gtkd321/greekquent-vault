@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 8: Vasilopita - who has the coin
 
-**Week of** Jan 4 · **This week:** numbers 1–10; review
+**Week of** Jan 4 · **This week:** numbers 1–10; review · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

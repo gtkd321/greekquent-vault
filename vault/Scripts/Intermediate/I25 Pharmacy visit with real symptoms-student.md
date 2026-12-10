@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults describe symptoms in detail, including when they started, fever, and allergies, then ask about a prescription and an English-speaking doctor.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

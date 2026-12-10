@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 16: Mid-year review
 
-**Week of** Mar 1 · **This week:** —
+**Week of** Mar 1 · **This week:** — · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

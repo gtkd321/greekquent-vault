@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults handle a full taverna visit: no reservation, recommendations, dietary needs, sharing plates, a treat on the house, and paying separately.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults tell a travel story where both pasts work together: "was doing" sets the scene, and "did once" moves the action.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

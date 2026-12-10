@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults phone about a holiday rental and ask about size, condition, view, cooling, and price, using comparatives.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

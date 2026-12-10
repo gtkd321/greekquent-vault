@@ -8,6 +8,8 @@ tags: [greek-student, intermediate]
 
 **Setting:** Adults trade childhood memories using the imperfect for things they used to do.
 
+**Level:** [[15 Levels|A2]]
+
 **Review first:** answer each review prompt in two sentences, with a reason (γιατί…) or a time (χθες, αύριο, κάθε μέρα).
 
 ## Scene

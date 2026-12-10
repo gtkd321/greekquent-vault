@@ -6,7 +6,7 @@ tags: [greek-student]
 ---
 # Lesson 6: Coffee plans at the kafeneio
 
-**Week of** Dec 7 · **This week:** consolidation
+**Week of** Dec 7 · **This week:** consolidation · **Level:** [[15 Levels|A1]]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 

@@ -5,6 +5,9 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-10a
+> - **Greeklish sentences.** Type a sentence the way it sounds, in English letters (thelo na pao spiti). The app reads it as Greek, says it, and shows its words. This part works offline too.
+
 > [!tip] 2026-12-09e
 > - **Translate a sentence.** Type a whole sentence in the search box, in English or Greek. You get the translation, can hear it, and see which of its words are in the 1,500.
 > - **Topics.** Words that belong together: family, home, food, body, time and more. In Words, touch **Topics**, or type a topic such as "family". A word card shows what the word goes with.

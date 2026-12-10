@@ -5,6 +5,10 @@ Back to [[Today]].
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 
+> [!tip] 2026-12-10c
+> - **Show me something new.** Want a change? Touch **Show me something new** under today's steps. You get one different thing to do: a game, a topic, a crossword, a video. Your day stays where you left it.
+> - **Letters take turns.** If you leave a letter set unfinished, a different set opens the next day.
+
 > [!tip] 2026-12-10b
 > - **Greeklish sentences.** Type a sentence the way it sounds, in English letters (thelo na pao spiti). The app reads it as Greek, says it, and shows its words. This part works offline too.
 

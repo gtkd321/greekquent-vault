@@ -57,6 +57,11 @@ Class starts with this, all in Greek. The teacher asks, you answer, then you swa
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Δεν έχω…** | I don't have… | Turn out empty pockets or open empty hands. |

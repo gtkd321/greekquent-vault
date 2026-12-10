@@ -38,6 +38,11 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Η οικογένειά μου είναι από…** | My family is from… | Hug-circle with your arms, then point to the map. |

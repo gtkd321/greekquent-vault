@@ -38,10 +38,15 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Θέλω να πάω στη θάλασσα.** | I want to go to the sea. | Walk your fingers forward, then make waves. |
-| **Μπορούμε να πάμε;** | Can we go? | Circle a hand to include the group, then wave "come on". |
+| **Μπορούμε να πάμε;** | Can we go? | Both hands to your chest ("we"), then wave "come on". |
 | **Πάμε στην εκκλησία.** | We're going to church. / Let's go to church. | Wave "come on", then make the sign of the cross. |
 | **στο χωριό** | to / in the village | Mime shooing chickens, or picking olives. |
 | **στη δουλειά** | at / to work | Mime carrying a briefcase. |

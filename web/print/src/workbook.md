@@ -17,10 +17,15 @@ One page per lesson: the phrases with their gestures, review prompts (cover the 
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
-| **Γεια σας** | Hello (to a group, or polite) | Big wave to the whole room, fingers together and slightly bent. |
-| **Γεια σου** | Hi (to one friend) | Small wave to one person, fingers together. |
+| **Γεια σας** | Hello (to a group, or polite) | Wave with both hands to the whole room (two hands: more than one person), fingers together and slightly bent. |
+| **Γεια σου** | Hi (to one friend) | Small wave with one hand to one person, fingers together. |
 | **Πώς σε λένε;** | What's your name? | Palm-up hand toward the partner, eyebrows up. |
 | **Με λένε…** | My name is… | Hand flat on your own chest. |
 | **Έχω ένα…** | I have a… | Hold the object up close to your body. |
@@ -125,6 +130,11 @@ Extra tiles: δεν · ; · .
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Θέλεις λίγο νερό;** | Would you like a little water? | Offer an imaginary glass with both hands. |
@@ -132,7 +142,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 | **Όχι, ευχαριστώ.** | No, thank you. | Greek "no": tilt the head up with a small click of the tongue, then hand to heart. |
 | **Θέλεις ένα γλυκό;** | Would you like a sweet? | Offer an imaginary spoon of spoon-sweet. |
 | **Έχεις ψωμί;** | Do you have bread? | Mime tearing a piece of bread, eyebrows up. |
-| **Ο Νίκος θέλει τσάι.** | Nikos wants tea. | Point at "Nikos", then mime holding a hot cup and blowing on it. |
+| **Ο Νίκος θέλει τσάι.** | Nikos wants tea. | Point off to the side with one hand (he), then mime holding a hot cup and blowing on it. |
 | **…αλλά…** | …but… | One hand out, then the other hand out on the other side. |
 
 #### Word list: 10 new words to black-mark
@@ -253,6 +263,11 @@ Extra tiles: δεν · ; · . · νερό · τσάι · καφέ · κρασί
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -386,12 +401,17 @@ Extra tiles: δεν · ; · . · σήμερα · σήμερα το βράδυ ·
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Βλέπω τη θάλασσα.** | I see the sea. | Shade your eyes with one hand, then make waves with the other. |
 | **Τι βλέπεις;** | What do you see? | Point to your eyes, then to the partner, palms up. |
 | **Τι κάνεις; – Καλά.** | How are you? – Good. | Palm-up hand toward the partner, then thumbs up for "Καλά". |
-| **Τι θέλετε;** | What would you like? (polite / group) | Waiter pose: pretend to hold a notepad and pen. |
+| **Τι θέλετε;** | What would you like? (polite / group) | Both hands open toward the guests (you, more than one), then a waiter pose with a notepad and pen. |
 | **Ένα νερό, παρακαλώ.** | A water, please. | Hold up one finger, then mime a glass. |
 | **Τίποτα άλλο;** | Anything else? | Tap the imaginary notepad with the pen, eyebrows up. |
 | **Όχι, τίποτα.** | No, nothing. | Greek "no": head tilt up, then both hands sweep flat and apart. |
@@ -521,6 +541,11 @@ Extra tiles: δεν · ; · . · τη θάλασσα · τον ήλιο · έν�
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -669,6 +694,11 @@ Extra tiles: δεν · ; · . · το κινητό μου · τα κλειδιά
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Θέλεις έναν καφέ;** | Do you want a coffee? | Mime a tiny Greek coffee cup, little finger out. |
@@ -808,6 +838,11 @@ Extra tiles: δεν · ; · . · καφέ · τσάι · νερό · κρασί
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -961,6 +996,11 @@ Extra tiles: δεν · ; · .
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Ποιος έχει το φλουρί;** | Who has the coin? | Hold up an imaginary coin and look around the room. |
@@ -1102,13 +1142,18 @@ Extra tiles: δεν · ; · . · ένα · δύο · τρία · τέσσερα
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
-| **Έχουμε δύο παιδιά.** | We have two children. | Circle hand between yourself and a partner ("we"), then show two short heights. |
-| **Έχετε παιδιά;** | Do you have children? | Sweep a hand across the group, then show a child's height. |
+| **Έχουμε δύο παιδιά.** | We have two children. | Both hands to your chest ("we"), then show two short heights. |
+| **Έχετε παιδιά;** | Do you have children? | Both hands toward the people across from you (you, more than one), then show a child's height. |
 | **η γιαγιά μου** | my grandmother | Bend over a pretend cane, hand on your chest. |
 | **ο παππούς μου** | my grandfather | Twirl a pretend moustache, or play with κομπολόι worry beads. |
-| **Θέλουν…** | They want… | Point at two other people, then reach out eagerly. |
+| **Θέλουν…** | They want… | Point off to the side with both hands (they), then reach out eagerly. |
 
 #### Word list: 11 new words to black-mark
 
@@ -1252,6 +1297,11 @@ Extra tiles: δεν · ; · . · η μητέρα · ο πατέρας · ο αδ
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -1410,10 +1460,15 @@ Extra tiles: δεν · ; · . · το πρωί · το μεσημέρι · το 
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Θέλω να πάω στη θάλασσα.** | I want to go to the sea. | Walk your fingers forward, then make waves. |
-| **Μπορούμε να πάμε;** | Can we go? | Circle a hand to include the group, then wave "come on". |
+| **Μπορούμε να πάμε;** | Can we go? | Both hands to your chest ("we"), then wave "come on". |
 | **Πάμε στην εκκλησία.** | We're going to church. / Let's go to church. | Wave "come on", then make the sign of the cross. |
 | **στο χωριό** | to / in the village | Mime shooing chickens, or picking olives. |
 | **στη δουλειά** | at / to work | Mime carrying a briefcase. |
@@ -1565,6 +1620,11 @@ Extra tiles: δεν · ; · . · στο σπίτι · στο σούπερ μάρ
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Πόσο κάνουν;** | How much are they? | Rub thumb and fingers together over the whole pile. |
@@ -1709,6 +1769,11 @@ Extra tiles: δεν · ; · . · ντομάτες · πατάτες · ελιέ�
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -1872,6 +1937,11 @@ Extra tiles: δεν · ; · . · ένα ποτήρι κρασί · νερό · �
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Τι ώρα είναι;** | What time is it? | Tap your wrist, eyebrows up. |
@@ -2009,6 +2079,11 @@ Extra tiles: δεν · ; · . · Δευτέρα · Τρίτη · Τετάρτη 
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -2170,6 +2245,11 @@ Extra tiles: δεν · ; · . · ελληνικά · αγγλικά · ισπα�
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Η οικογένειά μου είναι από…** | My family is from… | Hug-circle with your arms, then point to the map. |
@@ -2307,6 +2387,11 @@ Extra tiles: δεν · ; · . · σήμερα · αύριο στις δέκα ·
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -2461,6 +2546,11 @@ Extra tiles: δεν · ; · . · το Σάββατο · την Κυριακή ·
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Τι καιρό κάνει;** | What's the weather like? | Look up at the sky, palm up. |
@@ -2599,6 +2689,11 @@ Extra tiles: δεν · ; · . · κάνει · κρύο · ζέστη · βρέ�
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -2747,6 +2842,11 @@ Extra tiles: δεν · ; · . · η πλατεία · η εκκλησία · τ�
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Έχω ένα μικρό σπίτι.** | I have a small house. | Make a small roof with your hands. |
@@ -2890,6 +2990,11 @@ Extra tiles: δεν · ; · .
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Μου αρέσει…** | I like… (one thing) | Hand on heart and a big smile. |
@@ -3028,6 +3133,11 @@ Extra tiles: δεν · ; · . · η μουσική · ο καφές · το ψά
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -3195,6 +3305,11 @@ Extra tiles: δεν · ; · . · χθες · χθες το βράδυ · πέρ�
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Τι έκανες το Σαββατοκύριακο;** | What did you do on the weekend? | Thumb over the shoulder, palms up. |
@@ -3356,6 +3471,11 @@ Extra tiles: δεν · ; · . · πήγα · στη θάλασσα · στην �
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Καλή Ανάσταση!** | Blessed Resurrection! (Holy Week greeting) | Hold up an imaginary lit candle. |
@@ -3497,6 +3617,11 @@ Extra tiles: δεν · ; · . · μια λαμπάδα · κόκκινα αυγ�
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|
@@ -3640,6 +3765,11 @@ Extra tiles: δεν · ; · . · το κεφάλι · ο λαιμός · η κο
 ### Today's phrases
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
+
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
 
 | Phrase | Meaning | Gesture |
 |---|---|---|

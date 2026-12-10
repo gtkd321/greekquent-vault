@@ -2,6 +2,10 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-10e
+> - **Say a whole sentence.** Say it now waits while you say a full sentence. Pauses are fine. It stops as soon as it hears the sentence.
+> - **One hand or two.** One hand to yourself is I, to the person across from you is you, off to the side is he or she. Two hands mean more than one: we, you, they.
+
 > [!tip] 2026-12-10d: Five sentences a day
 > - **Fluent in a Year, every week.** The Words step now gives you five short sentences, one new word in each. Each sentence changes one thing from the one before: add something, ask, say not, change who. Hear each one, then say it.
 > - **The cartoon, always one tap away.** On Today, **▶ Watch the cartoon** sits under the day's steps, whatever step you're on.

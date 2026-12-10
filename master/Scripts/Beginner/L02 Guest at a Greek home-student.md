@@ -38,6 +38,11 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Θέλεις λίγο νερό;** | Would you like a little water? | Offer an imaginary glass with both hands. |
@@ -45,7 +50,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 | **Όχι, ευχαριστώ.** | No, thank you. | Greek "no": tilt the head up with a small click of the tongue, then hand to heart. |
 | **Θέλεις ένα γλυκό;** | Would you like a sweet? | Offer an imaginary spoon of spoon-sweet. |
 | **Έχεις ψωμί;** | Do you have bread? | Mime tearing a piece of bread, eyebrows up. |
-| **Ο Νίκος θέλει τσάι.** | Nikos wants tea. | Point at "Nikos", then mime holding a hot cup and blowing on it. |
+| **Ο Νίκος θέλει τσάι.** | Nikos wants tea. | Point off to the side with one hand (he), then mime holding a hot cup and blowing on it. |
 | **…αλλά…** | …but… | One hand out, then the other hand out on the other side. |
 
 > [!todo]- Word list: 10 new words to black-mark

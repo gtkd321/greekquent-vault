@@ -38,13 +38,18 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
-| **Έχουμε δύο παιδιά.** | We have two children. | Circle hand between yourself and a partner ("we"), then show two short heights. |
-| **Έχετε παιδιά;** | Do you have children? | Sweep a hand across the group, then show a child's height. |
+| **Έχουμε δύο παιδιά.** | We have two children. | Both hands to your chest ("we"), then show two short heights. |
+| **Έχετε παιδιά;** | Do you have children? | Both hands toward the people across from you (you, more than one), then show a child's height. |
 | **η γιαγιά μου** | my grandmother | Bend over a pretend cane, hand on your chest. |
 | **ο παππούς μου** | my grandfather | Twirl a pretend moustache, or play with κομπολόι worry beads. |
-| **Θέλουν…** | They want… | Point at two other people, then reach out eagerly. |
+| **Θέλουν…** | They want… | Point off to the side with both hands (they), then reach out eagerly. |
 
 > [!todo]- Word list: 11 new words to black-mark
 > Find these on your [printed word list](https://gtkd321.github.io/frequent/greek/print/words.html) (the number is the word's place on the list) and mark them in black today. At each review, re-mark them red, yellow, or green.

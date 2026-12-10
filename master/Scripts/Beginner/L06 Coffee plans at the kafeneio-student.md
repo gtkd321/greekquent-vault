@@ -38,6 +38,11 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Θέλεις έναν καφέ;** | Do you want a coffee? | Mime a tiny Greek coffee cup, little finger out. |

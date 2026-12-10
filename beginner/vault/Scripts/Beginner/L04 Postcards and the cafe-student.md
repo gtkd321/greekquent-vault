@@ -38,12 +38,17 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
 | **Βλέπω τη θάλασσα.** | I see the sea. | Shade your eyes with one hand, then make waves with the other. |
 | **Τι βλέπεις;** | What do you see? | Point to your eyes, then to the partner, palms up. |
 | **Τι κάνεις; – Καλά.** | How are you? – Good. | Palm-up hand toward the partner, then thumbs up for "Καλά". |
-| **Τι θέλετε;** | What would you like? (polite / group) | Waiter pose: pretend to hold a notepad and pen. |
+| **Τι θέλετε;** | What would you like? (polite / group) | Both hands open toward the guests (you, more than one), then a waiter pose with a notepad and pen. |
 | **Ένα νερό, παρακαλώ.** | A water, please. | Hold up one finger, then mime a glass. |
 | **Τίποτα άλλο;** | Anything else? | Tap the imaginary notepad with the pen, eyebrows up. |
 | **Όχι, τίποτα.** | No, nothing. | Greek "no": head tilt up, then both hands sweep flat and apart. |

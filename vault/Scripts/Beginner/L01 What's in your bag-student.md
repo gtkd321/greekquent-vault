@@ -38,10 +38,15 @@ tags: [greek-student]
 
 Make the gesture every time you say the phrase. It helps the phrase stick.
 
+> [!tip]- Who is it? One hand or two
+> - One hand to yourself: I. Two hands: we.
+> - One hand to the person across from you: you. Two hands: you (more than one, or polite).
+> - One hand off to the side: he, she, it. Two hands: they.
+
 | Phrase | Meaning | Gesture |
 |---|---|---|
-| **Γεια σας** | Hello (to a group, or polite) | Big wave to the whole room, fingers together and slightly bent. |
-| **Γεια σου** | Hi (to one friend) | Small wave to one person, fingers together. |
+| **Γεια σας** | Hello (to a group, or polite) | Wave with both hands to the whole room (two hands: more than one person), fingers together and slightly bent. |
+| **Γεια σου** | Hi (to one friend) | Small wave with one hand to one person, fingers together. |
 | **Πώς σε λένε;** | What's your name? | Palm-up hand toward the partner, eyebrows up. |
 | **Με λένε…** | My name is… | Hand flat on your own chest. |
 | **Έχω ένα…** | I have a… | Hold the object up close to your body. |

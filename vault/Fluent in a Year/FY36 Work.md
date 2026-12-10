@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **work** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Δουλεύω ___ · Το λάδι μας ___ (I work ___ · Our oil ___)
 
 > [!todo]- Mon · day 199 of 300
 > **Today's line:** Το λάδι μας θέλει ένα όνομα. Το ονομάζω «Ελένη». — «Ελένη»; Παιδί μου... — Γιαγιά, κλαις; — Ένα ζευγάρι δάκρυα μόνο. Από χαρά. (Our oil needs a name. I'm naming it "Eleni." — "Eleni"? My child... — Grandma, are you crying? — Just a couple of tears. From joy.)
-> - [[ψεύτικος]] **fake** (#842): Έβγαλε το ψεύτικο δόντι της.
-> - [[όρος|ο όρος]] **term, condition** (#843): Αυτοί είναι οι όροι μου.
-> - [[ζευγάρι|το ζευγάρι]] **couple, pair** (#844): Αυτοί οι δύο δεν είναι ζευγάρι. (These two are not a couple.)
-> - [[ονομάζω]] **I name** (#845): Πως ονομάζεται ο σκύλος σας; (What's your dog's name?)
-> - [[αριστερός]] **left** (#1497): Σήκωσε το αριστερό χέρι.
+> - [[ονομάζω]] **I name** (#845): Το ονομάζω «Ελένη». (I'm naming it "Eleni.") · start
+> - [[ζευγάρι|το ζευγάρι]] **couple, pair** (#844): Ένα ζευγάρι δάκρυα. (A couple of tears.) · describe
+> - [[όρος|ο όρος]] **term, condition** (#843): Με έναν όρο! (On one condition!) · if
+> - [[ψεύτικος]] **fake** (#842): Δεν είναι ψεύτικο. (It's not fake.) · not
+> - [[αριστερός]] **left** (#1497): Στο αριστερό χωράφι. (In the field on the left.) · where
 
 > [!todo]- Tue · day 200 of 300
 > **Today's line:** Δοκίμασε, θεία. Τι νιώθεις; — Η αίσθηση στη μύτη: φρέσκο χορτάρι! — Σαν διακοπές στο στόμα! (Taste it, auntie. What do you feel? — The feeling in my nose: fresh grass! — Like a vacation in your mouth!)
-> - [[χαλαρώνω]] **I relax** (#847): Χαλαρώνω ακούγοντας κλασική μουσική.
-> - [[ήρωας|ο ήρωας]] **hero** (#849): Αυτός είναι ήρωας. (He is a hero.)
-> - [[διακοπές|οι διακοπές]] **vacation, holidays** (#850): Άφησε γένι όσο ήταν στις διακοπές. (He grew a beard while he was on holiday.)
-> - [[αίσθηση|η αίσθηση]] **sense, feeling** (#851): Έχω αίσθηση του χιούμορ.
-> - [[μύτη|η μύτη]] **nose** (#852): Παρακαλώ αναπνεύστε από τη μύτη σας. (Please breathe through your nose.)
+> - [[αίσθηση|η αίσθηση]] **sense, feeling** (#851): Τι αίσθηση! (What a feeling!) · start
+> - [[μύτη|η μύτη]] **nose** (#852): Στη μύτη: φρέσκο χορτάρι! (On the nose: fresh grass!) · describe
+> - [[διακοπές|οι διακοπές]] **vacation, holidays** (#850): Σαν διακοπές! (Like a vacation!) · chunk
+> - [[χαλαρώνω]] **I relax** (#847): Χαλάρωσε! (Relax!) · please
+> - [[ήρωας|ο ήρωας]] **hero** (#849): Είσαι ήρωας! (You're a hero!) · who
 
 > [!todo]- Wed · day 201 of 300
 > **Today's line:** Το λάδι «Ελένη»; Επτά μπουκάλια, παρακαλώ! — Ο πρώτος μας πελάτης! Και είναι δίκαιο: εσείς μου δώσατε το κλειδί! (The "Eleni" oil? Seven bottles, please! — Our first customer! And that's fair: you gave me the key!)
-> - [[δεξιός]] **right** (#1498)
-> - [[σκοτεινός]] **dark** (#853): Ο δρόμος ήταν σκοτεινός.
-> - [[αθώος]] **innocent** (#854): Πες του ότι είμαι αθώα. (Tell him I'm innocent.)
-> - [[δίκαιος]] **fair, just** (#855): Ο Τομ δεν είναι δίκαιος. (Tom isn't fair.)
-> - [[επτά]] **seven** (#856): Είμαι είκοσι επτά ετών. (I'm twenty-seven years old.)
+> - [[επτά]] **seven** (#856): Επτά μπουκάλια, παρακαλώ! (Seven bottles, please!) · start
+> - [[δίκαιος]] **fair, just** (#855): Είναι δίκαιο. (It's fair.) · describe
+> - [[δεξιός]] **right** (#1498): Στο δεξί χέρι. (In your right hand.) · where
+> - [[αθώος]] **innocent** (#854): Είμαι αθώα! (I'm innocent!) · chunk
+> - [[σκοτεινός]] **dark** (#853): Το μπουκάλι είναι σκοτεινό. (The bottle is dark.) · describe
 
 > [!todo]- Thu · day 202 of 300
 > **Today's line:** Από σήμερα, στο εστιατόριο μου μόνο «Ελένη». — Όλο το χωριό το λέει! — Ε, ναι! Είναι η κουβέντα της χρονιάς! (From today on, in my restaurant only "Eleni." — The whole village is talking about it! — Well, yes! It's the talk of the year!)
-> - [[συμβούλιο|το συμβούλιο]] **council** (#857): Επιδοκιμάζουμε την απόφαση του συμβουλίου.
-> - [[κουβέντα|η κουβέντα]] **chat, conversation** (#858): Δεν έβγαλε κουβέντα.
-> - [[εστιατόριο|το εστιατόριο]] **restaurant** (#860): Μου αρέσει αυτό το εστιατόριο. (I love this restaurant.)
-> - [[νότιος]] **southern** (#861): Η πρωτεύουσα βρίσκεται στα νότια. (The capital is in the south.)
-> - [[απαίσιος]] **awful** (#862): Είναι απαίσιο .
+> - [[εστιατόριο|το εστιατόριο]] **restaurant** (#860): Στο εστιατόριό μου μόνο «Ελένη». (In my restaurant, only "Eleni.") · start
+> - [[κουβέντα|η κουβέντα]] **chat, conversation** (#858): Η κουβέντα της χρονιάς! (The talk of the year!) · story
+> - [[συμβούλιο|το συμβούλιο]] **council** (#857): Το συμβούλιο του χωριού. (The village council.) · who
+> - [[νότιος]] **southern** (#861): Το νότιο χωράφι. (The southern field.) · where
+> - [[απαίσιος]] **awful** (#862): Απαίσιος καιρός! (Awful weather!) · chunk
 
 > [!todo]- Fri · day 203 of 300
 > **Today's line:** Μαρία, είναι μια μεγάλη επιτυχία! — Δεν είναι μόνο δική μου. Όλο το χωριό έπαιξε ρόλο. (Maria, it's a big success! — It's not just mine. The whole village played a part.)
-> - [[γέφυρα|η γέφυρα]] **bridge** (#863): Αυτή η γέφυρα είναι πέτρινη. (This bridge is made of stone.)
-> - [[έδαφος|το έδαφος]] **ground, soil** (#864): Κοιμήθηκα στο έδαφος. (I slept on the ground.)
-> - [[λαός|ο λαός]] **people, nation** (#865): Τι θέλει ο λαός;
-> - [[επιτυχία|η επιτυχία]] **success** (#866): Με φθόνησε για την επιτυχία μου. (He envied my success.)
-> - [[ρόλος|ο ρόλος]] **role** (#867): Ο υπολογιστής παίζει σημαντικό ρόλο στη γνώση. (The computer plays an important role in gaining knowledge.)
+> - [[επιτυχία|η επιτυχία]] **success** (#866): Μεγάλη επιτυχία! (A big success!) · start
+> - [[ρόλος|ο ρόλος]] **role** (#867): Όλοι έπαιξαν ρόλο. (Everyone played a part.) · who
+> - [[λαός|ο λαός]] **people, nation** (#865): Ο λαός του χωριού. (The people of the village.) · who
+> - [[έδαφος|το έδαφος]] **ground, soil** (#864): Το έδαφος είναι καλό. (The soil is good.) · describe
+> - [[γέφυρα|η γέφυρα]] **bridge** (#863): Είμαστε μια γέφυρα. (We're a bridge.) · story
 
 > [!todo]- Sat · day 204 of 300
 > **Today's line:** Μαρία... το εισιτήριό μου είναι για την Κυριακή. — Ήδη; Τόσο επείγον; — Η δουλειά, δυστυχώς. (Maria... my ticket is for Sunday. — Already? Is it that urgent? — Work, unfortunately.)
-> - [[αναγνωρίζω]] **I recognize** (#868): Εγώ αναγνωρίζω το λάθος μου.
-> - [[επείγων]] **urgent** (#869): Πες της πως είν' επείγον. (Tell her it's urgent.)
-> - [[ελευθερία|η ελευθερία]] **freedom** (#870): Η ελευθερία είναι άχρηστη αν δεν την ασκείτε. (Freedom is useless unless you use it.)
-> - [[εισιτήριο|το εισιτήριο]] **ticket** (#871): Είχα τρία εισιτήρια. (I had three tickets.)
-> - [[απειλή|η απειλή]] **threat** (#872): Η βροχή είναι απειλή για το πάρτι. (The rain is a threat to the party.)
+> - [[εισιτήριο|το εισιτήριο]] **ticket** (#871): Το εισιτήριό μου είναι για την Κυριακή. (My ticket is for Sunday.) · start
+> - [[επείγων]] **urgent** (#869): Τόσο επείγον; (So urgent?) · ask
+> - [[αναγνωρίζω]] **I recognize** (#868): Σε αναγνωρίζω! (I recognize you!) · new verb
+> - [[ελευθερία|η ελευθερία]] **freedom** (#870): Δουλεύω με ελευθερία. (I work freely.) · describe
+> - [[απειλή|η απειλή]] **threat** (#872): Δεν είναι απειλή! (It's not a threat!) · not
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

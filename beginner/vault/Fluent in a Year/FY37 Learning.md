@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **learning** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Μαθαίνω να ___ (I'm learning to ___)
 
 > [!todo]- Mon · day 205 of 300
 > **Today's line:** Μαρία, μένεις ή γυρίζεις; Δεν είναι καινούριο το θέμα. — Μαμά, η κλήση κόβεται... (Maria, are you staying or coming back? This isn't a new question. — Mom, the call is cutting out...)
-> - [[διάφορος]] **various** (#873): Δεν θα κάνει καμία διάφορα.
-> - [[καινούριος]] **new** (#874): Αύριο είναι μια καινούρια μέρα. (Tomorrow is a new day.)
-> - [[πολίτης|ο πολίτης]] **citizen** (#875): Είσαι Καναδή πολίτης;
-> - [[καταστροφή|η καταστροφή]] **disaster, destruction** (#876): Αυτός ερευνά τα αίτια της καταστροφής.
-> - [[κλήση|η κλήση]] **call; ticket (fine)** (#877): Η κλήση σας προωθείται.
+> - [[καινούριος]] **new** (#874): Δεν είναι καινούριο θέμα. (It's not a new topic.) · start
+> - [[κλήση|η κλήση]] **call; ticket (fine)** (#877): Η κλήση κόβεται. (The call is cutting out.) · story
+> - [[διάφορος]] **various** (#873): Διάφορα πράγματα. (Various things.) · describe
+> - [[πολίτης|ο πολίτης]] **citizen** (#875): Είμαι Αμερικανίδα πολίτης. (I'm an American citizen.) · who
+> - [[καταστροφή|η καταστροφή]] **disaster, destruction** (#876): Δεν είναι καταστροφή! (It's not a disaster!) · not
 
 > [!todo]- Tue · day 206 of 300
 > **Today's line:** Μαρία; Με ακούς; Μένεις; — Εξαρτάται, μαμά... Σε παίρνω αύριο. — Μαρία, το ταξί ήρθε. (Maria? Can you hear me? Are you staying? — It depends, mom... I'll call you tomorrow. — Maria, the taxi is here.)
-> - [[έγκλημα|το έγκλημα]] **crime** (#878): Η αστυνομία ψάχνει για το έγκλημα. (The police are looking into the crime.)
-> - [[εξαρτάται]] **it depends** (#879): Αυτό δεν εξαρτάται από μένα. (This doesn't depend on me.)
-> - [[ταξί|το ταξί]] **taxi** (#880): Ήρθα με ταξί από το σταθμό. (I came by taxi from the station.)
-> - [[καθήκον|το καθήκον]] **duty** (#881): Κάναμε το καθήκον μας, κάντε το δικό σας. (We did our duty, now do yours.)
-> - [[παρουσιάζω]] **I present** (#882): Οι στρατιώτες παρουσιάζονται για υπηρεσία αύριο.
+> - [[εξαρτάται]] **it depends** (#879): Εξαρτάται. (It depends.) · start
+> - [[ταξί|το ταξί]] **taxi** (#880): Το ταξί ήρθε. (The taxi has come.) · story
+> - [[καθήκον|το καθήκον]] **duty** (#881): Είναι το καθήκον μου. (It's my duty.) · whose
+> - [[παρουσιάζω]] **I present** (#882): Μαθαίνω να παρουσιάζω το λάδι. (I'm learning to present the oil.) · want to
+> - [[έγκλημα|το έγκλημα]] **crime** (#878): Δεν είναι έγκλημα! (It's not a crime!) · not
 
 > [!todo]- Wed · day 207 of 300
 > **Today's line:** Κοίτα με. Θα γυρίσω. Μη με ξεχάσεις. — Αποκλείεται να σε ξεχάσω! (Look at me. I'll come back. Don't forget me. — There's no way I'll forget you!)
-> - [[τόπος|ο τόπος]] **place** (#883): Ο τόπος αυτός είναι άγονος.
-> - [[κοιτάζω]] **I look at** (#884): Αυτός σε κοιτάζει. Τον γνωρίζεις; (He's looking at you. Do you know him?)
-> - [[στρατιωτικός]] **military** (#885): Οι Ρωμαίοι ήταν ένα στρατιωτικό έθνος.
-> - [[μετάφραση|η μετάφραση]] **translation** (#886): Η αγαπημένη μου μετάφραση είναι αυτή εδώ. (My favorite translation is this one.)
-> - [[αποκλείεται]] **it's out of the question** (#887): Όχι, αποκλείεται να το συζητάς.
+> - [[κοιτάζω]] **I look at** (#884): Κοίτα με. (Look at me.) · start
+> - [[αποκλείεται]] **it's out of the question** (#887): Αποκλείεται! (No way!) · chunk
+> - [[μετάφραση|η μετάφραση]] **translation** (#886): Χωρίς μετάφραση! (Without translation!) · not
+> - [[τόπος|ο τόπος]] **place** (#883): Αυτός ο τόπος είναι δικός μου. (This place is mine.) · whose
+> - [[στρατιωτικός]] **military** (#885): Στρατιωτική ακρίβεια! (Military precision!) · chunk
 
 > [!todo]- Thu · day 208 of 300
 > **Today's line:** Μαρία! Κιόλας πουλάς στην αγορά; — Ναι! Κάθε Σάββατο. Συναντάω τόσο κόσμο! (Maria! You're already selling at the market? — Yes! Every Saturday. I meet so many people!)
-> - [[κιόλας]] **already, even** (#888): Φεύγετε κιόλας;
-> - [[αγορά|η αγορά]] **market, purchase** (#889): Πότε πήγε στην αγορά ο Τομ; (When did Tom go to the market?)
-> - [[τεστ|το τεστ]] **test** (#890): Δεν πέρασε το τεστ.
-> - [[συναντάω]] **I meet** (#891): Συναντώ πολλούς ανθρώπους.
-> - [[μνήμη|η μνήμη]] **memory** (#892): Έχει γερή μνήμη.
+> - [[αγορά|η αγορά]] **market, purchase** (#889): Πουλάω στην αγορά. (I sell at the market.) · start
+> - [[κιόλας]] **already, even** (#888): Κιόλας; (Already?) · ask
+> - [[συναντάω]] **I meet** (#891): Συναντάω πολύ κόσμο. (I meet a lot of people.) · new verb
+> - [[τεστ|το τεστ]] **test** (#890): Ένα τεστ για το λάδι. (A test for the oil.) · story
+> - [[μνήμη|η μνήμη]] **memory** (#892): Έχεις καλή μνήμη! (You have a good memory!) · describe
 
 > [!todo]- Fri · day 209 of 300
 > **Today's line:** Κυρ Παύλο, αυτό το δέντρο είναι τόσο παλιό! — Διακόσια χρόνια! Και αντέχει, σαν πέτρα. (Mr. Pavlos, this tree is so old! — Two hundred years! And it holds strong, like a rock.)
-> - [[δικαιοσύνη|η δικαιοσύνη]] **justice** (#893): Στόχος μας είναι η δικαιοσύνη. (Our goal is justice.)
-> - [[γωνία|η γωνία]] **corner, angle** (#895): Το μουσείο είναι στη γωνία. (The museum is around the corner.)
-> - [[καριέρα|η καριέρα]] **career** (#896): Λίγα ήταν γνωστά για την καριέρα τους.
-> - [[αντέχω]] **I endure, I can stand** (#897): Δεν αντέχω άλλο!
-> - [[πέτρα|η πέτρα]] **stone** (#898): Το αγόρι πετάει μια πέτρα. (The boy threw a stone.)
+> - [[πέτρα|η πέτρα]] **stone** (#898): Σαν πέτρα. (Like a stone.) · start
+> - [[αντέχω]] **I endure, I can stand** (#897): Αντέχει. (It holds up.) · describe
+> - [[γωνία|η γωνία]] **corner, angle** (#895): Στη γωνία του χωραφιού. (In the corner of the field.) · where
+> - [[καριέρα|η καριέρα]] **career** (#896): Μια νέα καριέρα! (A new career!) · story
+> - [[δικαιοσύνη|η δικαιοσύνη]] **justice** (#893): Με δικαιοσύνη. (Fairly.) · chunk
 
 > [!todo]- Sat · day 210 of 300
 > **Today's line:** Είναι θαύμα! Τόσες ελιές! — Είναι επειδή τα καθαρίζουμε κάθε μήνα. — Είσαι παράδειγμα για όλο το χωριό. (It's a miracle! So many olives! — It's because we clean them every month. — You're an example for the whole village.)
-> - [[ταχύτητα|η ταχύτητα]] **speed** (#899): Το λεωφορείο έχει μικρή ταχύτητα.
-> - [[θαύμα|το θαύμα]] **miracle** (#900): Είσαι παιδί θαύμα;
-> - [[καθαρίζω]] **I clean** (#901): Καθαρίζει κελύφη καβουριών.
-> - [[παράδειγμα|το παράδειγμα]] **example** (#903): Μπορείς να μας δώσεις ένα παράδειγμα; (Can you give us an example?)
-> - [[όριο|το όριο]] **limit** (#904): Αυτό περνάει τα όρια!
+> - [[καθαρίζω]] **I clean** (#901): Μαθαίνω να καθαρίζω τα δέντρα. (I'm learning to prune the trees.) · want to
+> - [[θαύμα|το θαύμα]] **miracle** (#900): Είναι θαύμα! (It's a miracle!) · chunk
+> - [[παράδειγμα|το παράδειγμα]] **example** (#903): Είσαι παράδειγμα. (You're an example.) · who
+> - [[ταχύτητα|η ταχύτητα]] **speed** (#899): Με μεγάλη ταχύτητα! (At high speed!) · describe
+> - [[όριο|το όριο]] **limit** (#904): Δεν έχει όριο! (There's no limit!) · not
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

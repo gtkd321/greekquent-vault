@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **money** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Πόσο κοστίζει ___; · Δεν φτάνουν (How much does ___ cost? · It's not enough)
 
 > [!todo]- Mon · day 259 of 300
 > **Today's line:** Μετράω τα λεφτά για το εργοστάσιο. Δεν φτάνουν. — Η ευτυχία δεν είναι λεφτά, κορίτσι μου. — Το ξέρω. Αλλά τα μπουκάλια θέλουν λεφτά! (I'm counting the money for the factory. It's not enough. — Happiness isn't money, my girl. — I know. But the bottles need money!)
-> - [[ευτυχία|η ευτυχία]] **happiness** (#1158): Ευτυχία είναι να σ'αγαπούν. (To be happy is to be loved.)
-> - [[μετράω]] **I count, I measure** (#1159): Θα μετρήσω μέχρι το τρια.
-> - [[καρκίνος|ο καρκίνος]] **cancer** (#1160): Ο γιατρός μιλάει για τον καρκίνο. (The doctor is talking about cancer.)
-> - [[χωρίζω]] **I separate, I divorce** (#1161): Ο Τομ και η Σάμη αποφάσισαν να χωρίσουν. (Tom and Sami decided to get divorced.)
-> - [[χορεύω]] **I dance** (#1162): Μου αρέσει να χορεύω. (I like to dance.)
+> - [[μετράω]] **I count, I measure** (#1159): Μετράω τα λεφτά. (I'm counting the money.) · start
+> - [[ευτυχία|η ευτυχία]] **happiness** (#1158): Η ευτυχία δεν είναι λεφτά. (Happiness isn't money.) · not
+> - [[χορεύω]] **I dance** (#1162): Χορεύουμε; (Shall we dance?) · ask
+> - [[χωρίζω]] **I separate, I divorce** (#1161): Χωρίζουμε τα λεφτά στα δύο. (We split the money in two.) · new verb
+> - [[καρκίνος|ο καρκίνος]] **cancer** (#1160): Ο παππούς είχε καρκίνο, αλλά είναι καλά. (Grandpa had cancer, but he's fine.) · story
 
 > [!todo]- Tue · day 260 of 300
 > **Today's line:** Πήγαινε στην τράπεζα. Δεν είναι ντροπή να ζητήσεις βοήθεια. — Και τι θα τους πω; — Την ιστορία σου! Με λίγη φαντασία! (Go to the bank. There's no shame in asking for help. — And what will I tell them? — Your story! With a little imagination!)
-> - [[ντροπή|η ντροπή]] **shame** (#1163): Η φτώχεια δεν είναι ντροπή.
-> - [[ρομαντικός]] **romantic** (#1164): Είμαι ρομαντικός;
-> - [[φαντασία|η φαντασία]] **imagination** (#1165): Στερείσαι φαντασίας.
-> - [[πληγή|η πληγή]] **wound** (#1166): Η πληγή στο γόνατό μου κλείνει. (The cut on my knee is healing.)
-> - [[θόρυβος|ο θόρυβος]] **noise** (#1167): Κάναμε πολύ θόρυβο. (We made a lot of noise.)
+> - [[ντροπή|η ντροπή]] **shame** (#1163): Δεν είναι ντροπή. (It's no shame.) · start
+> - [[ρομαντικός]] **romantic** (#1164): Πόσο ρομαντικό! (How romantic!) · chunk
+> - [[φαντασία|η φαντασία]] **imagination** (#1165): Έχεις φαντασία! (You have imagination!) · describe
+> - [[θόρυβος|ο θόρυβος]] **noise** (#1167): Τι θόρυβος! (What a noise!) · chunk
+> - [[πληγή|η πληγή]] **wound** (#1166): Μια μικρή πληγή. (A small wound.) · describe
 
 > [!todo]- Wed · day 261 of 300
 > **Today's line:** Καλημέρα. Για δάνειο; Μια αίτηση, παρακαλώ. — Έξω έχει βροχή, μέσα έχει χαρτιά! (Good morning. For a loan? An application, please. — Outside it's raining, inside it's paperwork!)
-> - [[αίτηση|η αίτηση]] **application** (#1168): Αυτή έκανε αίτηση για βίζα. (She applied for a visa.)
-> - [[πολεμάω]] **I fight** (#1169): Οι Αμαζόνες πολεμούν με πολύχρωμα όπλα.
-> - [[ανάσα|η ανάσα]] **breath** (#1170): Αυτό μου κόβει την ανάσα.
-> - [[αυλή|η αυλή]] **yard** (#1171): Καις ξερά κλαδιά στην αυλή σου; (Do you burn dead leaves in your backyard?)
-> - [[βροχή|η βροχή]] **rain** (#1172): Του αρέσει η βροχή. (He likes the rain.)
+> - [[αίτηση|η αίτηση]] **application** (#1168): Μια αίτηση, παρακαλώ. (An application, please.) · start
+> - [[βροχή|η βροχή]] **rain** (#1172): Έξω έχει βροχή. (It's raining outside.) · where
+> - [[αυλή|η αυλή]] **yard** (#1171): Στην αυλή. (In the yard.) · where
+> - [[ανάσα|η ανάσα]] **breath** (#1170): Πάρε μια ανάσα. (Take a breath.) · please
+> - [[πολεμάω]] **I fight** (#1169): Πολεμάμε για το όνειρο. (We fight for the dream.) · story
 
 > [!todo]- Thu · day 262 of 300
 > **Today's line:** Υπομονή. Και ένα αντίγραφο της ταυτότητας. — Ορίστε. Και ένα μπουκάλι λάδι, για να δοκιμάσετε! (Patience. And a copy of your ID. — Here you go. And a bottle of oil, for you to taste!)
-> - [[συσκευή|η συσκευή]] **device** (#1173): Πώς χρησιμοποιείται αυτή η συσκευή;
-> - [[γύρος|ο γύρος]] **round, tour; gyro** (#1175): Αυτή κάνει τον γύρο του κόσμου ταξιδεύοντας.
-> - [[αντίγραφο|το αντίγραφο]] **copy** (#1176)
-> - [[γυαλιά|τα γυαλιά]] **glasses** (#1177): Έχει γυαλιά ηλίου. (She has sunglasses.)
-> - [[υπομονή|η υπομονή]] **patience** (#1178): Χρειάζεσαι υπομονή.
+> - [[υπομονή|η υπομονή]] **patience** (#1178): Υπομονή! (Patience!) · start
+> - [[αντίγραφο|το αντίγραφο]] **copy** (#1176): Ένα αντίγραφο της ταυτότητας. (A copy of your ID.) · please
+> - [[γυαλιά|τα γυαλιά]] **glasses** (#1177): Πού είναι τα γυαλιά μου; (Where are my glasses?) · ask
+> - [[συσκευή|η συσκευή]] **device** (#1173): Πόσο κοστίζει αυτή η συσκευή; (How much does this device cost?) · ask
+> - [[γύρος|ο γύρος]] **round, tour; gyro** (#1175): Ένας γύρος, παρακαλώ! (A gyro, please!) · please
 
 > [!todo]- Fri · day 263 of 300
 > **Today's line:** Διάβασα το άρθρο για σας! Η παράδοση του χωριού σας είναι συναρπαστική! — Ελάτε να τη δείτε! (I read the article about you! Your village's tradition is fascinating! — Come and see it!)
-> - [[μυρωδιά|η μυρωδιά]] **smell** (#1179): Έχει κακή μυρωδιά.
-> - [[ανυπομονώ]] **I can't wait** (#1180): Ανυπομονώ να τον δω. (I'm looking forward to seeing him.)
-> - [[παράδοση|η παράδοση]] **tradition, delivery** (#1181): Αυτή είναι μια οικογενειακή παράδοση.
-> - [[αναμνήσεις|οι αναμνήσεις]] **memories** (#1183): Έχω μόνο τις συγκεχυμένες αναμνήσεις.
-> - [[συναρπαστικός]] **exciting** (#1184): Το νερό είναι συναρπαστικό.
+> - [[μυρωδιά|η μυρωδιά]] **smell** (#1179): Τι μυρωδιά! (What a smell!) · start
+> - [[παράδοση|η παράδοση]] **tradition, delivery** (#1181): Η παράδοση του χωριού. (The village tradition.) · describe
+> - [[συναρπαστικός]] **exciting** (#1184): Είναι συναρπαστική! (It's fascinating!) · describe
+> - [[ανυπομονώ]] **I can't wait** (#1180): Ανυπομονώ! (I can't wait!) · chunk
+> - [[αναμνήσεις|οι αναμνήσεις]] **memories** (#1183): Ωραίες αναμνήσεις. (Lovely memories.) · describe
 
 > [!todo]- Sat · day 264 of 300
 > **Today's line:** Το δάνειο εγκρίθηκε! Είμαι βέβαιη ότι θα πετύχετε. — Ευχαριστώ! Είναι σαν βραβείο! (The loan is approved! I'm sure you'll succeed. — Thank you! It's like an award!)
-> - [[βραβείο|το βραβείο]] **prize, award** (#1185): Κέρδισα το πρώτο βραβείο. (I won the first prize.)
-> - [[ζήτημα|το ζήτημα]] **issue, matter** (#1186): Δε θέλει να μιλήσω γι' αυτό το ζήτημα. (She doesn't want me to speak about this issue.)
-> - [[βέβαιος]] **certain** (#1187): Δεν είμαι βέβαιος. (I'm not certain.)
-> - [[χρήση|η χρήση]] **use** (#1188): Αυτή η λέξη είναι ακόμα σε χρήση.
-> - [[παντελόνι|το παντελόνι]] **trousers** (#1189): Βάζω το παντελόνι.
+> - [[βέβαιος]] **certain** (#1187): Είμαι βέβαιη. (I'm certain.) · start
+> - [[βραβείο|το βραβείο]] **prize, award** (#1185): Σαν βραβείο! (Like a prize!) · chunk
+> - [[ζήτημα|το ζήτημα]] **issue, matter** (#1186): Κανένα ζήτημα. (No problem at all.) · not
+> - [[χρήση|η χρήση]] **use** (#1188): Για προσωπική χρήση. (For personal use.) · why
+> - [[παντελόνι|το παντελόνι]] **trousers** (#1189): Πόσο κοστίζει το παντελόνι; (How much are the trousers?) · ask
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

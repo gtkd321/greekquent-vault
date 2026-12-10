@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L26 Capstone and celebration-student|L26 Capstone and celebration]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Φέτος έμαθα ___ (This year I learned ___)
 
 > [!todo]- Mon · day 157 of 300
 > **Today's line:** Μαρία; Εγώ είμαι, από το μάθημα! — Κυρία Ελένη;! Εσείς είστε η εγγονή; — Ναι! Η γιαγιά μου με έλεγε Ελένη, σαν εκείνη. Τι διαφορά κάνει ένα όνομα! (Maria? It's me, from class! — Mrs. Eleni?! You're the granddaughter? — Yes! My grandmother named me Eleni, like her. What a difference a name makes!)
-> - [[μάθημα|το μάθημα]] **lesson, class** (#724): Το πρώτο μάθημα είναι εύκολο. (The first lesson is easy.)
-> - [[φέτος]] **this year** (#1358): Δε λέει φέτος να χιονίζει.
-> - [[διαφορά|η διαφορά]] **difference** (#640): Δεν έχει καμία διαφορά όποιο και να διαλέξεις. (It won't make any difference whichever you choose.)
-> - [[διαφορετικά]] **differently, otherwise** (#641): Έχουν διαφορετικά επώνυμα;
-> - [[χορός|ο χορός]] **dance** (#642): Με ποιον πήγες στον χορό; (Who did you go to the dance with?)
+> - [[φέτος]] **this year** (#1358): Φέτος έμαθα ελληνικά. (This year I learned Greek.) · start
+> - [[μάθημα|το μάθημα]] **lesson, class** (#724): Από το μάθημα! (From class!) · where
+> - [[διαφορά|η διαφορά]] **difference** (#640): Τι διαφορά! (What a difference!) · chunk
+> - [[διαφορετικά]] **differently, otherwise** (#641): Τώρα μιλάω διαφορετικά. (Now I speak differently.) · change
+> - [[χορός|ο χορός]] **dance** (#642): Φέτος έμαθα και χορό. (This year I also learned to dance.) · add
 
 > [!todo]- Tue · day 158 of 300
 > **Today's line:** Πώς είναι η γιαγιά σας; — Είναι καλά. Είναι πολύ ευγενική και θέλει να σε δει. — Και το δέντρο της την περιμένει εδώ! (How is your grandmother? — She's well. She's very kind and wants to see you. — And her tree is waiting for her here!)
-> - [[γραμματική|η γραμματική]] **grammar** (#1463): Η γραμματική είναι πολύ σημαντική. (Grammar is very important.)
-> - [[δέντρο|το δέντρο]] **tree** (#643): Πότισε ένα δέντρο. (She watered a tree.)
-> - [[ευγενικός]] **polite, kind** (#644): Αυτός είναι ευγενικός μαζί μου. (He is polite to me.)
-> - [[στρατιώτης|ο στρατιώτης]] **soldier** (#646): Δεν είναι στρατιώτης.
-> - [[μπαίνω]] **I enter** (#647): Φοβάμαι να μπω μέσα εκεί. (I'm afraid to go in there.)
+> - [[γραμματική|η γραμματική]] **grammar** (#1463): Έμαθα γραμματική. (I learned grammar.) · start
+> - [[ευγενικός]] **polite, kind** (#644): Είναι πολύ ευγενική. (She's very kind.) · describe
+> - [[δέντρο|το δέντρο]] **tree** (#643): Το δέντρο την περιμένει. (The tree is waiting for her.) · story
+> - [[μπαίνω]] **I enter** (#647): Μπες μέσα! (Come in!) · please
+> - [[στρατιώτης|ο στρατιώτης]] **soldier** (#646): Ο παππούς ήταν στρατιώτης. (Grandpa was a soldier.) · who
 
 > [!todo]- Wed · day 159 of 300
 > **Today's line:** Κοίτα στον υπολογιστή, μια εικόνα: το τρίτο τετράδιο! — Η συνταγή για το λάδι! (Look at the computer, a picture: the third notebook! — The recipe for the oil!)
-> - [[ελέγχω]] **I check, I control** (#648): Ελέγχω τα email μου.
-> - [[ρήμα|το ρήμα]] **verb** (#1464): Μπορείς να κλίνεις αυτό το ρήμα;
-> - [[υπολογιστής|ο υπολογιστής]] **computer** (#649): Αυτή αγοράζει τον υπολογιστή. (She is buying the computer.)
-> - [[εικόνα|η εικόνα]] **picture, image** (#650): Είναι η εικόνα μου; (Is this my picture?)
-> - [[μαγαζί|το μαγαζί]] **shop** (#652): Τη συνάντησα στο μαγαζί τυχαία. (I met her in the store by accident.)
+> - [[ρήμα|το ρήμα]] **verb** (#1464): Έμαθα πολλά ρήματα. (I learned a lot of verbs.) · start
+> - [[υπολογιστής|ο υπολογιστής]] **computer** (#649): Κοίτα στον υπολογιστή. (Look at the computer.) · where
+> - [[εικόνα|η εικόνα]] **picture, image** (#650): Μια εικόνα! (A picture!) · story
+> - [[ελέγχω]] **I check, I control** (#648): Ελέγχω τα γράμματα. (I'm checking the letters.) · new verb
+> - [[μαγαζί|το μαγαζί]] **shop** (#652): Το μαγαζί είναι κλειστό. (The shop is closed.) · describe
 
 > [!todo]- Thu · day 160 of 300
 > **Today's line:** Και μια έκπληξη: τον Ιούλιο ερχόμαστε! — Τότε θα ανοίξω το σπίτι για εσάς! (And a surprise: in July we're coming! — Then I'll open the house for you!)
-> - [[λιγάκι]] **a little bit** (#653): Είναι λιγάκι ζηλιάρης. (He's a bit jealous.)
-> - [[ουσιαστικό|το ουσιαστικό]] **noun** (#1465): Η λέξη «επίρρημα» είναι ουσιαστικό.
-> - [[έκπληξη|η έκπληξη]] **surprise** (#655): Αυτό είναι έκπληξη.
-> - [[δημιουργώ]] **I create** (#656): Το πάθος δημιουργεί πόνο.
-> - [[ανοίγω]] **I open** (#657): Η πόρτα δεν ήθελε να ανοίξει. (The door would not open.)
+> - [[ουσιαστικό|το ουσιαστικό]] **noun** (#1465): Έμαθα και ουσιαστικά. (I learned nouns too.) · start
+> - [[λιγάκι]] **a little bit** (#653): Λιγάκι! (A little bit!) · answer
+> - [[έκπληξη|η έκπληξη]] **surprise** (#655): Μια έκπληξη! (A surprise!) · story
+> - [[ανοίγω]] **I open** (#657): Θα ανοίξω το σπίτι. (I'll open up the house.) · when
+> - [[δημιουργώ]] **I create** (#656): Δημιουργώ κάτι καινούργιο. (I'm creating something new.) · new verb
 
 > [!todo]- Fri · day 161 of 300
 > **Today's line:** Πώς θα έρθετε στο χωριό; — Το αεροπλάνο, μετά ο σταθμός, μετά ταξί. — Σαν βασιλιάς! (How will you get to the village? — The plane, then the station, then a taxi. — Like royalty!)
-> - [[δικαστήριο|το δικαστήριο]] **court** (#658): Θα σε δω στο δικαστήριο. (I'll see you in court.)
-> - [[σταθμός|ο σταθμός]] **station** (#660): Αυτή τον είδε στο σταθμό. (She saw him at the station.)
-> - [[επίθετο|το επίθετο]] **adjective; surname** (#1466)
-> - [[βασιλιάς|ο βασιλιάς]] **king** (#661): Μην μιλάς έτσι για τον βασιλιά. (Don't talk like that about the king.)
-> - [[πλούσιος]] **rich** (#662): Είστε πολύ πλούσιος. (You are very rich.)
+> - [[επίθετο|το επίθετο]] **adjective; surname** (#1466): Έμαθα επίθετα: πλούσιος, φτωχός... (I learned adjectives: rich, poor...) · start
+> - [[πλούσιος]] **rich** (#662): Δεν είμαι πλούσια. (I'm not rich.) · not
+> - [[σταθμός|ο σταθμός]] **station** (#660): Μετά ο σταθμός. (Then the station.) · when
+> - [[βασιλιάς|ο βασιλιάς]] **king** (#661): Σαν βασιλιάς! (Like a king!) · chunk
+> - [[δικαστήριο|το δικαστήριο]] **court** (#658): Όχι δικαστήριο, μόνο συζήτηση. (No court, just a conversation.) · not
 
 > [!todo]- Sat · day 162 of 300
 > **Today's line:** Η κράτηση για το ταξί είναι έτοιμη! — Ευχαριστώ! Και η προφορά σου, Μαρία... τέλεια! — Είχα καλή δασκάλα! (The taxi booking is ready! — Thank you! And your pronunciation, Maria... perfect! — I had a good teacher!)
-> - [[εφημερίδα|η εφημερίδα]] **newspaper** (#663): Έριξα μια ματιά στην εφημερίδα. (I took a look at the newspaper.)
-> - [[κράτηση|η κράτηση]] **reservation** (#665): Έχω κάνει κράτηση για δύο. (I have a reservation for two.)
-> - [[έργο|το έργο]] **work, project, film** (#666): Το έργο δε τελείωσε εγκαίρως.
-> - [[προφορά|η προφορά]] **pronunciation, accent** (#1467): Είναι δύσκολη η γαλλική προφορά;
-> - [[δευτερόλεπτο|το δευτερόλεπτο]] **second (time)** (#667): Δώσε μας ένα δευτερόλεπτο. (Give us a second.)
+> - [[προφορά|η προφορά]] **pronunciation, accent** (#1467): Η προφορά σου είναι τέλεια! (Your accent is perfect!) · start
+> - [[κράτηση|η κράτηση]] **reservation** (#665): Η κράτηση είναι έτοιμη. (The reservation is ready.) · story
+> - [[δευτερόλεπτο|το δευτερόλεπτο]] **second (time)** (#667): Ένα δευτερόλεπτο! (One second!) · chunk
+> - [[εφημερίδα|η εφημερίδα]] **newspaper** (#663): Διαβάζω εφημερίδα στα ελληνικά. (I read the newspaper in Greek.) · add
+> - [[έργο|το έργο]] **work, project, film** (#666): Ένα ελληνικό έργο. (A Greek film.) · swap
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

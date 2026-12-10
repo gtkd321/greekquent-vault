@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L06 Coffee plans at the kafeneio-student|L06 Coffee plans at the kafeneio]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Τι θα πάρεις; · Θα πάρω ___ (What will you have? · I'll have ___)
 
 > [!todo]- Mon · day 37 of 300
 > **Today's line:** Τι θα πάρετε, κύριε; — Δύο καφέδες, παρακαλώ. Και οι δύο για μένα! — Δύο; Εγώ ποτέ δεν πίνω τόσο καφέ! (What will you have, sir? — Two coffees, please. Both for me! — Two? I never drink that much coffee!)
-> - [[κανένας]] **nobody, no one** (#61): Δεν το είπα σε κανέναν. (I didn't tell anyone.)
-> - [[της]] **her, hers** (#62): Έχω κάτι να της πω. (I have something to tell her.)
-> - [[κύριος|ο κύριος]] **Mr., sir, gentleman** (#64): Καλωσήρθατε, κυρίες και κύριοι! (Welcome, ladies and gentlemen!)
-> - [[τόσο]] **so (much)** (#67): Μακάρι να ήταν τόσο απλό. (If only it were that simple.)
-> - [[ποτέ]] **never** (#69): Δεν έπαψα ποτέ να σε αγαπώ. (I never stopped loving you.)
+> - [[κύριος|ο κύριος]] **Mr., sir, gentleman** (#64): Τι θα πάρετε, κύριε; (What will you have, sir?) · start
+> - [[της]] **her, hers** (#62): Και ο καφές της; (And her coffee?) · whose
+> - [[τόσο]] **so (much)** (#67): Δύο καφέδες; Τόσο πολύ; (Two coffees? That much?) · ask
+> - [[ποτέ]] **never** (#69): Εγώ ποτέ δεν πίνω δύο. (I never drink two.) · not
+> - [[κανένας]] **nobody, no one** (#61): Κανένας δεν πίνει τόσο καφέ! (Nobody drinks that much coffee!) · who
 
 > [!todo]- Tue · day 38 of 300
 > **Today's line:** Λοιπόν; Πας στο χωριό; — Ναι, πριν τα Χριστούγεννα. — Τότε θα δεις το σπίτι... και τι έχει μέσα! (So? Are you going to the village? — Yes, before Christmas. — Then you'll see the house... and what's inside!)
-> - [[τους]] **them, their** (#70): Έχω κάτι να τους πω. (I have something to tell them.)
-> - [[λοιπόν]] **so, well** (#74): Λοιπόν, σου άρεσε;
-> - [[μέσα]] **inside** (#76): Απαγορεύεται να καπνίζετε εδώ μέσα. (Smoking is forbidden in here.)
-> - [[αυτοί]] **they** (#80): Μου αρέσουν αυτοί οι δύο. (I like these two.)
-> - [[τότε]] **then** (#81): Δεν έχουμε μιλήσει από τότε. (We haven't talked since.)
+> - [[λοιπόν]] **so, well** (#74): Λοιπόν, τι θα πάρεις; (So, what will you have?) · start
+> - [[τότε]] **then** (#81): Τότε θα πάρω ένα τσάι. (Then I'll have a tea.) · answer
+> - [[αυτοί]] **they** (#80): Αυτοί θα πάρουν καφέ. (They'll have coffee.) · who
+> - [[τους]] **them, their** (#70): Ο καφές τους είναι εδώ. (Their coffee is here.) · whose
+> - [[μέσα]] **inside** (#76): Πάμε μέσα; Κάνει κρύο. (Shall we go inside? It's cold.) · story
 
 > [!todo]- Wed · day 39 of 300
 > **Today's line:** Ίσως έρθω κι εγώ, λίγο μετά. — Αλήθεια; Ποιος είναι ο λόγος; — Η γιαγιά η δική μου μένει δύο χωριά πιο πέρα! (Maybe I'll come too, a little later. — Really? What's the reason? — My own grandma lives two villages further on!)
-> - [[ίσως]] **maybe** (#82): Ίσως να είναι και αλήθεια. (Perhaps it is true.)
-> - [[πιο]] **more** (#86): Είμαι πιο ψηλός. (I am taller.)
-> - [[δικός μου]] **my own, mine** (#88): Είναι δικό σας;
-> - [[μετά]] **after** (#90): Αυτός επέστρεψε μετά από δύο ώρες. (He came back after two hours.)
-> - [[λόγος|ο λόγος]] **reason, speech** (#144): Σου δίνω τον λόγο μου. (I give you my word.)
+> - [[ίσως]] **maybe** (#82): Ίσως θα έρθω κι εγώ. (Maybe I'll come too.) · start
+> - [[μετά]] **after** (#90): Θα έρθω λίγο μετά. (I'll come a little later.) · when
+> - [[λόγος|ο λόγος]] **reason, speech** (#144): Ποιος είναι ο λόγος; (What's the reason?) · ask
+> - [[δικός μου]] **my own, mine** (#88): Η γιαγιά η δική μου μένει εκεί. (My own grandma lives there.) · whose
+> - [[πιο]] **more** (#86): Μένει δύο χωριά πιο πέρα. (She lives two villages further on.) · where
 
 > [!todo]- Thu · day 40 of 300
 > **Today's line:** Ποιο χωριό; Μίλα αργά! — Κα-στρά-κι. Πολύ κοντά στο δικό σου! — Τέλεια! Τώρα είμαι έτοιμη! (Which village? Speak slowly! — Kas-tra-ki. Very close to yours! — Perfect! Now I'm ready!)
-> - [[τρόπος|ο τρόπος]] **way, manner** (#146): Μ' αρέσει ο τρόπος που σκέφτεσαι. (I like how you think.)
-> - [[ποιο]] **which (one)** (#1381): Ποιό είναι το όνομά σου; (What is your name?)
-> - [[λάθος|το λάθος]] **mistake** (#151): Έχουμε κάνει πολλά λάθη. (We have made many mistakes.)
-> - [[αργά]] **slowly, late** (#185): Φοβάμαι ότι είναι πολύ αργά. (I am afraid it's too late.)
-> - [[έτοιμος]] **ready** (#202): Εγώ είμαι έτοιμος, εσύ; (I'm ready, and you?)
+> - [[ποιο]] **which (one)** (#1381): Ποιο χωριό; (Which village?) · start
+> - [[αργά]] **slowly, late** (#185): Μίλα αργά, παρακαλώ. (Speak slowly, please.) · please
+> - [[τρόπος|ο τρόπος]] **way, manner** (#146): Με ποιον τρόπο θα πάμε; (How will we get there?) · ask
+> - [[λάθος|το λάθος]] **mistake** (#151): Συγγνώμη, λάθος μου. (Sorry, my mistake.) · chunk
+> - [[έτοιμος]] **ready** (#202): Τώρα είμαι έτοιμη! (Now I'm ready!) · story
 
 > [!todo]- Fri · day 41 of 300
 > **Today's line:** Είσαι σίγουρος ότι θα έρθεις; — Σίγουρος! Αγαπάω το χωριό μου. Είναι πολύ ωραίο. — Έχεις δίκιο. Το βλέπω στα μάτια σου! (Are you sure you'll come? — Sure! I love my village. It's really beautiful. — You're right. I can see it in your eyes!)
-> - [[μάτι|το μάτι]] **eye** (#212): Τι έγινε με τα μάτια σου; (What happened to your eyes?)
-> - [[δίκιο|το δίκιο]] **right (being right)** (#213): Έχω δίκιο. (I'm right.)
-> - [[σίγουρος]] **sure** (#236): Είστε σίγουρος ότι δε θυμάστε; (Are you sure you don't remember?)
-> - [[αγαπάω]] **I love** (#239): Σ' αγαπώ, μωρό μου. (I love you, sweetheart.)
-> - [[ωραίος]] **beautiful, nice** (#245): Αυτό το κάστρο είναι ωραίο. (This castle is nice.)
+> - [[σίγουρος]] **sure** (#236): Είσαι σίγουρος; (Are you sure?) · start
+> - [[αγαπάω]] **I love** (#239): Αγαπάω το χωριό μου. (I love my village.) · answer
+> - [[ωραίος]] **beautiful, nice** (#245): Το χωριό είναι πολύ ωραίο. (The village is really beautiful.) · describe
+> - [[δίκιο|το δίκιο]] **right (being right)** (#213): Έχεις δίκιο. (You're right.) · chunk
+> - [[μάτι|το μάτι]] **eye** (#212): Το βλέπω στα μάτια σου. (I can see it in your eyes.) · story
 
 > [!todo]- Sat · day 42 of 300
 > **Today's line:** Θυμάμαι μια ιστορία από τη γιαγιά μου: κάποιος ψάχνει κάτι στο σπίτι σας. — Τι εννοείς; Ποιος; — Δεν ξέρω. Αλλά με νοιάζει. Μην αφήνεις το κλειδί πουθενά! (I remember a story from my grandma: someone is looking for something in your house. — What do you mean? Who? — I don't know. But I care. Don't leave the key anywhere!)
-> - [[εννοώ]] **I mean** (#246): Είμαι σίγουρος ότι καταλαβαίνεις τι εννοώ. (I'm sure you know what I mean.)
-> - [[αφήνω]] **I leave, I let** (#258): Μη μ' αφήνετε μόνο. (Don't leave me alone.)
-> - [[θυμάμαι]] **I remember** (#269): Δεν το θυμάμαι αυτό. (I don't remember that.)
-> - [[ψάχνω]] **I look for** (#273): Ψάχνω για τα γυαλιά μου. (I'm looking for my eyeglasses.)
-> - [[με νοιάζει]] **I care** (#301): Δεν με νοιάζει!
+> - [[θυμάμαι]] **I remember** (#269): Θυμάμαι μια ιστορία. (I remember a story.) · start
+> - [[ψάχνω]] **I look for** (#273): Κάποιος ψάχνει κάτι στο σπίτι. (Someone is looking for something in the house.) · who
+> - [[εννοώ]] **I mean** (#246): Τι εννοείς; (What do you mean?) · ask
+> - [[με νοιάζει]] **I care** (#301): Με νοιάζει το σπίτι. (I care about the house.) · chunk
+> - [[αφήνω]] **I leave, I let** (#258): Μην αφήνεις το κλειδί πουθενά! (Don't leave the key anywhere!) · not
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

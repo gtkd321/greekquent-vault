@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L03 Making plans-student|L03 Making plans]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Πάμε ___; · Θέλω να ___ (Shall we go ___? · I want to ___)
 
 > [!todo]- Mon · day 13 of 300
 > **Today's line:** Γιατί ένα κλειδί από την Ελλάδα; — Δεν ξέρω. Σήμερα εμείς ρωτάμε τη γιαγιά! — Καλά! Τι ώρα; (Why a key from Greece? — I don't know. Today we ask grandma! — Fine! What time?)
-> - [[εμείς]] **we** (#30): Εμείς είμαστε το πρόβλημα. (We're the problem.)
-> - [[γιατί]] **why, because** (#34): Πες μου γιατί γελάς. (Tell me why you are laughing.)
-> - [[καλά]] **well, fine** (#39): Τα Γαλλικά σου είναι καλά. (Your French is good.)
-> - [[ώρα|η ώρα]] **hour, time** (#101): Ήρθε η ώρα να αρχίσετε. (Now's the time to begin.)
-> - [[σήμερα]] **today** (#137): Θα πάω σπίτι νωρίς σήμερα. (I'm going home early today.)
+> - [[σήμερα]] **today** (#137): Σήμερα πάμε στη γιαγιά. (Today we're going to grandma's.) · start
+> - [[εμείς]] **we** (#30): Εμείς πάμε σήμερα. Εσύ; (We're going today. And you?) · who
+> - [[ώρα|η ώρα]] **hour, time** (#101): Τι ώρα πάμε; (What time are we going?) · when
+> - [[γιατί]] **why, because** (#34): Γιατί σήμερα; (Why today?) · why
+> - [[καλά]] **well, fine** (#39): Καλά, πάμε! (Fine, let's go!) · answer
 
 > [!todo]- Tue · day 14 of 300
 > **Today's line:** Τώρα στην Ελλάδα είναι βράδυ. — Τότε αύριο το πρωί, πριν το μάθημα; — Τέλεια! (Right now it's evening in Greece. — Then tomorrow morning, before class? — Perfect!)
-> - [[πόσο]] **how much** (#145): Πόσο καιρό θα μείνεις εδώ; (How long will you stay here?)
-> - [[βράδυ|το βράδυ]] **evening** (#200): Μιλάμε κάθε βράδυ γι' αυτό. (We talk about it every night.)
-> - [[αύριο]] **tomorrow** (#204): Θα τα πούμε αύριο. (See you tomorrow.)
-> - [[πρωί|το πρωί]] **morning** (#256): Παίρνω πρωινό κάθε πρωί. (I have breakfast every morning.)
-> - [[τέλεια]] **perfect(ly)** (#279): Τα μαλλιά σου είναι τέλεια. (Your hair is perfect.)
+> - [[αύριο]] **tomorrow** (#204): Αύριο πάμε για καφέ; (Shall we go for coffee tomorrow?) · start
+> - [[πρωί|το πρωί]] **morning** (#256): Αύριο το πρωί; (Tomorrow morning?) · when
+> - [[βράδυ|το βράδυ]] **evening** (#200): Όχι το πρωί. Το βράδυ. (Not in the morning. In the evening.) · not
+> - [[τέλεια]] **perfect(ly)** (#279): Το βράδυ; Τέλεια! (In the evening? Perfect!) · answer
+> - [[πόσο]] **how much** (#145): Πόσο κάνει ο καφές; (How much is the coffee?) · ask
 
 > [!todo]- Wed · day 15 of 300
 > **Today's line:** Εμπρός; Ποιος είναι; — Η Μαρία, γιαγιά! Με βλέπεις; — Μαρία μου! Βέβαια! Μία φορά τον χρόνο σε βλέπω, ζωή μου! (Hello? Who is it? — It's Maria, grandma! Can you see me? — My Maria! Of course! I only see you once a year, my darling!)
-> - [[βέβαια]] **of course** (#334): Βέβαια ξαφνιάστηκα.
-> - [[ποιος]] **who, which** (#52): Ποιός είναι ο λόγος; (What is the reason?)
-> - [[χρόνος|ο χρόνος]] **time, year** (#68): Μένω εδώ δέκα χρόνια. (I have lived here ten years.)
-> - [[φορά|η φορά]] **time (occasion)** (#84): Ακόμα θυμάμαι την πρώτη φορά. (I still remember the first time.)
-> - [[ζωή|η ζωή]] **life** (#100): Η ζωή μου είναι εδώ. (My life is here.)
+> - [[ποιος]] **who, which** (#52): Ποιος είναι; — Η Μαρία! (Who is it? — It's Maria!) · start
+> - [[βέβαια]] **of course** (#334): Με βλέπεις, γιαγιά; — Βέβαια! (Can you see me, grandma? — Of course!) · answer
+> - [[χρόνος|ο χρόνος]] **time, year** (#68): Δεν έχω χρόνο σήμερα. (I don't have time today.) · not
+> - [[φορά|η φορά]] **time (occasion)** (#84): Σε βλέπω μία φορά τον χρόνο. (I see you once a year.) · story
+> - [[ζωή|η ζωή]] **life** (#100): Μαρία μου, ζωή μου! (My Maria, my darling!) · chunk
 
 > [!todo]- Thu · day 16 of 300
 > **Today's line:** Γιαγιά, τι συμβαίνει; Βρήκα ένα κλειδί. — Θέλεις την αλήθεια; Είναι το κλειδί από το παλιό μου σπίτι. — Δεν το πιστεύω! (Grandma, what's going on? I found a key. — Do you want the truth? It's the key to my old house. — I don't believe it!)
-> - [[αλήθεια|η αλήθεια]] **truth** (#102): Θα σου πω την αλήθεια. (I'll tell you the truth.)
-> - [[μέρα|η μέρα]] **day** (#103): Κάνε μία βόλτα κάθε μέρα. (Take a walk every day.)
-> - [[γυναίκα|η γυναίκα]] **woman, wife** (#105): Είμαι μια γυναίκα. (I am a woman.)
-> - [[συμβαίνει]] **it happens** (#109): Αυτό συμβαίνει και σε μένα. (This happens to me as well.)
-> - [[πιστεύω]] **I believe** (#126): Αμάν...δεν το πιστεύω. (Oh my God, I can't believe this.)
+> - [[συμβαίνει]] **it happens** (#109): Τι συμβαίνει, γιαγιά; (What's going on, grandma?) · start
+> - [[αλήθεια|η αλήθεια]] **truth** (#102): Θέλεις την αλήθεια; (Do you want the truth?) · ask
+> - [[πιστεύω]] **I believe** (#126): Δεν το πιστεύω! (I don't believe it!) · not
+> - [[μέρα|η μέρα]] **day** (#103): Τι μέρα είναι σήμερα; (What day is it today?) · when
+> - [[γυναίκα|η γυναίκα]] **woman, wife** (#105): Ποια είναι αυτή η γυναίκα; (Who is that woman?) · who
 
 > [!todo]- Fri · day 17 of 300
 > **Today's line:** Μια στιγμή... Μαρία; Δεν σε βλέπω! — Προσπαθώ, γιαγιά! Νίκο, βοήθα! — Εδώ, κοίτα. Τώρα μίλα! (One moment... Maria? I can't see you! — I'm trying, grandma! Niko, help! — Here, look. Now talk!)
-> - [[στιγμή|η στιγμή]] **moment** (#141): Έχεις μια στιγμή; (Do you have a moment?)
-> - [[προσπαθώ]] **I try** (#150): Θα προσπαθήσω να βρω ένα. (I'll try to find one.)
-> - [[μιλάω]] **I speak, I talk** (#156): Άρχισε να μιλάει στον σκύλο. (She began to talk to the dog.)
-> - [[βοηθάω]] **I help** (#159): Ο Τομ δε με βοηθάει. (Tom doesn't help me.)
-> - [[φεύγω]] **I leave** (#164): Τι ώρα φεύγει το λεωφορείο; (What time does the bus leave?)
+> - [[στιγμή|η στιγμή]] **moment** (#141): Μια στιγμή, παρακαλώ. (One moment, please.) · start
+> - [[μιλάω]] **I speak, I talk** (#156): Θέλω να μιλήσω με τη γιαγιά. (I want to talk to grandma.) · want to
+> - [[βοηθάω]] **I help** (#159): Μπορείς να με βοηθήσεις; (Can you help me?) · can you
+> - [[προσπαθώ]] **I try** (#150): Προσπαθώ να μιλήσω ελληνικά. (I'm trying to speak Greek.) · try to
+> - [[φεύγω]] **I leave** (#164): Δεν θέλω να φύγω. (I don't want to leave.) · not
 
 > [!todo]- Sat · day 18 of 300
 > **Today's line:** Μαρία, έλα στο χωριό. Σε περιμένω. — Δεν καταλαβαίνω... Να έρθω εγώ; — Ναι, εσύ! Πάρε το κλειδί και έλα. (Maria, come to the village. I'm waiting for you. — I don't understand... You want me to come? — Yes, you! Take the key and come.)
-> - [[περιμένω]] **I wait** (#165): Δε θέλω να σας περιμένω. (I don't want to wait for you.)
-> - [[έρχομαι]] **I come** (#173): Ήρθε η ώρα να αρχίσετε. (Now's the time to begin.)
-> - [[παίρνω]] **I take** (#177): Δεν ήξερα πόσα να πάρω. (I didn't know how many to get.)
-> - [[καταλαβαίνω]] **I understand** (#180): Δεν κατάλαβα την ερώτηση. (I didn't understand the question.)
-> - [[πηγαίνω]] **I go** (#184): Αυτά τα παπούτσια δεν πηγαίνουν με το κοστούμι. (Those shoes don't go with the suit.)
+> - [[περιμένω]] **I wait** (#165): Σε περιμένω. (I'm waiting for you.) · start
+> - [[έρχομαι]] **I come** (#173): Θέλεις να έρθεις; (Do you want to come?) · want to
+> - [[παίρνω]] **I take** (#177): Πάρε το κλειδί και έλα. (Take the key and come.) · story
+> - [[καταλαβαίνω]] **I understand** (#180): Δεν καταλαβαίνω. (I don't understand.) · not
+> - [[πηγαίνω]] **I go** (#184): Πηγαίνω στο χωριό αύριο. (I'm going to the village tomorrow.) · when
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

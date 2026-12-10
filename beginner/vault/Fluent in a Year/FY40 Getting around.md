@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **getting around** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Παίρνω το ___ · Πάω με ___ (I take the ___ · I go by ___)
 
 > [!todo]- Mon · day 223 of 300
 > **Today's line:** Νονέ! Πεντακόσια μπουκάλια! Και επιπλέον... ένα συμβόλαιο! — Τι ανοησία! Πού θα βρεις τόσα μπουκάλια; (Godfather! Five hundred bottles! And on top of that... a contract! — That's crazy! Where will you find so many bottles?)
-> - [[οδός|η οδός]] **street** (#969): Αγόρασαν σπίτι στην οδό Παρκ. (They bought a house on Park Street.)
-> - [[πολιτικός]] **political; politician** (#970): Ήταν ένας ευφυής πολιτικός.
-> - [[ανοησία|η ανοησία]] **nonsense** (#971): Αυτά είναι ανοησίες.
-> - [[φόρεμα|το φόρεμα]] **dress** (#972): Αυτό το φόρεμα είναι φτηνό. (This dress is cheap.)
-> - [[επιπλέον]] **additionally** (#973): Έχετε επιπλέον χρήματα;
+> - [[οδός|η οδός]] **street** (#969): Πάρε την οδό Ελευθερίας. (Take Eleftherias Street.) · start
+> - [[επιπλέον]] **additionally** (#973): Και επιπλέον, ένα συμβόλαιο! (And on top of that, a contract!) · add
+> - [[ανοησία|η ανοησία]] **nonsense** (#971): Τι ανοησία! (What nonsense!) · chunk
+> - [[φόρεμα|το φόρεμα]] **dress** (#972): Ένα καινούργιο φόρεμα για την πόλη. (A new dress for the city.) · story
+> - [[πολιτικός]] **political; politician** (#970): Δεν είμαι πολιτικός! (I'm not a politician!) · not
 
 > [!todo]- Tue · day 224 of 300
 > **Today's line:** Πάμε στο εργοστάσιο! ... Ωχ, είναι κλειστό! — Και ποια είναι η αιτία; — «Διακοπές μέχρι τον Σεπτέμβριο.» (Let's go to the factory! ... Oh no, it's closed! — And what's the reason? — "On vacation until September.")
-> - [[ένοχος]] **guilty** (#974): Παραδέχτηκε ότι ήταν ένοχος. (He admitted that he was guilty.)
-> - [[σχολή|η σχολή]] **school, faculty** (#975): Τελείωσε την ιατρική σχολή.
-> - [[κλειστός]] **closed** (#976): Φαίνεται ότι το μαγαζί είναι κλειστό. (It looks like the shop is closed.)
-> - [[συνέντευξη|η συνέντευξη]] **interview** (#977): Θα πάω μόνος μου στη συνέντευξη.
-> - [[αιτία|η αιτία]] **cause** (#978): Δε γνωρίζω την αιτία.
+> - [[κλειστός]] **closed** (#976): Είναι κλειστό! (It's closed!) · start
+> - [[αιτία|η αιτία]] **cause** (#978): Ποια είναι η αιτία; (What's the reason?) · ask
+> - [[σχολή|η σχολή]] **school, faculty** (#975): Πάμε με το λεωφορείο της σχολής. (We'll take the school bus.) · swap
+> - [[συνέντευξη|η συνέντευξη]] **interview** (#977): Έχω συνέντευξη στην πόλη. (I have an interview in the city.) · story
+> - [[ένοχος]] **guilty** (#974): Δεν είμαι ένοχη! (I'm not guilty!) · not
 
 > [!todo]- Wed · day 225 of 300
 > **Today's line:** Μην ανησυχείς! Βρήκα μπουκάλια! Στην αποθήκη του φίλου μου. — Σε συμπαθώ πολύ, νονέ! (Don't worry! I found bottles! In my friend's storeroom. — I'm so fond of you, godfather!)
-> - [[μπουκάλι|το μπουκάλι]] **bottle** (#979): Δώσ' μου εκείνο το μπουκάλι. (Give me that bottle.)
-> - [[αντικείμενο|το αντικείμενο]] **object** (#980): Τα αντικείμενα αυτά πωλούνται στο κέντρο της πόλης.
-> - [[συμπαθώ]] **I like (a person)** (#981): Δεν τη συμπαθώ.
-> - [[καυτός]] **hot** (#982): Αυτό το κάψιμο προήλθε από καυτό νερό.
-> - [[εξέταση|η εξέταση]] **exam, examination** (#983): Πώς πήγε η εξέταση;
+> - [[μπουκάλι|το μπουκάλι]] **bottle** (#979): Βρήκα μπουκάλια! (I found bottles!) · start
+> - [[συμπαθώ]] **I like (a person)** (#981): Σε συμπαθώ πολύ. (I like you a lot.) · describe
+> - [[αντικείμενο|το αντικείμενο]] **object** (#980): Ένα περίεργο αντικείμενο. (A strange object.) · describe
+> - [[καυτός]] **hot** (#982): Ο καφές είναι καυτός! (The coffee is hot!) · change
+> - [[εξέταση|η εξέταση]] **exam, examination** (#983): Μια εξέταση για το λάδι. (A test of the oil.) · story
 
 > [!todo]- Thu · day 226 of 300
 > **Today's line:** Σχεδιάζω την ετικέτα: μια ελιά και ένα κλειδί. — [στο τηλέφωνο] Ωραία! Και κανονικά έρχομαι για τη σοδειά! (I'm designing the label: an olive and a key. — [on the phone] Nice! And I'm definitely coming for the harvest!)
-> - [[φυσιολογικός]] **normal** (#984): Να κάνεις λάθη - είναι φυσιολογικό. (Making mistakes is normal.)
-> - [[σχεδιάζω]] **I design, I plan** (#985): Αμφότεροι σχεδιάζουμε να είμαστε στο πάρτι σας. (Both of us plan to be at your party.)
-> - [[κυνηγάω]] **I chase, I hunt** (#986): Κυνηγάω τον Τομ.
-> - [[τρομακτικός]] **scary** (#987): Είδα ένα τρομακτικό όνειρο.
-> - [[κανονικός]] **normal, regular** (#988): Όχι, εκείνο δεν είναι κανονικό.
+> - [[σχεδιάζω]] **I design, I plan** (#985): Σχεδιάζω την ετικέτα. (I'm designing the label.) · start
+> - [[κανονικός]] **normal, regular** (#988): Κανονικά έρχομαι με το τρένο. (Normally I come by train.) · how
+> - [[φυσιολογικός]] **normal** (#984): Είναι φυσιολογικό. (It's normal.) · describe
+> - [[τρομακτικός]] **scary** (#987): Δεν είναι τρομακτικό! (It's not scary!) · not
+> - [[κυνηγάω]] **I chase, I hunt** (#986): Ο σκύλος κυνηγάει τη γάτα. (The dog chases the cat.) · story
 
 > [!todo]- Fri · day 227 of 300
 > **Today's line:** Πάλι στο τηλέφωνο με τον Νίκο; — Κλέβω λίγο χρόνο για εκείνον, γιαγιά. — Καλά κάνεις. Ζήσε το παρόν, κορίτσι μου! (On the phone with Nikos again? — I'm stealing a little time for him, grandma. — Good for you. Live in the present, my girl!)
-> - [[ενάντια]] **against** (#990): Κολυμπάμε ενάντια στο κύμα. (We swim against the wave.)
-> - [[κλέβω]] **I steal** (#991): Ο Θωμάς κλέβει.
-> - [[δράση|η δράση]] **action** (#992): Τώρα είναι ώρα για δράση.
-> - [[στήθος|το στήθος]] **chest** (#993): Πονάει το στήθος μου.
-> - [[παρόν|το παρόν]] **present** (#994): Προς το παρόν, πάμε καλά. (For now, we're doing well.)
+> - [[κλέβω]] **I steal** (#991): Κλέβω λίγο χρόνο. (I'm stealing a little time.) · start
+> - [[παρόν|το παρόν]] **present** (#994): Ζήσε το παρόν. (Live in the present.) · please
+> - [[δράση|η δράση]] **action** (#992): Ώρα για δράση! (Time for action!) · chunk
+> - [[ενάντια]] **against** (#990): Πάμε ενάντια στον αέρα. (We go against the wind.) · where
+> - [[στήθος|το στήθος]] **chest** (#993): Με πονάει το στήθος. (My chest hurts.) · change
 
 > [!todo]- Sat · day 228 of 300
 > **Today's line:** Ξέρεις; Κάθε δέντρο έχει χαρακτήρα, σαν άνθρωπος. — Χωρίς αμφιβολία! Το δέντρο της Ελένης είναι πεισματάρικο! (You know? Every tree has character, like a person. — No doubt about it! Eleni's tree is stubborn!)
-> - [[λίμνη|η λίμνη]] **lake** (#995): Η λίμνη είναι πολύ βαθιά. (The lake is very deep.)
-> - [[αμφιβολία|η αμφιβολία]] **doubt** (#996): Χωρίς αμφιβολία. (Without a doubt!)
-> - [[αποκαλώ]] **I call (name)** (#997): Αυτός με αποκαλεί Πιτ.
-> - [[βόρειος]] **northern** (#998): Ο Άγιος Βασίλης ζει στο Βόρειο Πόλο. (Santa Claus lives in the North Pole.)
-> - [[χαρακτήρας|ο χαρακτήρας]] **character** (#999): Έχει έναν ισχυρό χαρακτήρα.
+> - [[χαρακτήρας|ο χαρακτήρας]] **character** (#999): Κάθε δέντρο έχει χαρακτήρα. (Every tree has character.) · start
+> - [[αμφιβολία|η αμφιβολία]] **doubt** (#996): Χωρίς αμφιβολία! (No doubt!) · chunk
+> - [[αποκαλώ]] **I call (name)** (#997): Το αποκαλώ «η Ελένη». (I call it "Eleni.") · new verb
+> - [[λίμνη|η λίμνη]] **lake** (#995): Παίρνω τον δρόμο για τη λίμνη. (I take the road to the lake.) · where
+> - [[βόρειος]] **northern** (#998): Η λίμνη είναι στη βόρεια Ελλάδα. (The lake is in northern Greece.) · where
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

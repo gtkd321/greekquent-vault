@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L04 Postcards and the cafe-student|L04 Postcards and the cafe]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Βλέπω ___ · Ποιος είναι ___; (I see ___ · Who is ___?)
 
 > [!todo]- Mon · day 19 of 300
 > **Today's line:** Καλημέρα! Ήρθε κάτι άλλο από τη γιαγιά. — Μια κάρτα! Η εκκλησία του χωριού. Γράφει κάτι; — Τίποτα. Τώρα κοίτα την άλλη πλευρά. (Good morning! Something else came from grandma. — A card! The village church. Does it say anything? — Nothing. Now look at the other side.)
-> - [[τώρα]] **now** (#37): Ας πάμε όλοι σπίτι τώρα. (Let's all go home now.)
-> - [[άλλος]] **other** (#43): Τι άλλο του 'πατε; (What else did you tell him?)
-> - [[τίποτα]] **nothing** (#63): Δεν έχω τίποτα να πω. (I have nothing to say.)
-> - [[καλημέρα]] **good morning** (#351): Καλημέρα, Μαρία.
-> - [[εκκλησία|η εκκλησία]] **church** (#621): Αυτή η εκκλησία είναι τεράστια. (This church is huge.)
+> - [[καλημέρα]] **good morning** (#351): Καλημέρα! Κοίτα, μια κάρτα! (Good morning! Look, a card!) · start
+> - [[εκκλησία|η εκκλησία]] **church** (#621): Στην κάρτα βλέπω μια εκκλησία. (On the card I see a church.) · I see
+> - [[τίποτα]] **nothing** (#63): Γράφει κάτι; — Τίποτα. (Does it say anything? — Nothing.) · ask
+> - [[άλλος]] **other** (#43): Κοίτα την άλλη πλευρά. (Look at the other side.) · story
+> - [[τώρα]] **now** (#37): Τώρα βλέπω κάτι! (Now I see something!) · when
 
 > [!todo]- Tue · day 20 of 300
 > **Today's line:** Κοίτα: ο ήλιος, η θάλασσα, μια βάρκα... — Το χωριό είναι στη θάλασσα ή στο βουνό; — Και τα δύο! Είναι στο βουνό, πάνω από τη θάλασσα. (Look: the sun, the sea, a boat... — Is the village by the sea or on the mountain? — Both! It's on the mountain, above the sea.)
-> - [[ήλιος|ο ήλιος]] **sun** (#651): Ο ήλιος είναι κόκκινος. (The sun is red.)
-> - [[θάλασσα|η θάλασσα]] **sea** (#668): Η θάλασσα είναι ακόμα ήρεμη. (The sea is still calm.)
-> - [[βουνό|το βουνό]] **mountain** (#909): Θέλω να πάω στο βουνό. (I want to go to the mountain.)
-> - [[βάρκα|η βάρκα]] **boat** (#1200): Η βάρκα χάθηκε.
-> - [[ή]] **or** (#65): Θέλετε τσάι ή καφέ; (Do you want tea or coffee?)
+> - [[θάλασσα|η θάλασσα]] **sea** (#668): Στην κάρτα βλέπω τη θάλασσα. (On the card I see the sea.) · start
+> - [[ήλιος|ο ήλιος]] **sun** (#651): Βλέπω τη θάλασσα και τον ήλιο. (I see the sea and the sun.) · add
+> - [[βάρκα|η βάρκα]] **boat** (#1200): Βλέπω και μια βάρκα στη θάλασσα. (I also see a boat on the sea.) · add
+> - [[βουνό|το βουνό]] **mountain** (#909): Δεν βλέπω βουνό. (I don't see a mountain.) · not
+> - [[ή]] **or** (#65): Θάλασσα ή βουνό; (Sea or mountain?) · choose
 
 > [!todo]- Wed · day 21 of 300
 > **Today's line:** Ποιος είναι ο μικρός άνθρωπος στη βάρκα; — Ο μπαμπάς σου, όταν ήταν παιδί! — Σωστά! Έχει τα ίδια μάτια. Και είναι τόσο μικρός! (Who is the little person in the boat? — Your dad, when he was a kid! — Right! He has the same eyes. And he's so little!)
-> - [[άνθρωπος|ο άνθρωπος]] **person, human** (#97): Αυτός φαίνεται καλός άνθρωπος. (He seems like a good person.)
-> - [[μεγάλος]] **big, old (age)** (#99): Θα σκάψω ένα μεγάλο τούνελ. (I'll dig a large tunnel.)
-> - [[σωστά]] **correctly, right** (#121): Την κάνω σωστά;
-> - [[μπαμπάς|ο μπαμπάς]] **dad** (#133): Σ'αγαπώ, μπαμπά.
-> - [[μικρός]] **small, young** (#136): Το σπίτι μας είναι μικρό. (Our house is small.)
+> - [[άνθρωπος|ο άνθρωπος]] **person, human** (#97): Στη βάρκα είναι ένας άνθρωπος. (There's a person in the boat.) · start
+> - [[μπαμπάς|ο μπαμπάς]] **dad** (#133): Είναι ο μπαμπάς σου; (Is it your dad?) · ask
+> - [[σωστά]] **correctly, right** (#121): Σωστά! Ο μπαμπάς μου. (Right! My dad.) · answer
+> - [[μικρός]] **small, young** (#136): Εδώ είναι μικρός. (Here he's little.) · describe
+> - [[μεγάλος]] **big, old (age)** (#99): Τώρα είναι μεγάλος. (Now he's grown up.) · when
 
 > [!todo]- Thu · day 22 of 300
 > **Today's line:** Και ο άντρας με το κλειδί στο χέρι; — Ο παππούς, φυσικά. — Δίνει το κλειδί στον μπαμπά; Γιατί; — Δεν ξέρω. Για τον παππού, εκείνο το σπίτι ήταν όλος ο κόσμος. (And the man with the key in his hand? — Grandpa, of course. — He's giving the key to dad? Why? — I don't know. For grandpa, that house was the whole world.)
-> - [[άντρας|ο άντρας]] **man, husband** (#142): Ο άντρας είναι ψηλός. (The man is tall.)
-> - [[κόσμος|ο κόσμος]] **world, people** (#149): Όλος ο κόσμος τον αγαπάει. (Everybody loves him.)
-> - [[φυσικά]] **of course** (#153): Φυσικά θα έρθω! (Of course I will come!)
-> - [[χέρι|το χέρι]] **hand, arm** (#158): Είναι στο χέρι σου. (It's in your hands.)
-> - [[δίνω]] **I give** (#161): Θα σου δώσω ένα βιβλίο. (I'll give you a book.)
+> - [[άντρας|ο άντρας]] **man, husband** (#142): Ποιος είναι ο άντρας; (Who is the man?) · start
+> - [[χέρι|το χέρι]] **hand, arm** (#158): Έχει ένα κλειδί στο χέρι. (He has a key in his hand.) · describe
+> - [[δίνω]] **I give** (#161): Δίνει το κλειδί στον μπαμπά. (He's giving the key to dad.) · new verb
+> - [[φυσικά]] **of course** (#153): Είναι ο παππούς; — Φυσικά! (Is it grandpa? — Of course!) · answer
+> - [[κόσμος|ο κόσμος]] **world, people** (#149): Το σπίτι ήταν όλος ο κόσμος του. (The house was his whole world.) · story
 
 > [!todo]- Fri · day 23 of 300
 > **Today's line:** Εδώ χιονίζει... Στο χωριό τι καιρό κάνει; — Τώρα βρέχει λίγο. Αλλά είναι πραγματικά ωραία, κορίτσι μου. (Here it's snowing... What's the weather like in the village? — Right now it's raining a little. But it's really lovely, my girl.)
-> - [[καιρός|ο καιρός]] **weather, time** (#166): Πόσο καιρό θα μείνεις εδώ; (How long will you stay here?)
-> - [[κορίτσι|το κορίτσι]] **girl** (#167): Το κορίτσι είναι όμορφο. (The girl is pretty.)
-> - [[βρέχει]] **it is raining** (#1384): Ξαφνικά άρχισε να βρέχει. (Suddenly, it started to rain.)
-> - [[πραγματικά]] **really** (#169): Είστε πραγματικά εγωιστική. (You're really selfish.)
-> - [[χιονίζει]] **it is snowing** (#1385): Χιονίζει απόψε.
+> - [[καιρός|ο καιρός]] **weather, time** (#166): Τι καιρό κάνει στο χωριό; (What's the weather like in the village?) · start
+> - [[χιονίζει]] **it is snowing** (#1385): Εδώ χιονίζει. (Here it's snowing.) · answer
+> - [[βρέχει]] **it is raining** (#1384): Στο χωριό δεν χιονίζει. Βρέχει. (In the village it isn't snowing. It's raining.) · not
+> - [[πραγματικά]] **really** (#169): Είναι πραγματικά ωραία. (It's really lovely.) · describe
+> - [[κορίτσι|το κορίτσι]] **girl** (#167): Κορίτσι μου, έλα στο χωριό! (My girl, come to the village!) · story
 
 > [!todo]- Sat · day 24 of 300
 > **Today's line:** Μαμά, άκου! Στην κάρτα βρίσκω κάτι: «Το σπίτι περιμένει.» — Τι σημαίνει αυτό; — Δεν ξέρω σίγουρα... Αλλά θα το μάθω! (Mom, listen! I've found something on the card: "The house is waiting." — What does that mean? — I don't know for sure... But I'll find out!)
-> - [[σίγουρα]] **surely** (#176): Θα χάσεις σίγουρα.
-> - [[σημαίνει]] **it means** (#186): Τι σημαίνει αυτή η λέξη; (What does this word mean?)
-> - [[σταματάω]] **I stop** (#206): Ποια σταμάτησε;
-> - [[ακούω]] **I hear, I listen** (#207): Αυτή δεν ακούει. (She doesn't listen.)
-> - [[βρίσκω]] **I find** (#224): Πρέπει να βρεις δουλειά. (You must find work.)
+> - [[ακούω]] **I hear, I listen** (#207): Μαμά, άκου! (Mom, listen!) · start
+> - [[βρίσκω]] **I find** (#224): Βρίσκω κάτι στην κάρτα. (I find something on the card.) · new verb
+> - [[σημαίνει]] **it means** (#186): Τι σημαίνει αυτό; (What does this mean?) · ask
+> - [[σίγουρα]] **surely** (#176): Δεν ξέρω σίγουρα. (I don't know for sure.) · not
+> - [[σταματάω]] **I stop** (#206): Δεν σταματάω! Θα το μάθω. (I'm not stopping! I'll find out.) · story
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

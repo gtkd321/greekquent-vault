@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **body and health** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Χρειάζεσαι ___; · Πρέπει να ___ (Do you need ___? · I have to ___)
 
 > [!todo]- Mon · day 193 of 300
 > **Today's line:** Η πτήση μας για την Αμερική είναι σε δύο εβδομάδες. — Μόνο δύο; Έχουμε τόσα να κάνουμε! — Ήρεμα, Μαρία. Έχουμε χρόνο. (Our flight to America is in two weeks. — Only two? We have so much to do! — Easy, Maria. We have time.)
-> - [[πτήση|η πτήση]] **flight** (#815): Η πτήση ακυρώθηκε.
-> - [[ήρεμα]] **calmly** (#816): Μίλα ήρεμα, μη γαβγίζεις!
-> - [[νοικιάζω]] **I rent** (#1492): Πρέπει να νοικιάσω ένα σμόκιν για τον χορό.
-> - [[ευθύνη|η ευθύνη]] **responsibility** (#817): Θα αναλάβει την ευθύνη.
-> - [[μαχαίρι|το μαχαίρι]] **knife** (#818): Ένα μαχαίρι λείπει. (One knife is missing.)
+> - [[πτήση|η πτήση]] **flight** (#815): Η πτήση είναι σε δύο εβδομάδες. (The flight is in two weeks.) · start
+> - [[ήρεμα]] **calmly** (#816): Ήρεμα! (Easy!) · chunk
+> - [[νοικιάζω]] **I rent** (#1492): Πρέπει να νοικιάσω αμάξι. (I have to rent a car.) · must
+> - [[ευθύνη|η ευθύνη]] **responsibility** (#817): Είναι δική μου ευθύνη. (It's my responsibility.) · whose
+> - [[μαχαίρι|το μαχαίρι]] **knife** (#818): Χρειάζεσαι μαχαίρι; (Do you need a knife?) · ask
 
 > [!todo]- Tue · day 194 of 300
 > **Today's line:** Θεία, πόσο ενοίκιο θέλεις για το σπίτι; — Δεν θέλω ενοίκιο. Το σπίτι είναι δικό σου. — Τότε το διορθώνω όλο, για σένα! (Auntie, how much rent do you want for the house? — I don't want rent. The house is yours. — Then I'll fix it all up, for you!)
-> - [[έγκυος]] **pregnant** (#819): Πόσων μηνών έγκυος είσαι; (How far along are you?)
-> - [[πλήρης]] **full, complete** (#820): Η ζωή είναι πλήρης μυστικών. (Life is full of secrets.)
-> - [[διορθώνω]] **I correct, I fix** (#821)
-> - [[διότι]] **because** (#822): Πεινάω διότι δεν έχω φάει μεσημεριανό.
-> - [[ενοίκιο|το ενοίκιο]] **rent** (#1493): Το ενοίκιο είναι ακριβό. (The rent is expensive.)
+> - [[ενοίκιο|το ενοίκιο]] **rent** (#1493): Πόσο ενοίκιο θέλεις; (How much rent do you want?) · start
+> - [[διότι]] **because** (#822): Δεν θέλω, διότι είναι δικό σου. (I don't, because it's yours.) · why
+> - [[διορθώνω]] **I correct, I fix** (#821): Πρέπει να το διορθώσω. (I have to fix it.) · must
+> - [[πλήρης]] **full, complete** (#820): Μια πλήρης αλλαγή. (A complete change.) · describe
+> - [[έγκυος]] **pregnant** (#819): Η ξαδέρφη μου είναι έγκυος! (My cousin is pregnant!) · story
 
 > [!todo]- Wed · day 195 of 300
 > **Today's line:** Η φύση εδώ... όπως τη θυμάμαι. — Και κοίτα: τα δέντρα σου είναι γεμάτα ελιές! — Βεβαίως! Τα φρόντιζε η γιαγιά σου. (The nature here... just as I remember it. — And look: your trees are full of olives! — Of course! Your grandmother looked after them.)
-> - [[φύση|η φύση]] **nature** (#823): Η φύση είναι πράσινη. (Nature is green.)
-> - [[βεβαίως]] **certainly** (#824): Βεβαίως, ευχαρίστως.
-> - [[ζώνη|η ζώνη]] **belt, zone** (#825): Η ζώνη του είναι μαύρη.
-> - [[γεμάτος]] **full** (#826): Η ζωή είναι γεμάτη κινδύνους. (Life is full of dangers.)
-> - [[πηγή|η πηγή]] **source, spring** (#827): Έχεις τον κωδικό πηγής; (Do you have the source code?)
+> - [[φύση|η φύση]] **nature** (#823): Η φύση εδώ! (The nature here!) · start
+> - [[γεμάτος]] **full** (#826): Τα δέντρα είναι γεμάτα. (The trees are full.) · describe
+> - [[βεβαίως]] **certainly** (#824): Βεβαίως! (Certainly!) · answer
+> - [[πηγή|η πηγή]] **source, spring** (#827): Χρειάζεσαι νερό; Εδώ είναι η πηγή. (Need water? Here's the spring.) · ask
+> - [[ζώνη|η ζώνη]] **belt, zone** (#825): Χρειάζεσαι ζώνη! (You need a belt!) · change
 
 > [!todo]- Thu · day 196 of 300
 > **Today's line:** Ωχ! Μια γάτα πάνω στα τετράδια! — Άφησέ την. Είναι η προστασία τους! (Oh! A cat on top of the notebooks! — Leave her. She's their protector!)
-> - [[προστασία|η προστασία]] **protection** (#828): Προστασία των εισοδημάτων τους ζητούν οι ανάπηροι.
-> - [[ακριβός]] **expensive** (#1494): Γιατί είν' ακριβό αυτό το πράγμα; (Why is this thing expensive?)
-> - [[βάρος|το βάρος]] **weight** (#829): Αυτή έχασε βάρος.
-> - [[καταστρέφω]] **I destroy** (#830): Το αλκοόλ καταστρέφει το συκώτι.
-> - [[γάτα|η γάτα]] **cat** (#831): Η γάτα είναι μαύρη. (The cat is black.)
+> - [[γάτα|η γάτα]] **cat** (#831): Μια γάτα! (A cat!) · start
+> - [[προστασία|η προστασία]] **protection** (#828): Είναι η προστασία τους. (She's their protector.) · story
+> - [[βάρος|το βάρος]] **weight** (#829): Πρέπει να χάσω βάρος! (I have to lose weight!) · must
+> - [[ακριβός]] **expensive** (#1494): Είναι ακριβό; (Is it expensive?) · ask
+> - [[καταστρέφω]] **I destroy** (#830): Μην καταστρέψεις τα τετράδια! (Don't ruin the notebooks!) · not
 
 > [!todo]- Fri · day 197 of 300
 > **Today's line:** Μαρία, η γιαγιά μου κοιμάται πολύ σήμερα. Ανησυχώ. — Πήρα τον γιατρό, αλλά αργεί... (Maria, my grandmother is sleeping a lot today. I'm worried. — I called the doctor, but he's late...)
-> - [[πρόσβαση|η πρόσβαση]] **access** (#832): Κωδικός πρόσβασης;
-> - [[αργώ]] **I am late** (#833): Πες της να μην αργήσει. (Tell her not to be late.)
-> - [[κοιμάμαι]] **I sleep** (#834): Μ' αρέσει να κοιμάμαι. (I like sleeping.)
-> - [[φθηνός]] **cheap** (#1495)
-> - [[λεωφορείο|το λεωφορείο]] **bus** (#835): Το λεωφορείο είναι αργό. (The bus is slow.)
+> - [[κοιμάμαι]] **I sleep** (#834): Η γιαγιά κοιμάται πολύ. (Grandma is sleeping a lot.) · start
+> - [[αργώ]] **I am late** (#833): Ο γιατρός αργεί. (The doctor is late.) · new verb
+> - [[λεωφορείο|το λεωφορείο]] **bus** (#835): Έρχεται με το λεωφορείο. (He's coming by bus.) · how
+> - [[φθηνός]] **cheap** (#1495): Είναι φθηνό. (It's cheap.) · describe
+> - [[πρόσβαση|η πρόσβαση]] **access** (#832): Δεν έχουμε πρόσβαση στο ίντερνετ. (We don't have internet access.) · not
 
 > [!todo]- Sat · day 198 of 300
 > **Today's line:** Δεν είναι τίποτα. Χρειάζεται ξεκούραση και ένα καλό γεύμα. — Τότε απόψε, μια βραδιά με φαγητό! Μαγειρεύω εγώ! (It's nothing. She needs rest and a good meal. — Then tonight, an evening of food! I'm cooking!)
-> - [[βραδιά|η βραδιά]] **evening, night** (#836): Μείναμε τρεις βραδιές στη Βοστώνη.
-> - [[βία|η βία]] **violence; hurry** (#837): Τι σημαίνει βία;
-> - [[δημόσιος]] **public** (#838): Αυτή μακιγιάρεται σε δημόσια θέα.
-> - [[γεύμα|το γεύμα]] **meal** (#840): Το μεσημεριανό γεύμα ξεκινά στις δώδεκα. (Lunch starts at twelve.)
-> - [[κρίση|η κρίση]] **crisis, judgment** (#841): Η κρίση πλησιάζει.
+> - [[γεύμα|το γεύμα]] **meal** (#840): Χρειάζεται ένα καλό γεύμα. (She needs a good meal.) · start
+> - [[βραδιά|η βραδιά]] **evening, night** (#836): Μια βραδιά με φαγητό! (An evening with food!) · story
+> - [[κρίση|η κρίση]] **crisis, judgment** (#841): Δεν είναι κρίση. (It's not a crisis.) · not
+> - [[δημόσιος]] **public** (#838): Είναι δημόσιο νοσοκομείο. (It's a public hospital.) · describe
+> - [[βία|η βία]] **violence; hurry** (#837): Με το ζόρι και με βία! (With a struggle!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

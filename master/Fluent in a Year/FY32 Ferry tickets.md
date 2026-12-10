@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **ferry tickets** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Ένα εισιτήριο για ___ · Στο πλοίο ___ (A ticket to ___ · On the ferry ___)
 
 > [!todo]- Mon · day 175 of 300
 > **Today's line:** Κοίτα! Ένα πουλί μας ακολουθεί! — Περίμενε, κάνω ένα βίντεο! (Look! A bird is following us! — Wait, I'm making a video!)
-> - [[πουλί|το πουλί]] **bird** (#730): Όλα τα πουλιά έχουν φτερά. (All birds have wings.)
-> - [[ειλικρινής]] **honest** (#731): Είμαι ειλικρινής. (I'm sincere.)
-> - [[λάθος (wrong)|λάθος]] **wrong** (#1478): Τι έκανα λάθος;
-> - [[μάρτυρας|ο μάρτυρας]] **witness** (#733): Ήμουν μάρτυρας.
-> - [[βίντεο|το βίντεο]] **video** (#734): Τώρα βλέπω βίντεο.
+> - [[πουλί|το πουλί]] **bird** (#730): Ένα πουλί μάς ακολουθεί! (A bird is following us!) · start
+> - [[βίντεο|το βίντεο]] **video** (#734): Κάνω ένα βίντεο! (I'm making a video!) · story
+> - [[λάθος (wrong)|λάθος]] **wrong** (#1478): Λάθος πλοίο; (The wrong ferry?) · ask
+> - [[ειλικρινής]] **honest** (#731): Για να είμαι ειλικρινής, όχι. (To be honest, no.) · answer
+> - [[μάρτυρας|ο μάρτυρας]] **witness** (#733): Είμαι μάρτυρας! (I'm a witness!) · story
 
 > [!todo]- Tue · day 176 of 300
 > **Today's line:** Η θάλασσα είναι καταπληκτική! — Για μένα... όχι και τόσο. Θέλω οποιοδήποτε φάρμακο! (The sea is amazing! — For me... not so much. I want any medicine!)
-> - [[καταπληκτικός]] **amazing** (#735): Είναι καταπληκτικές.
-> - [[ανθρώπινος]] **human** (#736): Όλα τα ανθρώπινα όντα είναι θνητά. (All human beings are mortal.)
-> - [[οποιοσδήποτε]] **anyone, any** (#737): Οποιοσδήποτε γιατρός θα σας πει να μην καπνίζετε.
-> - [[μπάλα|η μπάλα]] **ball** (#738): Πού 'ν' η μπάλα;
-> - [[οικονομία|η οικονομία]] **economy** (#1479): Το εμπόριο βοηθά την οικονομία μας.
+> - [[καταπληκτικός]] **amazing** (#735): Η θάλασσα είναι καταπληκτική! (The sea is amazing!) · start
+> - [[οποιοσδήποτε]] **anyone, any** (#737): Θέλω οποιοδήποτε φάρμακο! (I want any medicine at all!) · want to
+> - [[μπάλα|η μπάλα]] **ball** (#738): Το πλοίο κουνιέται σαν μπάλα! (The ferry rocks like a ball!) · describe
+> - [[ανθρώπινος]] **human** (#736): Είναι ανθρώπινο! (It's only human!) · chunk
+> - [[οικονομία|η οικονομία]] **economy** (#1479): Η οικονομία του νησιού είναι η θάλασσα. (The island's economy is the sea.) · describe
 
 > [!todo]- Wed · day 177 of 300
 > **Today's line:** Η λύση: κοίτα τον ορίζοντα. — Και η τουαλέτα; Γρήγορα! (The solution: look at the horizon. — And the toilet? Quick!)
-> - [[λύση|η λύση]] **solution** (#739): Ποια λύση είναι η καλύτερη; (Which solution is the best?)
-> - [[φάρμακο|το φάρμακο]] **medicine** (#740): Ποιος ανακάλυψε αυτό το φάρμακο; (Who discovered this medicine?)
-> - [[τουαλέτα|η τουαλέτα]] **toilet** (#741): Πού 'ν' η τουαλέτα;
-> - [[φήμη|η φήμη]] **reputation, rumor** (#742): Η φήμη δεν ισχυεί.
-> - [[μονάδα|η μονάδα]] **unit** (#743): Το γραμμάριο και το κιλό είναι μονάδες βάρους.
+> - [[φάρμακο|το φάρμακο]] **medicine** (#740): Έχετε φάρμακο; (Do you have medicine?) · start
+> - [[λύση|η λύση]] **solution** (#739): Η λύση: κοίτα τη θάλασσα. (The solution: look at the sea.) · answer
+> - [[τουαλέτα|η τουαλέτα]] **toilet** (#741): Πού είναι η τουαλέτα; (Where's the toilet?) · ask
+> - [[φήμη|η φήμη]] **reputation, rumor** (#742): Το νησί έχει καλή φήμη. (The island has a good reputation.) · describe
+> - [[μονάδα|η μονάδα]] **unit** (#743): Η πρώτη μονάδα του βιβλίου. (The first unit of the book.) · story
 
 > [!todo]- Thu · day 178 of 300
 > **Today's line:** Καλύτερα τώρα, κόρη μου; — Λίγο. Γιατί ταξιδεύουν όλοι με πλοίο; — Ο καθηγητής μου έλεγε: μέσω της θάλασσας, βρίσκεις τον εαυτό σου. (Better now, my daughter? — A little. Why does everyone travel by boat? — My teacher used to say: through the sea, you find yourself.)
-> - [[μέσω]] **via, through** (#744): Είμαι εν μέσω κρίσης.
-> - [[κράτος|το κράτος]] **state** (#1480): Κάθε κράτος έχει κυβέρνηση.
-> - [[προσωπικός]] **personal** (#746): Απαγορεύεται η πώληση προσωπικών πληροφοριών εδώ.
-> - [[πιθανός]] **possible, likely** (#747): Δεν είναι πιθανό να έρθει σήμερα. (He is unlikely to come today.)
-> - [[καθηγητής|ο καθηγητής]] **professor, teacher** (#748): Εγώ είμαι καθηγητής.
+> - [[καθηγητής|ο καθηγητής]] **professor, teacher** (#748): Ο καθηγητής μου έλεγε... (My teacher used to say...) · start
+> - [[μέσω]] **via, through** (#744): Μέσω της θάλασσας. (By way of the sea.) · how
+> - [[πιθανός]] **possible, likely** (#747): Είναι πιθανό. (It's possible.) · I think
+> - [[προσωπικός]] **personal** (#746): Είναι προσωπικό. (It's personal.) · describe
+> - [[κράτος|το κράτος]] **state** (#1480): Ένα μικρό κράτος! (A small state!) · story
 
 > [!todo]- Fri · day 179 of 300
 > **Today's line:** Πάτερ, ψάχνουμε την εκκλησία με το παλιό παράθυρο. — Μια συμβουλή: ρώτα την κοινότητα του νησιού. Όλοι την ξέρουν. (Father, we're looking for the church with the old window. — A piece of advice: ask the island community. Everyone knows it.)
-> - [[συμβουλή|η συμβουλή]] **advice** (#749): Είμαι καλή στις συμβουλές.
-> - [[ξένος]] **foreign; stranger** (#750): Οι ξένες γλώσσες μου αρέσουν. (I like foreign languages.)
-> - [[κοινότητα|η κοινότητα]] **community** (#1481): Ζω σε μία αγροτική κοινότητα.
-> - [[πρόταση|η πρόταση]] **proposal, sentence** (#751): Αυτή είναι μια πρόταση. (This is a sentence.)
-> - [[στοίχημα|το στοίχημα]] **bet** (#752): Πάω στοίχημα ότι ξέρεις Γαλλικά. (I bet you know French.)
+> - [[συμβουλή|η συμβουλή]] **advice** (#749): Μια συμβουλή. (A piece of advice.) · start
+> - [[κοινότητα|η κοινότητα]] **community** (#1481): Ρώτα την κοινότητα. (Ask the community.) · please
+> - [[ξένος]] **foreign; stranger** (#750): Δεν είμαι ξένη. (I'm not a stranger.) · not
+> - [[πρόταση|η πρόταση]] **proposal, sentence** (#751): Έχω μια πρόταση. (I have a proposal.) · add
+> - [[στοίχημα|το στοίχημα]] **bet** (#752): Στοίχημα ότι ξέρουν! (I bet they know!) · I think
 
 > [!todo]- Sat · day 180 of 300
 > **Today's line:** Με φόβο, ανεβαίνω στο παράθυρο... — Τι βλέπεις; — Το έκτο τετράδιο! Το βρήκαμε! — Μη φωνάζεις, είμαστε σε εκκλησία! (Nervously, I climb up to the window... — What do you see? — The sixth notebook! We found it! — Don't shout, we're in a church!)
-> - [[φόβος|ο φόβος]] **fear** (#753): Χλώμιασε απ'τον φόβο.
-> - [[προσπάθεια|η προσπάθεια]] **effort** (#755): Αξίζει μια προσπάθεια. (It's worth a try.)
-> - [[πράξη|η πράξη]] **act, action** (#756): Απαιτούμε πράξεις, όχι λόγια.
-> - [[πολιτισμός|ο πολιτισμός]] **culture, civilization** (#1482): Μου αρέσει ο οξιτανικός πολιτισμός. (I like Occitan culture.)
-> - [[φωνάζω]] **I shout** (#757): Κάποιος φωνάζει.
+> - [[φόβος|ο φόβος]] **fear** (#753): Με φόβο ανεβαίνω. (I climb up, scared.) · start
+> - [[προσπάθεια|η προσπάθεια]] **effort** (#755): Μια τελευταία προσπάθεια! (One last try!) · try to
+> - [[φωνάζω]] **I shout** (#757): Μη φωνάζεις! (Don't shout!) · not
+> - [[πράξη|η πράξη]] **act, action** (#756): Μια καλή πράξη. (A good deed.) · describe
+> - [[πολιτισμός|ο πολιτισμός]] **culture, civilization** (#1482): Ένα κομμάτι πολιτισμού. (A piece of culture.) · story
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

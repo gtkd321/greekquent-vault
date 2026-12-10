@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L05 Lost items and the shop-student|L05 Lost items and the shop]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Πού είναι ___; · Δεν το βρίσκω (Where is ___? · I can't find it)
 
 > [!todo]- Mon · day 31 of 300
 > **Today's line:** Πού είναι το κλειδί; Δεν το βρίσκω! — Ένα λεπτό... Ψάχνω. — Δύο λεπτά, πέντε λεπτά... μισή ώρα! Τίποτα! (Where is the key? I can't find it! — One minute... I'm looking. — Two minutes, five minutes... half an hour! Nothing!)
-> - [[πού]] **where** (#87): Πού να το ξέρω εγώ! (How should I know!)
-> - [[δύο]] **two** (#104): Το φιλμ κράτησε δύο ώρες. (The film lasted 2 hours.)
-> - [[λεπτό|το λεπτό]] **minute** (#140): Δώστε μου ένα λεπτό. (Give me a minute.)
-> - [[πέντε]] **five** (#323): Θα είμαι εκεί στις πέντε μ.μ. (I'll be there at five p.m.)
-> - [[μισό]] **half** (#1398): Μισό λεπτό, παρακαλώ. (Just a moment, please.)
+> - [[πού]] **where** (#87): Πού είναι το κλειδί; (Where is the key?) · start
+> - [[λεπτό|το λεπτό]] **minute** (#140): Ένα λεπτό, ψάχνω. (One minute, I'm looking.) · answer
+> - [[δύο]] **two** (#104): Δύο λεπτά... (Two minutes...) · change
+> - [[πέντε]] **five** (#323): Πέντε λεπτά... Τίποτα! (Five minutes... Nothing!) · change
+> - [[μισό]] **half** (#1398): Μισή ώρα και δεν το βρίσκω! (Half an hour and I can't find it!) · not
 
 > [!todo]- Tue · day 32 of 300
 > **Today's line:** Νομίζω πως κάποιος το πήρε. — Ποιος; Είναι κάτι μικρό, έτσι. Δεν αξίζει ούτε ένα ευρώ! — Πάμε στο γραφείο, κάτω. (I think someone took it. — Who? It's something small, like this. It's not even worth one euro! — Let's go to the office downstairs.)
-> - [[ευρώ|το ευρώ]] **euro** (#1496): Τι σας χρωστάω; - Τέσσερα ευρώ σας παρακαλώ. (How much do I owe you? - Four euros, please.)
-> - [[πως]] **that (conj.)** (#36): Νόμιζα πως ήταν φίλος σου. (I thought he was your friend.)
-> - [[κάτι]] **something** (#41): Έχω κάτι για σένα. (I have something to give you.)
-> - [[κάποιος]] **someone** (#42): Θέλω κάποιος να με αγαπάει. (I want somebody to love me.)
-> - [[έτσι]] **so, like this** (#44): Αστειεύεσαι, έτσι δεν είναι; (You're kidding, right?)
+> - [[κάποιος]] **someone** (#42): Κάποιος το πήρε. (Someone took it.) · start
+> - [[πως]] **that (conj.)** (#36): Νομίζω πως κάποιος το πήρε. (I think someone took it.) · I think
+> - [[κάτι]] **something** (#41): Είναι κάτι μικρό. (It's something small.) · describe
+> - [[έτσι]] **so, like this** (#44): Είναι έτσι, μικρό. (It's like this, small.) · describe
+> - [[ευρώ|το ευρώ]] **euro** (#1496): Δεν κάνει ούτε ένα ευρώ. (It isn't worth even one euro.) · not
 
 > [!todo]- Wed · day 33 of 300
 > **Today's line:** Ναι; Τι θέλετε εσείς; — Χάσαμε ένα κλειδί. Μόνο ένα, παλιό. — Ελάτε μαζί μου. (Yes? What can I do for you? — We lost a key. Just one, an old one. — Come with me.)
-> - [[εσείς]] **you (plural/formal)** (#45): Κι εσείς, πώς είστε; (And you, how are you?)
-> - [[όταν]] **when** (#48): Πίνω νερό όταν διψάω.
-> - [[μόνο]] **only** (#49): Το έκανα μόνο για τα λεφτά. (I only did it for the money.)
-> - [[μας]] **us, our** (#50): Η Ιστορία θα μας κρίνει. (History will judge us.)
-> - [[μαζί]] **together** (#51): Δε σας θέλουμε μαζί μας. (We don't want you with us.)
+> - [[εσείς]] **you (plural/formal)** (#45): Τι θέλετε εσείς; (What would you like?) · start
+> - [[μόνο]] **only** (#49): Μόνο ένα κλειδί. (Just one key.) · answer
+> - [[όταν]] **when** (#48): Το χάσαμε όταν φύγαμε. (We lost it when we left.) · when
+> - [[μας]] **us, our** (#50): Είναι το κλειδί μας. (It's our key.) · whose
+> - [[μαζί]] **together** (#51): Ελάτε μαζί μου. (Come with me.) · story
 
 > [!todo]- Thu · day 34 of 300
 > **Today's line:** Εκεί, στο κουτί. Είναι σαν το δικό σας; — Όχι... Ακόμα τίποτα. Αρχίζω να φοβάμαι. (There, in the box. Is it like yours? — No... Still nothing. I'm starting to get scared.)
-> - [[εκεί]] **there** (#54): Δε θα 'μαι εκεί. (I won't be there.)
-> - [[σαν]] **like, as** (#57): Τρέχει σαν τον άνεμο. (He runs like the wind.)
-> - [[ακόμα]] **still, yet, even** (#59): Η θάλασσα είναι ακόμα ήρεμη. (The sea is still calm.)
-> - [[του]] **him, his** (#60): Έχω κάτι να του πω. (I have something to tell him.)
-> - [[αρχίζω]] **I begin** (#194): Είχα αρχίσει να βαριέμαι λίγο. (I was getting a little bored.)
+> - [[εκεί]] **there** (#54): Το κλειδί είναι εκεί; (Is the key there?) · start
+> - [[του]] **him, his** (#60): Είναι το κουτί του. (It's his box.) · whose
+> - [[σαν]] **like, as** (#57): Είναι σαν το δικό σας; (Is it like yours?) · ask
+> - [[ακόμα]] **still, yet, even** (#59): Ακόμα τίποτα. (Still nothing.) · not
+> - [[αρχίζω]] **I begin** (#194): Αρχίζω να φοβάμαι. (I'm starting to get scared.) · new verb
 
 > [!todo]- Fri · day 35 of 300
 > **Today's line:** Εγώ μένω εδώ και ψάχνω. Εσύ πήγαινε σπίτι. — Ευχαριστώ, Νίκο. Ελπίζω να το βρεις. — Αν το βρω, το φέρνω αμέσως! (I'll stay here and keep looking. You go home. — Thanks, Niko. I hope you find it. — If I find it, I'll bring it right away!)
-> - [[μένω]] **I stay, I live** (#201): Δεν θα μείνω πολύ εδώ. (I won't stay here long.)
-> - [[γνωρίζω]] **I know, I meet** (#205): Δε γνωρίζω όλη την αλήθεια. (I don't know the whole truth.)
-> - [[χρησιμοποιώ]] **I use** (#226): Μπορώ να χρησιμοποιήσω το τηλέφωνό σας; (May I use your phone?)
-> - [[ελπίζω]] **I hope** (#231): Ελπίζω να μη σας διακόπτω. (I hope I'm not interrupting you.)
-> - [[φέρνω]] **I bring** (#233): Τα φέρνω βόλτα.
+> - [[μένω]] **I stay, I live** (#201): Μένω εδώ και ψάχνω. (I'm staying here to look.) · start
+> - [[ελπίζω]] **I hope** (#231): Ελπίζω να το βρεις. (I hope you find it.) · hope
+> - [[φέρνω]] **I bring** (#233): Αν το βρω, το φέρνω. (If I find it, I'll bring it.) · if
+> - [[χρησιμοποιώ]] **I use** (#226): Χρησιμοποιώ το κινητό για φως. (I use the phone for light.) · new verb
+> - [[γνωρίζω]] **I know, I meet** (#205): Γνωρίζεις αυτό το μέρος; (Do you know this place?) · ask
 
 > [!todo]- Sat · day 36 of 300
 > **Today's line:** Μαμά, έχασα το κλειδί της γιαγιάς! — Δεν πειράζει. Γύρνα... Τι έχεις στο παλτό; — Το κλειδί! Στην τσέπη μου! Χαίρομαι τόσο! Τώρα φτάνω στο χωριό με το κλειδί! (Mom, I lost grandma's key! — It doesn't matter. Turn around... What's in your coat? — The key! In my pocket! I'm so glad! Now I'll get to the village with the key!)
-> - [[χαίρομαι]] **I am glad** (#235): Χαίρομαι που σας βλέπω. (I'm glad to see you.)
-> - [[γυρίζω]] **I return, I turn** (#237): Θα γυρίσω στις 6:30. (I will return at 6:30.)
-> - [[φτάνω]] **I arrive, I reach** (#238): Η Λίντα δεν έχει φτάσει ακόμα. (Linda hasn't arrived yet.)
-> - [[πειράζει]] **it matters, it bothers** (#242): Δε με πειράζει να περιμένω. (I don't mind waiting.)
-> - [[δουλεύω]] **I work** (#255): Δε δουλεύει, είναι άνεργος. (He doesn't work; he's unemployed.)
+> - [[γυρίζω]] **I return, I turn** (#237): Γυρίζω σπίτι. (I'm going back home.) · start
+> - [[δουλεύω]] **I work** (#255): Η μαμά δουλεύει σήμερα. (Mom is working today.) · who
+> - [[πειράζει]] **it matters, it bothers** (#242): Δεν πειράζει. (It doesn't matter.) · not
+> - [[χαίρομαι]] **I am glad** (#235): Το κλειδί! Χαίρομαι τόσο! (The key! I'm so glad!) · story
+> - [[φτάνω]] **I arrive, I reach** (#238): Φτάνω στο χωριό με το κλειδί! (I'm getting to the village with the key!) · when
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

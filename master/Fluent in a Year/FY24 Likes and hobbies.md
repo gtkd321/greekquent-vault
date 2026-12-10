@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L21 Likes and hobbies-student|L21 Likes and hobbies]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Μου αρέσει να ___ (I like to ___)
 
 > [!todo]- Mon · day 127 of 300
 > **Today's line:** Δέκα χιλιόμετρα με τα πόδια! Ένα τραγούδι; — Επιτέλους, λίγη μουσική! (Ten kilometers on foot! A song? — At last, a little music!)
-> - [[τραγούδι|το τραγούδι]] **song** (#613): Σου αρέσει αυτό το τραγούδι; (Do you like this song?)
-> - [[χιλιόμετρο|το χιλιόμετρο]] **kilometer** (#1146): Τρέχω 10 χιλιόμετρα κάθε μέρα.
-> - [[μουσική|η μουσική]] **music** (#1459): Σου αρέσει η μουσική; (Do you like music?)
-> - [[γνώμη|η γνώμη]] **opinion** (#505): Κατά τη γνώμη μου, είσαι όμορφη. (In my opinion, you're beautiful.)
-> - [[επιτέλους]] **at last** (#506): Επιτέλους Παρασκευή.
+> - [[μουσική|η μουσική]] **music** (#1459): Μου αρέσει η μουσική. (I like music.) · start
+> - [[τραγούδι|το τραγούδι]] **song** (#613): Μου αρέσει να λέω τραγούδια. (I like to sing songs.) · want to
+> - [[χιλιόμετρο|το χιλιόμετρο]] **kilometer** (#1146): Δέκα χιλιόμετρα με τα πόδια! (Ten kilometers on foot!) · describe
+> - [[επιτέλους]] **at last** (#506): Επιτέλους, λίγη μουσική! (At last, some music!) · chunk
+> - [[γνώμη|η γνώμη]] **opinion** (#505): Ποια είναι η γνώμη σου; (What's your opinion?) · ask
 
 > [!todo]- Tue · day 128 of 300
 > **Today's line:** Ελιές παντού! Και ένα αμπέλι! — Υποτίθεται ότι είναι της Ελένης. — Μακάρι να είναι! (Olives everywhere! And a vineyard! — Supposedly they're Eleni's. — I hope so!)
-> - [[παντού]] **everywhere** (#507): Το σκυλί του τον ακολουθεί παντού. (His dog follows him everywhere.)
-> - [[εναντίον]] **against** (#508): Κατέθεσε εναντίον του.
-> - [[μακάρι]] **I wish, if only** (#509): Μακάρι να μην ήμουν Καναδέζος. (I wish I weren't Canadian.)
-> - [[υποτίθεται]] **supposedly** (#510)
-> - [[αμπέλι|το αμπέλι]] **vineyard** (#1441): Ξαφνικά είδε μπροστά της ένα αμπέλι γεμάτο σταφύλια.
+> - [[παντού]] **everywhere** (#507): Ελιές παντού! (Olives everywhere!) · start
+> - [[αμπέλι|το αμπέλι]] **vineyard** (#1441): Και ένα αμπέλι! (And a vineyard!) · add
+> - [[υποτίθεται]] **supposedly** (#510): Υποτίθεται ότι είναι της Ελένης. (Supposedly they're Eleni's.) · whose
+> - [[μακάρι]] **I wish, if only** (#509): Μακάρι! (I hope so!) · hope
+> - [[εναντίον]] **against** (#508): Δεν είμαι εναντίον. (I'm not against it.) · not
 
 > [!todo]- Wed · day 129 of 300
 > **Today's line:** Στάσου εκεί. Συνήθως δεν βγάζω φωτογραφίες, αλλά... μια φωτογραφία με την κάμερα! — Μόνο τις ελιές, όχι τα μαλλιά μου! — Υπόσχομαι! (Stand there. I don't usually take photos, but... a photo with the camera! — Only the olives, not my hair! — I promise!)
-> - [[ζώο|το ζώο]] **animal** (#511): Τα άλογα είναι ζώα. (Horses are animals.)
-> - [[κάμερα|η κάμερα]] **camera** (#512): Παρακαλώ δείξτε μου αυτή την κάμερα. (Please show me this camera.)
-> - [[υπόσχομαι]] **I promise** (#513): Υπόσχομαι ότι θα τους βοηθήσω.
-> - [[συνήθως]] **usually** (#514): Πηγαίνει συνήθως στο πάρκο με το σκύλο του. (He usually goes to the park with his dog.)
-> - [[μαλλιά|τα μαλλιά]] **hair** (#515): Τα μαλλιά σας είναι τέλεια. (Your hair is perfect.)
+> - [[συνήθως]] **usually** (#514): Συνήθως δεν βγάζω φωτογραφίες. (I don't usually take photos.) · start
+> - [[κάμερα|η κάμερα]] **camera** (#512): Πού είναι η κάμερα; (Where's the camera?) · ask
+> - [[ζώο|το ζώο]] **animal** (#511): Μου αρέσουν τα ζώα. (I like animals.) · swap
+> - [[μαλλιά|τα μαλλιά]] **hair** (#515): Όχι τα μαλλιά μου! (Not my hair!) · not
+> - [[υπόσχομαι]] **I promise** (#513): Υπόσχομαι! (I promise!) · chunk
 
 > [!todo]- Thu · day 130 of 300
 > **Today's line:** Καλημέρα! Αυτό είναι το χωράφι σας. — Το δικό μας; Πολύ ενδιαφέρον! (Good morning! This is your field. — Ours? Very interesting!)
-> - [[ενδιαφέρον]] **interesting; interest** (#516): Μάλλον δεν είναι ενδιαφέρον. (Maybe it's not interesting.)
-> - [[χωράφι|το χωράφι]] **field** (#1442): Χόρευα στο χωράφι.
-> - [[κανόνας|ο κανόνας]] **rule** (#517): Δεν μπορώ να σας εξηγήσω τον κανόνα. (I can't explain the rule to you.)
-> - [[προκαλώ]] **I cause, I provoke** (#518): Τι προκαλεί την έλξη; (What causes attraction?)
-> - [[μάχη|η μάχη]] **battle** (#519): Κερδίσαμε τη μάχη.
+> - [[χωράφι|το χωράφι]] **field** (#1442): Αυτό είναι το χωράφι σας. (This is your field.) · start
+> - [[ενδιαφέρον]] **interesting; interest** (#516): Πολύ ενδιαφέρον! (Very interesting!) · chunk
+> - [[κανόνας|ο κανόνας]] **rule** (#517): Ποιοι είναι οι κανόνες; (What are the rules?) · ask
+> - [[προκαλώ]] **I cause, I provoke** (#518): Δεν θέλω να προκαλέσω πρόβλημα. (I don't want to cause trouble.) · not
+> - [[μάχη|η μάχη]] **battle** (#519): Δεν είναι μάχη! (It's not a battle!) · not
 
 > [!todo]- Fri · day 131 of 300
 > **Today's line:** Είμαι αγρότης πενήντα χρόνια. — Όντως; Και πώς είναι η γη εδώ; — Καλή. Και το φως είναι τέλειο για ελιές. (I've been a farmer for fifty years. — Really? And how is the land here? — Good. And the light is perfect for olives.)
-> - [[άσχημος]] **ugly, bad** (#520): Ο Τομ είναι άσχημος. (Tom is ugly.)
-> - [[όντως]] **indeed** (#521): Όντως, είχες δίκιο.
-> - [[ασφαλής]] **safe** (#522): Θα είσαι ασφαλής εδώ. (You'll be safe there.)
-> - [[αγρότης|ο αγρότης]] **farmer** (#1443): Δεν είν' αγρότες.
-> - [[φως|το φως]] **light** (#523): Ξέχασε να σβήσει το φως. (He forgot to turn off the light.)
+> - [[αγρότης|ο αγρότης]] **farmer** (#1443): Είμαι αγρότης. (I'm a farmer.) · start
+> - [[όντως]] **indeed** (#521): Όντως; (Really?) · ask
+> - [[φως|το φως]] **light** (#523): Το φως είναι τέλειο. (The light is perfect.) · describe
+> - [[ασφαλής]] **safe** (#522): Εδώ είσαι ασφαλής. (You're safe here.) · describe
+> - [[άσχημος]] **ugly, bad** (#520): Δεν είναι άσχημο! (It's not bad!) · not
 
 > [!todo]- Sat · day 132 of 300
 > **Today's line:** Ένα δώρο από μένα: αυτό το τετράδιο. Ήταν της Ελένης. — Το τέταρτο! Και ούτε το αγόρασα, ούτε το έψαξα! (A gift from me: this notebook. It was Eleni's. — The fourth! And I didn't buy it or even look for it!)
-> - [[σκηνή|η σκηνή]] **scene, stage** (#524): Αυτός έπαιξε Άμλετ στη σκηνή. (He played Hamlet on stage.)
-> - [[δώρο|το δώρο]] **gift** (#525): Έλαβα το δώρο σας. (I received your gift.)
-> - [[αρχηγός|ο αρχηγός]] **leader, chief** (#526): Ο πρωθυπουργός είναι ο αρχηγός της κυβέρνησης. (The prime minister is the head of the government.)
-> - [[αγοράζω]] **I buy** (#527): Θα αγοράσω αυτό το βιβλίο. (I'm going to buy this book.)
-> - [[βάση|η βάση]] **base, basis** (#528): Κατά βάση, αυτό είναι το ίδιο και ταυτό.
+> - [[δώρο|το δώρο]] **gift** (#525): Ένα δώρο από μένα. (A gift from me.) · start
+> - [[αγοράζω]] **I buy** (#527): Δεν το αγόρασα. (I didn't buy it.) · not
+> - [[σκηνή|η σκηνή]] **scene, stage** (#524): Τι σκηνή! (What a scene!) · chunk
+> - [[αρχηγός|ο αρχηγός]] **leader, chief** (#526): Είσαι η αρχηγός τώρα. (You're the leader now.) · who
+> - [[βάση|η βάση]] **base, basis** (#528): Αυτή είναι η βάση μας. (This is our base.) · story
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

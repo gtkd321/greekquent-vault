@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **the future** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Θα ___ · Θέλω να ___ (I'll ___ · I want to ___)
 
 > [!todo]- Mon · day 271 of 300
 > **Today's line:** Έλα μαζί μου. Η τοποθεσία: το δέντρο της Ελένης. — Γιατί εδώ; Τι ημερομηνία είναι σήμερα; — Η μέρα που βρήκαμε το κουτί, πριν από έξι μήνες. (Come with me. The place: Eleni's tree. — Why here? What's the date today? — The day we found the box, six months ago.)
-> - [[τοποθεσία|η τοποθεσία]] **location** (#1224): Ποια είναι η τοποθεσία της χώρας;
-> - [[κενός]] **empty** (#1225): Δύο θέσεις έμειναν κενές.
-> - [[παρουσία|η παρουσία]] **presence** (#1226): Είδα πολλά πράγματα με την παρουσία μου εκεί.
-> - [[σαφής]] **clear** (#1227): Να κάνω πιο σαφή τη θέση μου. (Let me make my position clear.)
-> - [[ημερομηνία|η ημερομηνία]] **date** (#1228): Γράψτε την ημερομηνία γέννησής σας. (Write the date of your birth.)
+> - [[ημερομηνία|η ημερομηνία]] **date** (#1228): Τι ημερομηνία είναι σήμερα; (What's the date today?) · start
+> - [[τοποθεσία|η τοποθεσία]] **location** (#1224): Η τοποθεσία: το δέντρο. (The location: the tree.) · story
+> - [[σαφής]] **clear** (#1227): Είναι σαφές. (It's clear.) · describe
+> - [[παρουσία|η παρουσία]] **presence** (#1226): Η παρουσία σου είναι δώρο. (Your presence is a gift.) · describe
+> - [[κενός]] **empty** (#1225): Μια κενή σελίδα. (A blank page.) · describe
 
 > [!todo]- Tue · day 272 of 300
 > **Today's line:** Μαρία, η φιλία μας έγινε αγάπη. — Νίκο... τι κάνεις; Μου κόβεις την όρεξη! Είμαι τόσο νευρική! (Maria, our friendship became love. — Niko... what are you doing? You're making me lose my appetite! I'm so nervous!)
-> - [[γενικός]] **general** (#1229): Είναι η τελική μας γενική πρόβα και τη θέλω να είναι άψογη.
-> - [[επηρεάζω]] **I affect** (#1230): Πως σε επηρεάζει αυτή;
-> - [[όρεξη|η όρεξη]] **appetite** (#1231): Έχεις όρεξη για μιά βόλτα με ποδήλατο; (Do you fancy going for a bike ride?)
-> - [[φιλία|η φιλία]] **friendship** (#1232): Πιστεύω στη φιλία.
-> - [[φύλακας|ο φύλακας]] **guard** (#1234)
+> - [[φιλία|η φιλία]] **friendship** (#1232): Η φιλία μας έγινε αγάπη. (Our friendship became love.) · start
+> - [[όρεξη|η όρεξη]] **appetite** (#1231): Μου κόβεις την όρεξη! (You're spoiling my appetite!) · chunk
+> - [[γενικός]] **general** (#1229): Γενικά, είμαι καλά. (In general, I'm fine.) · describe
+> - [[επηρεάζω]] **I affect** (#1230): Με επηρεάζεις. (You affect me.) · new verb
+> - [[φύλακας|ο φύλακας]] **guard** (#1234): Ο φύλακας του δέντρου. (The tree's guardian.) · story
 
 > [!todo]- Wed · day 273 of 300
 > **Today's line:** Θα το κάνω επίσημο: θέλεις να με παντρευτείς; — Ωχ, το στομάχι μου! ... Ναι! Ναι! (I'll make it official: will you marry me? — Oh, my stomach! ... Yes! Yes!)
-> - [[επίσημος]] **official** (#1235): Δόθηκε σε χρήση η νέα επίσημη ιστοσελίδα.
-> - [[υπάλληλος|ο υπάλληλος]] **employee** (#1236): Είχαν γίνει υπάλληλοι.
-> - [[σύνορο|το σύνορο]] **border** (#1237): Αυτός πέρασε τα σύνορα.
-> - [[στομάχι|το στομάχι]] **stomach** (#1238): Το Κούκι κοιμάται στο στομάχι μου. (Cookie is sleeping on my stomach.)
-> - [[ασθένεια|η ασθένεια]] **illness** (#1239): Ήταν απών λόγω ασθένειας.
+> - [[επίσημος]] **official** (#1235): Θα το κάνω επίσημο. (I'll make it official.) · start
+> - [[στομάχι|το στομάχι]] **stomach** (#1238): Ωχ, το στομάχι μου! (Oh, my stomach!) · chunk
+> - [[υπάλληλος|ο υπάλληλος]] **employee** (#1236): Δεν θέλω να είμαι υπάλληλος. (I don't want to be an employee.) · want to
+> - [[σύνορο|το σύνορο]] **border** (#1237): Χωρίς σύνορα! (Without borders!) · not
+> - [[ασθένεια|η ασθένεια]] **illness** (#1239): Δεν είναι ασθένεια, είναι αγάπη! (It's not an illness, it's love!) · not
 
 > [!todo]- Thu · day 274 of 300
 > **Today's line:** Και τώρα, σαμπάνια κάτω από το φεγγάρι! — Δεν μπορώ, κλαίω από χαρά! (And now, champagne under the moon! — I can't, I'm crying with joy!)
-> - [[κλαίω]] **I cry** (#1240): Το μωρό κλαίει γιατί πεινάει. (The baby is crying because it is hungry.)
-> - [[εκατοντάδα|η εκατοντάδα]] **hundred** (#1241)
-> - [[σαμπάνια|η σαμπάνια]] **champagne** (#1242): Σαμπάνια, παρακαλώ.
-> - [[φεγγάρι|το φεγγάρι]] **moon** (#1244): Το φεγγάρι λάμπει.
-> - [[αυτί|το αυτί]] **ear** (#1245): Με τρώει τ' αυτί μου.
+> - [[σαμπάνια|η σαμπάνια]] **champagne** (#1242): Σαμπάνια! (Champagne!) · start
+> - [[φεγγάρι|το φεγγάρι]] **moon** (#1244): Κάτω από το φεγγάρι. (Under the moon.) · where
+> - [[κλαίω]] **I cry** (#1240): Κλαίω από χαρά! (I'm crying with joy!) · why
+> - [[εκατοντάδα|η εκατοντάδα]] **hundred** (#1241): Εκατοντάδες αστέρια. (Hundreds of stars.) · describe
+> - [[αυτί|το αυτί]] **ear** (#1245): Στο αυτί μου. (In my ear.) · where
 
 > [!todo]- Fri · day 275 of 300
 > **Today's line:** Δεν χρειάζεται να μιλήσεις. Το βλέμμα σου τα λέει όλα. — Νίκο, σου χρωστάω τόσα. — Τίποτα. Μόνο μια ζωή μαζί. (You don't need to say anything. Your look says it all. — Niko, I owe you so much. — Nothing. Just a life together.)
-> - [[χρωστάω]] **I owe** (#1246): Δεν ξέρεις τι σου χρωστάω. (You don't know what I owe you.)
-> - [[δόκτωρ|ο δόκτωρ]] **doctor (title)** (#1247)
-> - [[βλέμμα|το βλέμμα]] **look, gaze** (#1248): Δεν μπορώ να ξεχάσω το βλέμμα της.
-> - [[εργαλείο|το εργαλείο]] **tool** (#1249): Χρειάζομαι τα εργαλεία μου, για να το φτιάξω. (I need my tools to fix it.)
-> - [[κυνήγι|το κυνήγι]] **hunting** (#1250): Του αρέσει το κυνήγι.
+> - [[βλέμμα|το βλέμμα]] **look, gaze** (#1248): Το βλέμμα σου τα λέει όλα. (Your look says it all.) · start
+> - [[χρωστάω]] **I owe** (#1246): Σου χρωστάω τόσα. (I owe you so much.) · thanks
+> - [[εργαλείο|το εργαλείο]] **tool** (#1249): Θα φέρω τα εργαλεία. (I'll bring the tools.) · when
+> - [[δόκτωρ|ο δόκτωρ]] **doctor (title)** (#1247): Δόκτωρ Νίκος! (Doctor Nikos!) · chunk
+> - [[κυνήγι|το κυνήγι]] **hunting** (#1250): Το κυνήγι του θησαυρού τελείωσε. (The treasure hunt is over.) · story
 
 > [!todo]- Sat · day 276 of 300
 > **Today's line:** Λοιπόν; Μένουμε στο χωριό; — Μαντεύω ότι ξέρεις την απάντηση. Συνηθίζω την ιδέα... και μου αρέσει! (So? Are we staying in the village? — I guess you know the answer. I'm getting used to the idea... and I like it!)
-> - [[αμαρτία|η αμαρτία]] **sin** (#1251): Είναι αμαρτία να πετάς φαγητό. (It is a sin to throw food away.)
-> - [[κατεύθυνση|η κατεύθυνση]] **direction** (#1252): Από ποια κατεύθυνση;
-> - [[συνηθίζω]] **I get used to** (#1253): Η Λεϊλά ήταν μια συνηθισμένη νοικοκυρά.
-> - [[μηχάνημα|το μηχάνημα]] **machine** (#1254): Ο υπολογιστής είναι πολύπλοκο μηχάνημα.
-> - [[μαντεύω]] **I guess** (#1255)
+> - [[μαντεύω]] **I guess** (#1255): Μαντεύω την απάντηση. (I can guess the answer.) · start
+> - [[συνηθίζω]] **I get used to** (#1253): Συνηθίζω την ιδέα. (I'm getting used to the idea.) · new verb
+> - [[κατεύθυνση|η κατεύθυνση]] **direction** (#1252): Μια νέα κατεύθυνση. (A new direction.) · describe
+> - [[μηχάνημα|το μηχάνημα]] **machine** (#1254): Θέλω να αγοράσω ένα μηχάνημα. (I want to buy a machine.) · want to
+> - [[αμαρτία|η αμαρτία]] **sin** (#1251): Είναι αμαρτία να φύγεις! (It would be a shame to leave!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

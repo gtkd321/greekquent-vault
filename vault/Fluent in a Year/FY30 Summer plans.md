@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **summer plans** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Το καλοκαίρι θα ___ (In the summer I'll ___)
 
 > [!todo]- Mon · day 163 of 300
 > **Today's line:** Η Ελένη έρχεται! Και το σπίτι; — Το απόγευμα καθαρίζουμε. — Και μετά, ησυχία! (Eleni is coming! And the house? — This afternoon we clean. — And afterwards, some peace and quiet!)
-> - [[παπούτσι|το παπούτσι]] **shoe** (#669): Τα παπούτσια σας είναι εδώ. (Your shoes are here.)
-> - [[ησυχία|η ησυχία]] **quiet, peace** (#671): Είπε στους μαθητές να κάνουν ησυχία.
-> - [[απόγευμα|το απόγευμα]] **afternoon** (#672): Θα σου τηλεφωνήσω τ' απόγευμα. (I'll call you in the evening.)
-> - [[προφέρω]] **I pronounce** (#1468): Πώς προφέρεται το όνομά σου;
-> - [[ταιριάζω]] **I match, I fit** (#673): Σου ταιριάζει. (That looks good on you.)
+> - [[απόγευμα|το απόγευμα]] **afternoon** (#672): Το απόγευμα καθαρίζουμε. (This afternoon we're cleaning.) · start
+> - [[ησυχία|η ησυχία]] **quiet, peace** (#671): Και μετά, ησυχία! (And then, peace and quiet!) · when
+> - [[παπούτσι|το παπούτσι]] **shoe** (#669): Πού είναι τα παπούτσια μου; (Where are my shoes?) · ask
+> - [[ταιριάζω]] **I match, I fit** (#673): Ταιριάζουν με το φόρεμα. (They go with the dress.) · describe
+> - [[προφέρω]] **I pronounce** (#1468): Πώς το προφέρεις; (How do you pronounce it?) · ask
 
 > [!todo]- Tue · day 164 of 300
 > **Today's line:** Βήμα βήμα, το σπίτι γίνεται ωραίο. — Μαρία, άκου: το νούμερο της πτήσης μου. Τον Ιούλιο έρχομαι κι εγώ! (Step by step, the house is getting beautiful. — Maria, listen: my flight number. In July I'm coming too!)
-> - [[διευθυντής|ο διευθυντής]] **director, manager** (#674): Ο Θωμάς προάχθηκε σε διευθυντή.
-> - [[προσωπικό|το προσωπικό]] **staff** (#675): Είναι πολύ προσωπικό.
-> - [[νούμερο|το νούμερο]] **number, size** (#676): Τι νούμερο παπούτσι φοράς; (What size shoes do you wear?)
-> - [[βήμα|το βήμα]] **step** (#678): Ένα βήμα τη φορά. (One step at a time.)
-> - [[επαναλαμβάνω]] **I repeat** (#1469): Επανέλαβε την ερώτηση.
+> - [[βήμα|το βήμα]] **step** (#678): Βήμα βήμα. (Step by step.) · start
+> - [[νούμερο|το νούμερο]] **number, size** (#676): Το νούμερο της πτήσης μου. (My flight number.) · story
+> - [[επαναλαμβάνω]] **I repeat** (#1469): Επανάλαβε, παρακαλώ. (Repeat that, please.) · please
+> - [[διευθυντής|ο διευθυντής]] **director, manager** (#674): Ο διευθυντής μου είπε ναι. (My manager said yes.) · who
+> - [[προσωπικό|το προσωπικό]] **staff** (#675): Το προσωπικό θα δουλεύει χωρίς εμένα. (The staff will work without me.) · not
 
 > [!todo]- Wed · day 165 of 300
 > **Today's line:** Απίστευτο! Ο Νίκος έρχεται! — Τι; Μίλα δυνατά, παιδί μου! — Ο ΝΙΚΟΣ ΕΡΧΕΤΑΙ! (Unbelievable! Nikos is coming! — What? Speak up, my child! — NIKOS IS COMING!)
-> - [[απίστευτος]] **unbelievable** (#679): Είσαι απίστευτος.
-> - [[δυνατά]] **loudly, strongly** (#681): Παρακαλώ, μιλήστε λίγο πιο δυνατά. (Please, speak a little louder.)
-> - [[εκτιμώ]] **I appreciate, I estimate** (#682): Το εκτιμώ αυτό.
-> - [[εντολή|η εντολή]] **order, command** (#683): Ο Θωμάς έδωσε εντολές.
-> - [[τέσσερις]] **four** (#684): Περπατάω πάνω από τέσσερις ώρες. (I have been walking for over four hours.)
+> - [[απίστευτος]] **unbelievable** (#679): Απίστευτο! (Unbelievable!) · start
+> - [[δυνατά]] **loudly, strongly** (#681): Μίλα δυνατά! (Speak up!) · please
+> - [[τέσσερις]] **four** (#684): Θα είμαστε τέσσερις. (There will be four of us.) · answer
+> - [[εκτιμώ]] **I appreciate, I estimate** (#682): Το εκτιμώ πολύ. (I really appreciate it.) · thanks
+> - [[εντολή|η εντολή]] **order, command** (#683): Εντολή της γιαγιάς! (Grandma's orders!) · chunk
 
 > [!todo]- Thu · day 166 of 300
 > **Today's line:** Πού είναι ο σκύλος; Στο δάσος; — Δεν ξέρω. Είναι χαμένος! (Where's the dog? In the woods? — I don't know. He's lost!)
-> - [[σβήνω]] **I erase, I turn off** (#1470): Μη σβήνετε το φως.
-> - [[εύκολα]] **easily** (#685): Τα Ισπανικά είναι εύκολα. (Spanish is easy.)
-> - [[απόδειξη|η απόδειξη]] **proof, receipt** (#686): Δώσ' μου μια απόδειξη, σε παρακαλώ. (Give me a receipt, please.)
-> - [[δάσος|το δάσος]] **forest** (#687): Ο πρίγκιπας χάθηκε στο δάσος. (The prince was lost in the woods.)
-> - [[χαμένος]] **lost** (#688): Χαμένος κόπος αυτό που κάνεις.
+> - [[χαμένος]] **lost** (#688): Ο σκύλος είναι χαμένος! (The dog is lost!) · start
+> - [[δάσος|το δάσος]] **forest** (#687): Είναι στο δάσος; (Is he in the woods?) · ask
+> - [[εύκολα]] **easily** (#685): Θα τον βρούμε εύκολα. (We'll find him easily.) · hope
+> - [[σβήνω]] **I erase, I turn off** (#1470): Σβήσε το φως. (Turn off the light.) · please
+> - [[απόδειξη|η απόδειξη]] **proof, receipt** (#686): Εδώ είναι η απόδειξη. (Here's the receipt.) · chunk
 
 > [!todo]- Fri · day 167 of 300
 > **Today's line:** Τον βρήκα! Ήταν πάνω σε μια πέτρα και φοβόταν. — Τον σώσατε! Πράγματι, είστε ήρωας! (I found him! He was on a rock and he was scared. — You saved him! You really are a hero!)
-> - [[σώζω]] **I save** (#689): Οι γιατροί σώζουν ζωές.
-> - [[μαθήτρια|η μαθήτρια]] **student (female)** (#1471): Είμαι μαθήτρια.
-> - [[διαταγή|η διαταγή]] **order (command)** (#691): Ακολουθώ διαταγές.
-> - [[γλώσσα|η γλώσσα]] **language, tongue** (#692): Οι ξένες γλώσσες μου αρέσουν. (I like foreign languages.)
-> - [[πράγματι]] **indeed** (#693): Είναι πράγματι εκπληκτικό! (It's really amazing!)
+> - [[σώζω]] **I save** (#689): Τον σώσατε! (You saved him!) · start
+> - [[πράγματι]] **indeed** (#693): Πράγματι, είστε ήρωας! (Indeed, you're a hero!) · chunk
+> - [[μαθήτρια|η μαθήτρια]] **student (female)** (#1471): Είμαι καλή μαθήτρια. (I'm a good student.) · who
+> - [[γλώσσα|η γλώσσα]] **language, tongue** (#692): Μαθαίνω μια νέα γλώσσα. (I'm learning a new language.) · swap
+> - [[διαταγή|η διαταγή]] **order (command)** (#691): Διαταγή της θείας! (Auntie's orders!) · chunk
 
 > [!todo]- Sat · day 168 of 300
 > **Today's line:** Σαν όνειρο: είναι εδώ! Καλώς ήρθες, Ελένη! — Ευχαριστώ, παιδί μου. Το πρωινό μου στο χωριό, μετά από τόσα χρόνια... (It's like a dream: they're here! Welcome, Eleni! — Thank you, my child. My breakfast in the village, after so many years...)
-> - [[όνειρο|το όνειρο]] **dream** (#694): Το όνειρό μου είναι να πετάξω. (My dream is to fly.)
-> - [[πρωινό|το πρωινό]] **breakfast** (#695): Έφαγα τοστ για πρωϊνό. (I ate toast for breakfast.)
-> - [[ιατρικός]] **medical** (#696): Τελείωσε την ιατρική σχολή.
-> - [[προσφέρω]] **I offer** (#697): Νομίζω πως έχω πολλά να προσφέρω.
-> - [[ενοχλώ]] **I bother** (#698): Γιατί σας ενοχλεί;
+> - [[όνειρο|το όνειρο]] **dream** (#694): Σαν όνειρο! (Like a dream!) · start
+> - [[πρωινό|το πρωινό]] **breakfast** (#695): Το πρωινό μου στο χωριό. (My breakfast in the village.) · story
+> - [[προσφέρω]] **I offer** (#697): Σου προσφέρω ένα καφέ. (I'm offering you a coffee.) · give
+> - [[ενοχλώ]] **I bother** (#698): Ενοχλώ; (Am I bothering you?) · polite
+> - [[ιατρικός]] **medical** (#696): Ιατρικά, είναι καλά. (Medically, she's fine.) · describe
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

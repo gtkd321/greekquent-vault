@@ -1,5 +1,5 @@
 {
-"release": "2026-12-10c",
+"release": "2026-12-10d",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -50,11 +50,11 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "9c34eb72dd2aa8c29d13f04a56e332f0488221059ad97e9de7f7731da6c3409f",
-"size": 819431
+"sha256": "3cbfbf59d5d1efaabad816783ded0a4ec7c7f62af7f090c0cb5783dfca042c95",
+"size": 822321
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
-"sha256": "49b618c1af5af2b1d7ea24179393e5287e2a2d98f14937806614e3863661fa6a",
+"sha256": "6ba6e3c236ef91b1db73ce3ae7b518694acceeb259871a3854b26b9cdfcb4dfe",
 "size": 374
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
@@ -62,8 +62,8 @@
 "size": 272119
 },
 ".obsidian/plugins/greekquent-student-layout/styles.css": {
-"sha256": "37fa210ef90a427b8aab1c6a0bdae72007cbaef3701d50750bfe4d79ed4f08e3",
-"size": 114624
+"sha256": "8f0e5207acb6f0412c44fa4dac4946c95ff6b441ba3e15a5c5452068581ec5c8",
+"size": 115329
 },
 ".obsidian/plugins/greekquent-student-layout/verbs.json": {
 "sha256": "00e00b6ade1bfc6dc9bdc85b7daef690e8a4a0e3cbb2b57ae0c9e0596c27767d",
@@ -166,8 +166,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "9f63a6108b0bce518659166e022a9b1567698ae826e5505153a9d4eaf88009be",
-"size": 77760
+"sha256": "9c636c23083214895eac298d5342abe13f2aec54732bb907fbf739b907a5697d",
+"size": 78291
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "270a87b8416f52e2fe5bc2df29fccd7be6b751cacea5a357906f5da98c1c57ba",
@@ -210,36 +210,36 @@
 "size": 10063
 },
 "Fluent in a Year/FY01 Whats in your bag.md": {
-"sha256": "d658747e303bf0eea9a9764b8b3ae7c0cbb675038d84f93d4fa1bba62adf08d0",
-"size": 7621
+"sha256": "9c39f88221667deb62f7596a1b9b5af1272521ed2dfc01804f4586cdc9c3c037",
+"size": 7898
 },
 "Fluent in a Year/FY02 Guest at home.md": {
-"sha256": "b4eb65ded5b4195aa48bc81d85094ed75e002e0b1bbdd4ae2b04915bd58f3368",
-"size": 10302
+"sha256": "733027ce5c407ea9df012511e1029766f70dd4e01d6b3be32a22388284b5a7a9",
+"size": 10506
 },
 "Fluent in a Year/FY03 Making plans.md": {
-"sha256": "f067fc3b7de7ef79271821b9b74fd6be6f5a121469feaa01e6b6625c12827b60",
-"size": 9570
+"sha256": "b2882d31f47768314edef98a43642999f8149e466de62e051885468feaeb50fa",
+"size": 9669
 },
 "Fluent in a Year/FY04 Postcards.md": {
-"sha256": "aa2b7a8be9bb67ddeecf8f94cffc3dd80a702c68bd36db9129755c9f5241abc7",
-"size": 10521
+"sha256": "2125befe26c7ed14dd8c895863e63b1e95e848c455fd620384423c0b7e4b1761",
+"size": 11178
 },
 "Fluent in a Year/FY05 A thankful table no class this week.md": {
-"sha256": "b175ad49ca4881ba535d5a48f959f29f1aa4846c7f7c917cc6f4d9b7d530f0a2",
-"size": 10278
+"sha256": "619f3f874e8489145548985b66ac9c2bd79f2534c5f04a9cce56fff32befd645",
+"size": 10421
 },
 "Fluent in a Year/FY06 Lost and found.md": {
-"sha256": "ad3f0e80b2f06fca5ce1f5597e0071245e25646374b34c556b4915991fc38b0a",
-"size": 9805
+"sha256": "ad9bb0df8e7ea5bb40793bf9b7aef5d9fdc4d6fd8ae1d6eeee2172be9520574b",
+"size": 9838
 },
 "Fluent in a Year/FY07 Coffee plans.md": {
-"sha256": "72803594fd87413b052cc99b0f22cd03e80294f8e214e891e845885c383ab885",
-"size": 9924
+"sha256": "4d0b9c1041f8ec4584921c593aab93ba74aa4fa89d1bc1fc02fb02d217bf25e0",
+"size": 10119
 },
 "Fluent in a Year/FY08 Who are you.md": {
-"sha256": "4aa1001f0ac10913b8fd3b1c3dc8707f2558ce50b9cd4ddbe51460c32b39459e",
-"size": 10157
+"sha256": "87c9ba26cd8316a7efcbb4ed52d094dee0d60465870eaa4a6e3f122926a25ae2",
+"size": 10447
 },
 "Fluent in a Year/FY09 Rest week Christmas.md": {
 "sha256": "5a81e79cd583d936fbc187db519191cadf6b4ad45ba2158f84038e2c64d5b89a",
@@ -250,172 +250,172 @@
 "size": 788
 },
 "Fluent in a Year/FY11 Who has the coin.md": {
-"sha256": "cd9cf1e159c60cb441df44a4b83a697d268e62cf553db2e9982e58c465281da7",
-"size": 10257
+"sha256": "08a9dc9f64aade82ee66db8d8bc06f7614014049207054f3121ddd3483c13168",
+"size": 10279
 },
 "Fluent in a Year/FY12 My family.md": {
-"sha256": "981d4061589709f2105eda83eb747cd8bfc0e13d7dc3b0e4415a40a433ce3aee",
-"size": 10239
+"sha256": "e9b9894489a16f26eb575e8466381385a33fc4f92520d2abbbf34ca238684fa1",
+"size": 10303
 },
 "Fluent in a Year/FY13 My day.md": {
-"sha256": "0904632638a19171b498853517601f3ae77e79ddfc6ccc009de30b9ca5742b6f",
-"size": 10897
+"sha256": "3ad15173579f23bf8f885f979a3acb17248f397d28c5446b398327caa32f9898",
+"size": 11280
 },
 "Fluent in a Year/FY14 Going places.md": {
-"sha256": "100b10bad3b949e3591ab0d23be6ebe5f0119b31f9cff74503eb10af68480ca7",
-"size": 9952
+"sha256": "c57c3c6fe2f277b0994e950d6ec63a3e9d8f2ee4e833d455bfdec79e983ac2b8",
+"size": 10179
 },
 "Fluent in a Year/FY15 At the laiki.md": {
-"sha256": "84c48f1679ddcf39ad1fde32683e6ed811cd35c869d168e48867d4b74c222600",
-"size": 9969
+"sha256": "a07492e4acc28198d7d265768f4c65969cd84120531173173ade1721522434d8",
+"size": 10282
 },
 "Fluent in a Year/FY16 At the taverna.md": {
-"sha256": "139f19924dc199834747ef3d6ec3e886e6f51afa29923e64b8c3fb36546bf0c1",
-"size": 9520
-},
-"Fluent in a Year/FY17 Time and days.md": {
-"sha256": "b1195d481dc20e18ca1fe9553a1a4634a7f9b7ffaf1b93983513a50eba1f850d",
-"size": 9870
-},
-"Fluent in a Year/FY18 Do you speak Greek.md": {
-"sha256": "ca47c3cd0f8ef8f1f2979160fdac34138a4a28a3ca73a89bd347d5280e4a21f0",
-"size": 9968
-},
-"Fluent in a Year/FY19 Midyear check.md": {
-"sha256": "ed2c796ce7f453769860e0faecf20ed89cf430f870c92a748ecb8e8e1a914f52",
-"size": 10356
-},
-"Fluent in a Year/FY20 Weekend plans.md": {
-"sha256": "1a20df24a0308eaff138509012b790355ddaa94b43b7ed1784b65c40ed5c7016",
-"size": 9951
-},
-"Fluent in a Year/FY21 Weather.md": {
-"sha256": "fc618adebef462a529a145aa0d43a9d76530991a596be9af79161b7f2cd403e6",
-"size": 9512
-},
-"Fluent in a Year/FY22 Directions.md": {
-"sha256": "f0e3497220cc4f87e9cbdd3ee9c3d70b1d8390a0986c9204afb44a54a8ca708e",
-"size": 10227
-},
-"Fluent in a Year/FY23 My house.md": {
-"sha256": "405263139a089973c1a84965cfbb4c28d758e77a8e6210a72dd7dfa10a45586f",
-"size": 10214
-},
-"Fluent in a Year/FY24 Likes and hobbies.md": {
-"sha256": "4586f5977667d5d6e7b751b68ef80f40362b02431939359ad7ecd9fb698e95b2",
+"sha256": "fb9466e32d7a4fcabd08954113dad90b0940ffa8d8d68f9bbadf8dd3acc4402b",
 "size": 9663
 },
+"Fluent in a Year/FY17 Time and days.md": {
+"sha256": "9351cdb7dd83dea2710b0b3cf1831e68e98464624b9c7d4c6935b4513470ace8",
+"size": 9942
+},
+"Fluent in a Year/FY18 Do you speak Greek.md": {
+"sha256": "47c4f74fce5fe90bc35f916aa9c3e6dab43451d5f6d84835403d4cac82051ef5",
+"size": 10174
+},
+"Fluent in a Year/FY19 Midyear check.md": {
+"sha256": "7ea0f42eb159bb3c7ed6896d87d5546953060b43a544f79135b05ad3c840d600",
+"size": 10692
+},
+"Fluent in a Year/FY20 Weekend plans.md": {
+"sha256": "c59a6e6312b19d06c6059bcb2388c9f05e8b9db50be126bc0b8a4f038b1637c7",
+"size": 10259
+},
+"Fluent in a Year/FY21 Weather.md": {
+"sha256": "d747e9af949fa299f94060d9cc6b65e7950ed583602c4bb8c087a8594854e751",
+"size": 9856
+},
+"Fluent in a Year/FY22 Directions.md": {
+"sha256": "f483589cb22173173cf4dcea60f73ba96baa504bfbdee0b13b987bc4d82fc107",
+"size": 10354
+},
+"Fluent in a Year/FY23 My house.md": {
+"sha256": "a6242b7259cc3c9ffef1d7311ee62cb59f532380a0c0a98724df8978a223a068",
+"size": 10251
+},
+"Fluent in a Year/FY24 Likes and hobbies.md": {
+"sha256": "1f776032fd1bf4f43330a09f3de2ab494c2944f6cfccb98ae19e9ca47b8fadfa",
+"size": 9610
+},
 "Fluent in a Year/FY25 When I was little.md": {
-"sha256": "fbca2a39fc50231f1e7668727364f283d4a0ac01f7951642e222e6d84e0c233f",
-"size": 10002
+"sha256": "d755d9089478615514c3e75ec64626237db39e784608dba55827e28c7bd1b760",
+"size": 10342
 },
 "Fluent in a Year/FY26 Last weekend.md": {
-"sha256": "afe3da9b1ebe7868c0fe2036d48e93e1cc1ba73c93dcb4e50a064f5264c5d80a",
-"size": 9669
+"sha256": "598811920fd4dce9d53bf306e3e36871de0d0ce0cc9abfc863b2a834d84ea284",
+"size": 9965
 },
 "Fluent in a Year/FY27 Easter.md": {
-"sha256": "c9c4e13023702b6158c0d862a8f1825de8dcbdb671727fe0c90fa74f7b885bc5",
-"size": 10036
+"sha256": "ff9c4501b19c1a4ef3661f067e6f6eb29f1f3ce261173fc52c92869cd2d4beb5",
+"size": 10238
 },
 "Fluent in a Year/FY28 At the pharmacy.md": {
-"sha256": "282773e4f88f02f84c4ed9ffeb1e4b093855e50c402a9fd6e288bb38c39dcbfd",
-"size": 10811
+"sha256": "607ab6bc5040864dc159dcf61c2f4b727f6d9dc506e085888f5ef0571f9e36f3",
+"size": 10916
 },
 "Fluent in a Year/FY29 A year of Greek so far.md": {
-"sha256": "34037896d289284965708cacba309b09c3a970d093069c7dd2febf2857fca97b",
-"size": 10464
+"sha256": "bed383f18d48101274a4eeec989eefb1d3239016cd45b8e1635f9f00caec9a76",
+"size": 10578
 },
 "Fluent in a Year/FY30 Summer plans.md": {
-"sha256": "b6454465cc99cbd3acefe30a19234fe11c6822b6850e8b0292ae853f4e085ee4",
-"size": 9168
+"sha256": "d55d6fa9b4bbc2374a94424a3a82bab84671a400b67db8beb10510d0db15e6c1",
+"size": 9522
 },
 "Fluent in a Year/FY31 At the beach.md": {
-"sha256": "2a2971cc1b89b055dd99db2f8a93b7a5a3bd77029da91a57dba0629c3bb3b183",
-"size": 9792
+"sha256": "736fdfbff17b2b1b3be13b2f1f7a1187acc24919ad43e1459c89f3609f9681d9",
+"size": 9858
 },
 "Fluent in a Year/FY32 Ferry tickets.md": {
-"sha256": "8919754e139f6b751524d7711717b03b73c49af023d2f4c85eec2344cd808f48",
-"size": 9639
+"sha256": "9483bd129b3993bd16245bd21cf3122f5e9742d912584bcf002793710db4a6d4",
+"size": 10110
 },
 "Fluent in a Year/FY33 At the hotel.md": {
-"sha256": "79c1836cd45f76a6345b50a7bd4ae691151b5120e72c6fb00e70a758c9af8087",
-"size": 9261
+"sha256": "64706131a34f3def9cf2097d9d678b493e4d21394d2d6ba16ef031b5b7621bc3",
+"size": 9366
 },
 "Fluent in a Year/FY34 Cooking.md": {
-"sha256": "49c17965150e57c606eee06990b01edf6c88d80eb5e2d2bbdb5e4d9656637341",
-"size": 9862
+"sha256": "65e0fc2263ca0d0974fe89f96e7e0374efb74112acd978d269be44c8576f6a61",
+"size": 10162
 },
 "Fluent in a Year/FY35 Body and health.md": {
-"sha256": "7a089c933609288eeb57c25dd6badbc27367cc9d3cd2e36f4e21120f15894ffa",
-"size": 9348
+"sha256": "86356db11e177b13471a53210216ef0301c8706fb3fb4f55b319486d4b35b5a5",
+"size": 9907
 },
 "Fluent in a Year/FY36 Work.md": {
-"sha256": "f15172feaadf25f5bdd487ed5625a767b99a005d42d0749c79dddc9054fc8189",
-"size": 9941
+"sha256": "3d6ca5fd63d8a5cdbd3a3976b77e0c81e42284e189fd35954a5f7edfcffebcdb",
+"size": 9961
 },
 "Fluent in a Year/FY37 Learning.md": {
-"sha256": "46d025db612a6ca422cb85ce5923898749dccf957ac9510659461f8f8aa7fff9",
-"size": 9492
+"sha256": "050e01e7e1df1c453712f72386290a631d934243e16b3c4cfb801ab6bc4d6700",
+"size": 9495
 },
 "Fluent in a Year/FY38 Feelings.md": {
-"sha256": "bad2944f72582cdaf14858d563d48e1bdbb5b7bdbbce60f0c5689dc4d5b95f06",
-"size": 8933
+"sha256": "a094d6617c40be894a4c7e99be3ee2952f949b7f5b26d561942bd678314bb10c",
+"size": 9384
 },
 "Fluent in a Year/FY39 Town and country.md": {
-"sha256": "b3fbca815ae0844d7ee4ba9a5e9defb408aafa8f1c228aaadeb70257ecd9a14c",
-"size": 9624
+"sha256": "148f1f9db2c11e6889576608daf7e623d7ceecaa088ed6937b7b9673e162f403",
+"size": 9937
 },
 "Fluent in a Year/FY40 Getting around.md": {
-"sha256": "7bb2305b851f470c9678c73e8097fa4f01773eb5360ce7d5c423e3037d23aaa7",
-"size": 9846
+"sha256": "de63b88c09ebcaeecaace987665a880adc9b838c3018bb08353d9c62083da659",
+"size": 10284
 },
 "Fluent in a Year/FY41 On the phone.md": {
-"sha256": "a727d55e703b815e4ab329ae109459b800e8f236760c47525d3f35b6a5676546",
-"size": 9401
+"sha256": "ebecc53d802acca5ef1d588f09016ab5f199e4a4bb4901c0f71d91da2ce3eda9",
+"size": 9490
 },
 "Fluent in a Year/FY42 Clothes.md": {
-"sha256": "47d516a30cffaf41d933128fb90fac7dfb8e842a8d8ad5d113a580fbd9cf85ad",
-"size": 9568
+"sha256": "8efdd3dafb087c21b55924b523f35e759ce8a35dbf597e1744b4646ce1cb9242",
+"size": 9887
 },
 "Fluent in a Year/FY43 Sport.md": {
-"sha256": "339df1ffb8905b9c1b55cca9693ff9e66786c59fb547fc8840d8d5adc3be3db7",
-"size": 9086
+"sha256": "ee391cc1c7dc92c341907c7b63f66c5346db4164b28831ebfd6993430ba0c361",
+"size": 9663
 },
 "Fluent in a Year/FY44 Films and music.md": {
-"sha256": "cf9a3265deff29c176e0cc31fb50f74802df46a9014dfda465a5a865eb964171",
-"size": 9598
+"sha256": "64f8bba82f79bbddeef8b5d7cb984d3a71adc87b8f7106939f15a3b287fefba9",
+"size": 9789
 },
 "Fluent in a Year/FY45 News.md": {
-"sha256": "e5dd7fdc3510f0335c7aa94d35e72598c99fc2fe7129782b37956c5d637a69dc",
-"size": 9546
+"sha256": "9813e59a38cdaeffcb054077fbdc794f8d90188b4767bb82a48180f1effeba52",
+"size": 9912
 },
 "Fluent in a Year/FY46 Money.md": {
-"sha256": "e18fe6cc9d23e556e97ca78349d75cf1695b33aa5e2b7454d0922c64cc6ca4ef",
-"size": 9976
+"sha256": "468cd680f21048d1a3fe396ad7f39c24691fdccf9f7c2c07d31bb841c0bac16a",
+"size": 10194
 },
 "Fluent in a Year/FY47 Childhood.md": {
-"sha256": "ff2b5bf7f68ab1dda0c70fdee24242d73fd471986aeb98c70e9d748e22460180",
-"size": 9778
+"sha256": "9b4441bcc8c6947b799306a682b764a30a05d10c968901833acac1b210f964b3",
+"size": 10314
 },
 "Fluent in a Year/FY48 The future.md": {
-"sha256": "de0e683e77f29b4a7d5dd43aaf9b80341055238cbb34f7b2cc85756e95ebf591",
-"size": 9692
+"sha256": "ba14d6f63c47d9f164d8e17c237c079ffa44b16e2ebd3f2dd20e491d73d5e792",
+"size": 10194
 },
 "Fluent in a Year/FY49 Opinions.md": {
-"sha256": "1614e973650de5731c8289bbf0d697ed6f54684dd724b20a5dae0b15b754b5fd",
-"size": 9149
+"sha256": "59eb5147a0bb9b69482a82fbf63e9996c58473140461a1e851be1917d1fcd6d9",
+"size": 9839
 },
 "Fluent in a Year/FY50 Name days and holidays.md": {
-"sha256": "d92c40c2db3080413623bad69bf6235bdd24264cc9a1832df76dd19683b9c599",
-"size": 10412
+"sha256": "962d110065d6a4203f8396d1ba6a999c15c5eb273631c203c7085960ed3bb7ab",
+"size": 10827
 },
 "Fluent in a Year/FY51 Olive harvest.md": {
-"sha256": "29b6b3f958cc3adf3e3300535b867392929c4913a36e96c532984fa34e8adbfd",
-"size": 9386
+"sha256": "b822e96a6e0fdfb5031258be6e87f77ff182048f45ebd9550e64489e1aa7e4ff",
+"size": 9852
 },
 "Fluent in a Year/FY52 A year in Greek.md": {
-"sha256": "d7c0418fb5bb8ea94357023eef513a16cae1d6ccf919e6ea00b3613b4bc8a356",
-"size": 9543
+"sha256": "d18408755525d75f8b6aa47d689a4afae35cd1aae80d92659d3071566e62a96b",
+"size": 9979
 },
 "Scripts/01 Lesson Scripts.md": {
 "sha256": "f4c629d66f1de687b750283049ea885aada40a7409360180ae5e28a98e27fa21",

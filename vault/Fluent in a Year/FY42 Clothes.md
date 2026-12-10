@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **clothes** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Φοράω ___ · Τι θα φορέσεις; (I'm wearing ___ · What will you wear?)
 
 > [!todo]- Mon · day 235 of 300
 > **Today's line:** Στο κουτί της Ελένης... ένα δαχτυλίδι! — Της Ελένης; Τι λέει το σημείωμα; — «Για τη Μαρία, όταν βρει την αγάπη.» — Ο κύκλος κλείνει. (In Eleni's box... a ring! — Eleni's? What does the note say? — "For Maria, when she finds love." — The circle closes.)
-> - [[οκτώ]] **eight** (#1031): Είναι οκτώ παρά είκοσι πέντε. (It's twenty-five to eight.)
-> - [[παρόλο που]] **even though** (#1033): Κρυώνω παρόλο που είμαι ζεστά ντυμένος.
-> - [[θυμωμένος]] **angry** (#1034): Είστε θυμωμένος μαζί μου; (Are you angry at me?)
-> - [[δαχτυλίδι|το δαχτυλίδι]] **ring** (#1035): Το δαχτυλίδι είναι χρυσό.
-> - [[κύκλος|ο κύκλος]] **circle, cycle** (#1036): Σχημάτισαν έναν κύκλο.
+> - [[δαχτυλίδι|το δαχτυλίδι]] **ring** (#1035): Ένα δαχτυλίδι! (A ring!) · start
+> - [[παρόλο που]] **even though** (#1033): Το φοράω, παρόλο που είναι μεγάλο. (I wear it, even though it's big.) · but
+> - [[οκτώ]] **eight** (#1031): Οκτώ χρόνια το περίμενα. (I waited eight years for it.) · when
+> - [[θυμωμένος]] **angry** (#1034): Δεν είμαι θυμωμένη. (I'm not angry.) · not
+> - [[κύκλος|ο κύκλος]] **circle, cycle** (#1036): Ένας κύκλος κλείνει. (A circle closes.) · story
 
 > [!todo]- Tue · day 236 of 300
 > **Today's line:** Κάνει ζεστό εδώ! Δεν φοβάσαι μόνη; — Όχι. Εμπιστεύομαι αυτό το σπίτι, μαμά. (It's warm here! Aren't you scared alone? — No. I trust this house, mom.)
-> - [[εμπιστεύομαι]] **I trust** (#1037): Δεν εμπιστεύομαι αυτό τον οδηγό. (I don't trust this driver.)
-> - [[πετυχαίνω]] **I succeed, I hit** (#1038): Το πείραμα πέτυχε.
-> - [[ζεστός]] **warm, hot** (#1039): Αυτό το δωμάτιο είναι πολύ ζεστό. (This room is very warm.)
-> - [[μεταφορά|η μεταφορά]] **transport, transfer** (#1040): Αυτό είναι μια μεταφορά.
-> - [[κατηγορώ]] **I accuse, I blame** (#1041): Δεν κατηγορώ κανέναν.
+> - [[ζεστός]] **warm, hot** (#1039): Φοράω ζεστά ρούχα. (I'm wearing warm clothes.) · start
+> - [[εμπιστεύομαι]] **I trust** (#1037): Εμπιστεύομαι αυτό το σπίτι. (I trust this house.) · new verb
+> - [[πετυχαίνω]] **I succeed, I hit** (#1038): Θα πετύχεις! (You'll succeed!) · hope
+> - [[μεταφορά|η μεταφορά]] **transport, transfer** (#1040): Η μεταφορά είναι δύσκολη. (Transport is difficult.) · describe
+> - [[κατηγορώ]] **I accuse, I blame** (#1041): Δεν σε κατηγορώ. (I don't blame you.) · not
 
 > [!todo]- Wed · day 237 of 300
 > **Today's line:** Τι ωραίο μπαλκόνι! — Εδώ είναι το γραφείο μου. Βρίσκομαι εδώ κάθε πρωί. — Και πολύ χρήσιμο, βλέπω! (What a lovely balcony! — This is my office. I'm here every morning. — And very useful, I see!)
-> - [[επικοινωνία|η επικοινωνία]] **communication** (#1042): Η αγγλική γλώσσα είναι ένα μέσο επικοινωνίας. (The English language is a means of communication.)
-> - [[βρίσκομαι]] **I am located** (#1043): Δε βρίσκω το ψωμί.
-> - [[κοινωνικός]] **social** (#1044): Είμαι κοινωνικός λειτουργός.
-> - [[χρήσιμος]] **useful** (#1045): Μπορεί να σου φανεί χρήσιμο.
-> - [[επιθυμία|η επιθυμία]] **desire, wish** (#1046): Του εκπλήρωσε την επιθυμία.
+> - [[βρίσκομαι]] **I am located** (#1043): Βρίσκομαι εδώ κάθε πρωί. (I'm here every morning.) · start
+> - [[χρήσιμος]] **useful** (#1045): Πολύ χρήσιμο! (Very useful!) · describe
+> - [[επικοινωνία|η επικοινωνία]] **communication** (#1042): Η επικοινωνία είναι εύκολη. (Communication is easy.) · describe
+> - [[κοινωνικός]] **social** (#1044): Είμαι κοινωνική! (I'm sociable!) · describe
+> - [[επιθυμία|η επιθυμία]] **desire, wish** (#1046): Η επιθυμία μου: να μείνω. (My wish: to stay.) · story
 
 > [!todo]- Thu · day 238 of 300
 > **Today's line:** Διάβασε μου μια σελίδα από το τετράδιο. — «Λάδι και γάλα, για παιδιά που δεν κοιμούνται.» — Αυτό μου έδινε η γιαγιά! (Read me a page from the notebook. — "Oil and milk, for children who won't sleep." — That's what grandma used to give me!)
-> - [[γάλα|το γάλα]] **milk** (#1047): Η γάτα πίνει γάλα. (The cat drinks milk.)
-> - [[ξεφεύγω]] **I escape** (#1048): Κανείς δεν ξεφεύγει από τη μοίρα του.
-> - [[διοικητής|ο διοικητής]] **commander** (#1049)
-> - [[συνθήκη|η συνθήκη]] **condition, treaty** (#1050): Δε θέλω να δουλεύω υπό αυτές τις συνθήκες.
-> - [[σελίδα|η σελίδα]] **page** (#1051): Διάβασα το κείμενο στη σελίδα εννέα. (I read the text on page nine.)
+> - [[σελίδα|η σελίδα]] **page** (#1051): Διάβασέ μου μια σελίδα. (Read me a page.) · start
+> - [[γάλα|το γάλα]] **milk** (#1047): Λάδι και γάλα. (Oil and milk.) · add
+> - [[ξεφεύγω]] **I escape** (#1048): Δεν ξεφεύγεις! (You can't get away!) · not
+> - [[συνθήκη|η συνθήκη]] **condition, treaty** (#1050): Με μία συνθήκη: φοράς παλτό. (On one condition: you wear a coat.) · if
+> - [[διοικητής|ο διοικητής]] **commander** (#1049): Ναι, διοικητή! (Yes, commander!) · chunk
 
 > [!todo]- Fri · day 239 of 300
 > **Today's line:** Όλα αυτά τα δέντρα είναι δικά μας; Αδύνατον! — Ναι. Εργάζομαι εδώ κάθε μέρα. (All these trees are ours? Impossible! — Yes. I work here every day.)
-> - [[αδύνατον]] **impossible** (#1052): Απλώς του ήταν αδύνατον να κρύψει τη χαρά του.
-> - [[έκθεση|η έκθεση]] **exhibition, report, essay** (#1053): Διάβασα την έκθεση σου.
-> - [[εργάζομαι]] **I work** (#1054): Εργάζεται σκληρά. (She works hard.)
-> - [[σκοπεύω]] **I intend** (#1055): Σκοπεύω να πω την αλήθεια. (I intend to tell the truth.)
-> - [[απέναντι]] **opposite, across** (#1056): Το πάρκο είναι απέναντι από το σπίτι μου. (The park is opposite my house.)
+> - [[αδύνατον]] **impossible** (#1052): Αδύνατον! (Impossible!) · start
+> - [[εργάζομαι]] **I work** (#1054): Εργάζομαι εδώ κάθε μέρα. (I work here every day.) · new verb
+> - [[απέναντι]] **opposite, across** (#1056): Και απέναντι, το αμπέλι. (And across the way, the vineyard.) · where
+> - [[σκοπεύω]] **I intend** (#1055): Σκοπεύω να μείνω. (I intend to stay.) · want to
+> - [[έκθεση|η έκθεση]] **exhibition, report, essay** (#1053): Μια έκθεση για το λάδι. (An exhibition about oil.) · story
 
 > [!todo]- Sat · day 240 of 300
 > **Today's line:** Η γεύση του λαδιού... σαν όταν ήμουν παιδί! — Και μια ευχή: να είμαστε πάντα μαζί. (The taste of the oil... like when I was a child! — And a wish: that we'll always be together.)
-> - [[γεύση|η γεύση]] **taste, flavor** (#1057): Ποιά γεύση θέλεις;
-> - [[ευχή|η ευχή]] **wish** (#1058): Πώς στην ευχή θα γίνει αυτό; (How on earth will this be done?)
-> - [[μορφή|η μορφή]] **form, shape** (#1059): Τα σχέδιά μας παίρνουν μορφή.
-> - [[εκπομπή|η εκπομπή]] **broadcast, TV show** (#1060): Δε βλέπω αυτή την εκπομπή.
-> - [[περίοδος|η περίοδος]] **period** (#1061): Χθες τελείωσε η πρώτη περίοδος.
+> - [[γεύση|η γεύση]] **taste, flavor** (#1057): Η γεύση του λαδιού! (The taste of the oil!) · start
+> - [[ευχή|η ευχή]] **wish** (#1058): Μια ευχή. (A wish.) · hope
+> - [[περίοδος|η περίοδος]] **period** (#1061): Μια ωραία περίοδος. (A lovely period.) · describe
+> - [[μορφή|η μορφή]] **form, shape** (#1059): Σε μορφή κάρτας. (In the form of a card.) · describe
+> - [[εκπομπή|η εκπομπή]] **broadcast, TV show** (#1060): Μια εκπομπή για το χωριό! (A TV show about the village!) · story
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L24 Holy Week-student|L24 Holy Week]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Το Πάσχα ___ · Χριστός Ανέστη! (At Easter ___ · Christ is risen!)
 
 > [!todo]- Mon · day 145 of 300
 > **Today's line:** Κόκκινα αυγά για το Πάσχα! Βάψε κι εσύ! — Ωχ! Ένα μικρό ατύχημα... Τα χέρια μου είναι κόκκινα! (Red eggs for Easter! You dye some too! — Oops! A little accident... My hands are red!)
-> - [[αυγό|το αυγό]] **egg** (#1283): Πόσο κοστίζει ένα αυγό; (How much does an egg cost?)
-> - [[Πάσχα|το Πάσχα]] **Easter** (#1484): Το Πάσχα είναι προ των πυλών.
-> - [[φοβερός]] **terrible, awesome** (#584): Δε σου ζήτησα κάτι φοβερό.
-> - [[ατύχημα|το ατύχημα]] **accident** (#585): Είχε ένα ατύχημα. (He had an accident.)
-> - [[πόνος|ο πόνος]] **pain** (#586): Έχω πόνο στο δάχτυλό μου. (I have a pain in my finger.)
+> - [[Πάσχα|το Πάσχα]] **Easter** (#1484): Καλό Πάσχα! (Happy Easter!) · start
+> - [[αυγό|το αυγό]] **egg** (#1283): Κόκκινα αυγά για το Πάσχα. (Red eggs for Easter.) · add
+> - [[ατύχημα|το ατύχημα]] **accident** (#585): Ένα μικρό ατύχημα! (A little accident!) · story
+> - [[πόνος|ο πόνος]] **pain** (#586): Δεν έχω πόνο, μόνο κόκκινα χέρια. (No pain, just red hands.) · not
+> - [[φοβερός]] **terrible, awesome** (#584): Φοβερό! (Awesome!) · chunk
 
 > [!todo]- Tue · day 146 of 300
 > **Today's line:** Έτοιμη για την εκκλησία; — Σχεδόν! Ντύνομαι... Γιαγιά, αισθάνομαι Ελληνίδα! — Είσαι Ελληνίδα, κορίτσι μου! (Ready for church? — Almost! I'm getting dressed... Grandma, I feel Greek! — You are Greek, my girl!)
-> - [[αισθάνομαι]] **I feel** (#587): Με κάνει να αισθάνομαι καλύτερα. (It makes me feel better.)
-> - [[γνωστός]] **known, well-known** (#588): Είστε γνωστοί μ' αυτόν;
-> - [[ντύνομαι]] **I get dressed** (#1454): Ντύνομαι σαν κρεμμύδι.
-> - [[πλανήτης|ο πλανήτης]] **planet** (#589): Υπάρχουν τρία έξυπνα είδη στον πλανήτη. (There are three intelligent species on the planet.)
-> - [[τάξη|η τάξη]] **class, order** (#590): Υπάρχουν τρία κορίτσια στην τάξη. (There are three girls in the class.)
+> - [[ντύνομαι]] **I get dressed** (#1454): Ντύνομαι για την εκκλησία. (I'm getting dressed for church.) · start
+> - [[αισθάνομαι]] **I feel** (#587): Αισθάνομαι Ελληνίδα! (I feel Greek!) · describe
+> - [[γνωστός]] **known, well-known** (#588): Είναι γνωστή εκκλησία. (It's a well-known church.) · describe
+> - [[τάξη|η τάξη]] **class, order** (#590): Όλα είναι σε τάξη. (Everything is in order.) · chunk
+> - [[πλανήτης|ο πλανήτης]] **planet** (#589): Ο πιο ωραίος πλανήτης! (The most beautiful planet!) · story
 
 > [!todo]- Wed · day 147 of 300
 > **Today's line:** Χριστός Ανέστη! — Νίκο;! Αληθώς Ανέστη! Ειλικρινά, δεν το πιστεύω! — Είμαι Έλληνας, Μαρία. Το Πάσχα είμαι στο χωριό! (Christ is risen! — Niko?! Truly He is risen! Honestly, I can't believe it! — I'm Greek, Maria. At Easter, I'm in the village!)
-> - [[ειλικρινά]] **honestly** (#591): Ειλικρινά, δε μ' αρέσει.
-> - [[αποτέλεσμα|το αποτέλεσμα]] **result** (#592): Το αποτέλεσμα είναι πολύ καλό. (The result is very good.)
-> - [[Έλληνας|ο Έλληνας]] **Greek (person)** (#593): Οι Έλληνες τρώνε συχνά και ψάρι. (Greeks often eat fish, too.)
-> - [[λόγω]] **due to** (#594): Έμεινα σπίτι λόγω βροχής.
-> - [[κολυμπάω]] **I swim** (#1455): Κολυμπάω στον ωκεανό. (I'm swimming in the ocean.)
+> - [[Έλληνας|ο Έλληνας]] **Greek (person)** (#593): Είμαι Έλληνας. (I'm Greek.) · start
+> - [[ειλικρινά]] **honestly** (#591): Ειλικρινά, δεν το πιστεύω! (Honestly, I can't believe it!) · chunk
+> - [[λόγω]] **due to** (#594): Ήρθε λόγω του Πάσχα. (He came because of Easter.) · why
+> - [[αποτέλεσμα|το αποτέλεσμα]] **result** (#592): Το αποτέλεσμα: χαρά! (The result: joy!) · story
+> - [[κολυμπάω]] **I swim** (#1455): Το καλοκαίρι κολυμπάμε. (In summer we swim.) · new verb
 
 > [!todo]- Thu · day 148 of 300
 > **Today's line:** Και έτσι, ξαφνικά, εμφανίζεσαι; — Ναι! Ανάμεσα σε χιλιάδες κεριά! (And just like that, you suddenly appear? — Yes! Among thousands of candles!)
-> - [[ξαφνικά]] **suddenly** (#595): Ξαφνικά άρχισε να βρέχει. (Suddenly it started to rain.)
-> - [[ανάμεσα]] **between, among** (#596): Η γάτα είναι ανάμεσα σε εμένα και εσένα. (The cat is between me and you.)
-> - [[χιλιάδα|η χιλιάδα]] **thousand** (#597): Υπάρχουν δύο χιλιάδες βιβλία. (There are two thousand books.)
-> - [[εμφανίζομαι]] **I appear** (#598): Εμφανίστηκε στις ειδήσεις.
-> - [[εργασία|η εργασία]] **work, assignment** (#600): Κάνω την εργασία μου.
+> - [[ξαφνικά]] **suddenly** (#595): Ξαφνικά, εμφανίζεσαι! (Suddenly you appear!) · start
+> - [[εμφανίζομαι]] **I appear** (#598): Εμφανίστηκε στην εκκλησία. (He showed up at church.) · change
+> - [[χιλιάδα|η χιλιάδα]] **thousand** (#597): Χιλιάδες κεριά! (Thousands of candles!) · describe
+> - [[ανάμεσα]] **between, among** (#596): Ανάμεσα στον κόσμο. (Among the people.) · where
+> - [[εργασία|η εργασία]] **work, assignment** (#600): Και η εργασία σου; (And your work?) · ask
 
 > [!todo]- Fri · day 149 of 300
 > **Today's line:** Τσουγκρίζουμε αυγά! Εδώ είναι σπορ! — Τι παρέα! Είναι τελείως άλλο Πάσχα από την Αμερική. (We're cracking eggs! Here it's a sport! — What company! It's a completely different Easter from America.)
-> - [[σπορ|το σπορ]] **sport** (#1456): Κάνω σπορ σχεδόν κάθε μέρα. (I do sports almost every day.)
-> - [[παρέα|η παρέα]] **company (of friends)** (#601): Θα μου κάνεις παρέα για μεσημεριανό γεύμα; (Would you join me for lunch?)
-> - [[τελείως]] **completely** (#602): Το ξέχασα τελείως. (I completely forgot it.)
-> - [[αλλαγή|η αλλαγή]] **change** (#605): Θα κάνουμε αλλαγές.
-> - [[αθλητισμός|ο αθλητισμός]] **sports** (#1457): Θέλω να κάνω αθλητισμό.
+> - [[παρέα|η παρέα]] **company (of friends)** (#601): Τι παρέα! (What a group!) · start
+> - [[σπορ|το σπορ]] **sport** (#1456): Είναι σαν σπορ! (It's like a sport!) · describe
+> - [[αθλητισμός|ο αθλητισμός]] **sports** (#1457): Μου αρέσει ο αθλητισμός. (I like sports.) · swap
+> - [[τελείως]] **completely** (#602): Είναι τελείως άλλο Πάσχα. (It's a completely different Easter.) · describe
+> - [[αλλαγή|η αλλαγή]] **change** (#605): Μεγάλη αλλαγή! (A big change!) · chunk
 
 > [!todo]- Sat · day 150 of 300
 > **Today's line:** Συγχαρητήρια, Νίκο! Το αυγό σου κερδίζει! — Και έχω κι άλλα νέα: στέλνω γράμμα στην Ελένη, στην Αμερική! — Αλήθεια; Τι της γράφεις; — Ότι η Μαρία την περιμένει! (Congratulations, Niko! Your egg wins! — And I have more news: I'm sending a letter to Eleni, in America! — Really? What are you writing to her? — That Maria is waiting for her!)
-> - [[καθένας]] **each one, everyone** (#607): Καθένας έχει μια ζωή. (Everyone has a life.)
-> - [[συγχαρητήρια]] **congratulations** (#608): Τα συγχαρητήριά μου!
-> - [[ορκίζομαι]] **I swear** (#609): Στο ορκίζομαι, Τζον.
-> - [[στέλνω]] **I send** (#610): Της στέλνω μήνυμα. (I'm texting her.)
-> - [[χάρηκα]] **nice to meet you** (#611): Χάρηκα που μιλήσαμε!
+> - [[συγχαρητήρια]] **congratulations** (#608): Συγχαρητήρια, Νίκο! (Congratulations, Niko!) · start
+> - [[καθένας]] **each one, everyone** (#607): Καθένας έχει ένα αυγό. (Everyone has an egg.) · who
+> - [[στέλνω]] **I send** (#610): Στέλνω γράμμα στην Ελένη. (I'm sending a letter to Eleni.) · new verb
+> - [[ορκίζομαι]] **I swear** (#609): Ορκίζομαι! (I swear!) · chunk
+> - [[χάρηκα]] **nice to meet you** (#611): Χάρηκα! (Nice to meet you!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

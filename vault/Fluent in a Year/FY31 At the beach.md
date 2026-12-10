@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **at the beach** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Στην παραλία ___ · Το νησί είναι ___ (At the beach ___ · The island is ___)
 
 > [!todo]- Mon · day 169 of 300
 > **Today's line:** Το σπίτι μου! Το κτίριο είναι ίδιο. — Το καταφέραμε! Είστε εδώ! (My house! The building is the same. — We made it! You're here!)
-> - [[καταφέρνω]] **I manage, I succeed** (#699): Κατάφεραν να δραπετεύσουν από το παράθυρο. (They managed to escape through the window.)
-> - [[χτυπάω]] **I hit, I knock** (#700): Χτυπάει το τηλέφωνο.
-> - [[κτίριο|το κτίριο]] **building** (#701): Τι είναι αυτό το κτίριο εκεί πέρα; (What's that building over there?)
-> - [[συνεργάτης|ο συνεργάτης]] **partner, associate** (#702): Σε αυτό το υποκατάστημα απασχολούνται 20 συνεργάτες.
-> - [[μολύβι|το μολύβι]] **pencil** (#1473): Μπορώ να δανειστώ ένα μολύβι; (Can I borrow a pen?)
+> - [[κτίριο|το κτίριο]] **building** (#701): Το κτίριο είναι ίδιο. (The building is the same.) · start
+> - [[καταφέρνω]] **I manage, I succeed** (#699): Το καταφέραμε! (We made it!) · chunk
+> - [[χτυπάω]] **I hit, I knock** (#700): Χτυπάω την πόρτα. (I knock on the door.) · new verb
+> - [[συνεργάτης|ο συνεργάτης]] **partner, associate** (#702): Είσαι ο συνεργάτης μου. (You're my partner.) · who
+> - [[μολύβι|το μολύβι]] **pencil** (#1473): Έχεις μολύβι; (Do you have a pencil?) · ask
 
 > [!todo]- Tue · day 170 of 300
 > **Today's line:** Αναρωτιέμαι... είναι ακόμα εδώ το μικρό κουτί; — Το κουτί κάτω από το δέντρο; Το βρήκαμε! (I wonder... is the little box still here? — The box under the tree? We found it!)
-> - [[αναρωτιέμαι]] **I wonder** (#703): Αναρωτιέμαι γιατί είναι τόσο θυμωμένος. (I wonder why he is so angry.)
-> - [[φαντάζομαι]] **I imagine** (#705): Φαντάζομαι πολλά όμορφα πράγματα.
-> - [[κουτί|το κουτί]] **box** (#706): Το κουτί είναι πολύ βαρύ. (The box is very heavy.)
-> - [[δυστυχώς]] **unfortunately** (#707): Δυστυχώς, δεν ξέρω.
-> - [[αλλού]] **elsewhere** (#708): Αλλού να τα πουλάς αυτά!
+> - [[κουτί|το κουτί]] **box** (#706): Το μικρό κουτί είναι ακόμα εδώ; (Is the little box still here?) · start
+> - [[αναρωτιέμαι]] **I wonder** (#703): Αναρωτιέμαι... (I wonder...) · I think
+> - [[φαντάζομαι]] **I imagine** (#705): Φαντάζομαι ναι. (I imagine so.) · I think
+> - [[δυστυχώς]] **unfortunately** (#707): Δυστυχώς όχι. (Unfortunately not.) · no
+> - [[αλλού]] **elsewhere** (#708): Είναι αλλού. (It's somewhere else.) · where
 
 > [!todo]- Wed · day 171 of 300
 > **Today's line:** Κυρία Ελένη, προσέξτε το σκαλί. — Μη με λες κυρία. Λέγε με θεία! — Εντάξει, θεία. Μην πέσεις! (Mrs. Eleni, watch the step. — Don't call me ma'am. Call me auntie! — Okay, auntie. Don't fall!)
-> - [[θεία|η θεία]] **aunt** (#709): Η θεία μου έχει τρία παιδιά. (My aunt has three children.)
-> - [[θεραπεία|η θεραπεία]] **therapy, cure** (#710): Υπάρχει θεραπεία.
-> - [[πέφτω]] **I fall** (#712): Τον άκουσα να πέφτει. (I hear him falling.)
-> - [[κατηγορία|η κατηγορία]] **category, charge** (#713): Σε ποια κατηγορία είναι αυτό το βιβλίο; (What category is this book in?)
-> - [[βασίλισσα|η βασίλισσα]] **queen** (#714): Η βασίλισσα μένει σε ένα κάστρο. (The queen lives in a castle.)
+> - [[θεία|η θεία]] **aunt** (#709): Λέγε με θεία! (Call me auntie!) · start
+> - [[πέφτω]] **I fall** (#712): Μην πέσεις! (Don't fall!) · not
+> - [[θεραπεία|η θεραπεία]] **therapy, cure** (#710): Η θάλασσα είναι θεραπεία. (The sea is a cure.) · describe
+> - [[βασίλισσα|η βασίλισσα]] **queen** (#714): Σαν βασίλισσα! (Like a queen!) · chunk
+> - [[κατηγορία|η κατηγορία]] **category, charge** (#713): Άλλη κατηγορία! (In a class of its own!) · chunk
 
 > [!todo]- Thu · day 172 of 300
 > **Today's line:** Θεία, πού είναι το έκτο τετράδιο; — Το έκρυψα σε ένα νησί. Το γράφει σε αυτό το λεξικό. — Αναλαμβάνω εγώ! Έχω ήδη την κάρτα για το πλοίο! (Auntie, where is the sixth notebook? — I hid it on an island. It's written in this dictionary. — I'll take care of it! I already have the boat pass!)
-> - [[λεξικό|το λεξικό]] **dictionary** (#1475): Έχεις ένα λεξικό; (Do you have a dictionary?)
-> - [[λαμβάνω]] **I receive** (#715): Αυτός έλαβε βεβαίωση ωριμότητας.
-> - [[αναλαμβάνω]] **I take on** (#716): Θα αναλάβει την ευθύνη.
-> - [[κάρτα|η κάρτα]] **card** (#717): Μετρητά ή πιστωτική κάρτα; (Cash or credit card?)
-> - [[επεισόδιο|το επεισόδιο]] **episode, incident** (#718): Μείνε συντονισμένος για νέο επεισόδιο.
+> - [[λεξικό|το λεξικό]] **dictionary** (#1475): Το γράφει σε αυτό το λεξικό. (It says so in this dictionary.) · start
+> - [[κάρτα|η κάρτα]] **card** (#717): Μια κάρτα από το νησί. (A card from the island.) · story
+> - [[αναλαμβάνω]] **I take on** (#716): Αναλαμβάνω εγώ! (I'll take care of it!) · who
+> - [[λαμβάνω]] **I receive** (#715): Έλαβα το μήνυμά σου. (I got your message.) · new verb
+> - [[επεισόδιο|το επεισόδιο]] **episode, incident** (#718): Το επόμενο επεισόδιο! (The next episode!) · story
 
 > [!todo]- Fri · day 173 of 300
 > **Today's line:** Το νησί είναι θαυμάσιο! — Πάντως, κάνει ζέστη! — Σε λίγο, μπάνιο στη θάλασσα! (The island is wonderful! — Still, it's hot! — Soon, a swim in the sea!)
-> - [[χειρότερος]] **worse, worst** (#720): Είσαι ο χειρότερος ψεύτης στον κόσμο.
-> - [[διαγώνισμα|το διαγώνισμα]] **test, quiz** (#1476): Τι ώρα αρχίζει το διαγώνισμα;
-> - [[πάντως]] **anyway, however** (#721): Έλα αν μπορέσεις πάντως.
-> - [[νησί|το νησί]] **island** (#722): Τι νέο βρήκατε στο νησί; (What did you find new on the island?)
-> - [[θαυμάσιος]] **wonderful** (#725): Αυτό το μαγιώ σου πάει θαυμάσια.
+> - [[νησί|το νησί]] **island** (#722): Το νησί είναι θαυμάσιο! (The island is wonderful!) · start
+> - [[θαυμάσιος]] **wonderful** (#725): Θαυμάσια παραλία! (A wonderful beach!) · describe
+> - [[πάντως]] **anyway, however** (#721): Πάντως, κάνει ζέστη! (Anyway, it's hot!) · but
+> - [[χειρότερος]] **worse, worst** (#720): Δεν είναι το χειρότερο! (That's not the worst!) · not
+> - [[διαγώνισμα|το διαγώνισμα]] **test, quiz** (#1476): Δεν έχουμε διαγώνισμα σήμερα! (We don't have a test today!) · not
 
 > [!todo]- Sat · day 174 of 300
 > **Today's line:** Θεία, πού ακριβώς είναι το τετράδιο; — Στο παράθυρο της εκκλησίας, πάνω στον λόφο. — Τι τυχερή που είστε μαζί μας! (Auntie, where exactly is the notebook? — At the church window, up on the hill. — How lucky that you're with us!)
-> - [[παράθυρο|το παράθυρο]] **window** (#726): Κοιτούσε από το παράθυρο. (He was looking out the window.)
-> - [[σωστό]] **correct** (#1477): Δεν είναι σωστό να κλέβεις. (It is not right to steal.)
-> - [[φοράω]] **I wear** (#727): Το χειμώνα φοράω χοντρά καλσόν. (In winter, I wear thick pantyhose.)
-> - [[τυχερός]] **lucky** (#728): Ήμουνα τυχερός.
-> - [[μεταφέρω]] **I carry, I transfer** (#729): Μεταφέρθηκε εσπευσμένα στο νοσοκομείο.
+> - [[παράθυρο|το παράθυρο]] **window** (#726): Στο παράθυρο της εκκλησίας. (In the church window.) · start
+> - [[φοράω]] **I wear** (#727): Στην παραλία φοράω καπέλο. (At the beach I wear a hat.) · new verb
+> - [[τυχερός]] **lucky** (#728): Τι τυχεροί που είμαστε! (How lucky we are!) · chunk
+> - [[σωστό]] **correct** (#1477): Σωστό! (Correct!) · answer
+> - [[μεταφέρω]] **I carry, I transfer** (#729): Μεταφέρω την τσάντα. (I'm carrying the bag.) · swap
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

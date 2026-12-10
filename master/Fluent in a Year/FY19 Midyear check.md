@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L16 Mid-year review-student|L16 Mid-year review]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Πρέπει να ___ · Είσαι καλά; (I have to ___ · Are you OK?)
 
 > [!todo]- Mon · day 97 of 300
 > **Today's line:** Σήμερα μαγειρεύω εγώ, από το τετράδιο! — Ποια συνταγή; — Τη δεύτερη: φακές με λάδι! — Εμπρός, κορίτσι μου! (Today I'm cooking, from the notebook! — Which recipe? — The second one: lentils with oil! — Go on, my girl!)
-> - [[μαγειρεύω]] **I cook** (#1451): Του αρέσει να μαγειρεύει. (He likes to cook.)
-> - [[τόσος]] **so much, so many** (#362): Ένιωσα αμήχανα με τόσους ανθρώπους να με κοιτάνε. (I felt nervous with so many people watching me.)
-> - [[εμπρός]] **forward; hello (phone)** (#364): Εμπρός, ποιος είναι;
-> - [[περίπτωση|η περίπτωση]] **case** (#365): Δεν υπάρχει περίπτωση. (There's no way.)
-> - [[δεύτερος]] **second** (#366): Αυτή είναι η δεύτερη φορά! (This is the second time!)
+> - [[μαγειρεύω]] **I cook** (#1451): Σήμερα μαγειρεύω εγώ. (Today I'm cooking.) · start
+> - [[δεύτερος]] **second** (#366): Τη δεύτερη συνταγή. (The second recipe.) · describe
+> - [[τόσος]] **so much, so many** (#362): Τόσες φακές; (So many lentils?) · ask
+> - [[περίπτωση|η περίπτωση]] **case** (#365): Σε κάθε περίπτωση, πρέπει να φάμε! (In any case, we have to eat!) · must
+> - [[εμπρός]] **forward; hello (phone)** (#364): Εμπρός; Ποιος είναι; (Hello? Who is it?) · chunk
 
 > [!todo]- Tue · day 98 of 300
 > **Today's line:** Χρόνια πολλά, γιαγιά! — Κώστα μου! Ήρθες τελικά! Μαρία, ο ξάδερφός σου! (Happy birthday, grandma! — My Kostas! You came after all! Maria, your cousin!)
-> - [[χρόνια πολλά]] **happy birthday, best wishes** (#1417): Χρόνια πολλά, αγαπητέ φίλε!
-> - [[πληροφορία|η πληροφορία]] **information** (#371): Ευχαριστώ για την πληροφορία.
-> - [[ελεύθερος]] **free** (#374): Εγώ είμαι ελεύθερος άνθρωπος. (I'm a free man.)
-> - [[τελικά]] **finally, in the end** (#377): Κατέφτασε τελικά!
-> - [[ξάδερφος|ο ξάδερφος]] **cousin** (#1419): Ο ξάδερφός μου είναι δημοσιογράφος. (My cousin is a journalist.)
+> - [[χρόνια πολλά]] **happy birthday, best wishes** (#1417): Χρόνια πολλά, γιαγιά! (Happy birthday, grandma!) · start
+> - [[ξάδερφος|ο ξάδερφος]] **cousin** (#1419): Ο ξάδερφός μου ήρθε! (My cousin came!) · who
+> - [[τελικά]] **finally, in the end** (#377): Ήρθες τελικά! (You came after all!) · chunk
+> - [[ελεύθερος]] **free** (#374): Είσαι ελεύθερος απόψε; (Are you free tonight?) · ask
+> - [[πληροφορία|η πληροφορία]] **information** (#371): Έχω μια πληροφορία. (I have some information.) · story
 
 > [!todo]- Wed · day 99 of 300
 > **Today's line:** Έχω νέα: ο γάμος μου είναι σε περίπου δύο μήνες! — Συγχαρητήρια! ... Γιαγιά; Το πρόσωπό σου... Είσαι καλά; (I have news: my wedding is in about two months! — Congratulations! ... Grandma? Your face... Are you okay?)
-> - [[γάμος|ο γάμος]] **wedding, marriage** (#380): Έμαθα για το γάμο σου. (I heard about your wedding.)
-> - [[περίπου]] **about, approximately** (#381): Σε περίπου δυο βδομάδες. (In about two weeks.)
-> - [[πρόσωπο|το πρόσωπο]] **face, person** (#382): Το πρόσωπό σου είναι κόκκινο. (Your face is red.)
-> - [[πραγματικός]] **real** (#383): Είσαι μια πραγματική νεράιδα.
-> - [[νοσοκομείο|το νοσοκομείο]] **hospital** (#384): Αυτή δουλεύει σε νοσοκομείο. (She works for a hospital.)
+> - [[γάμος|ο γάμος]] **wedding, marriage** (#380): Ο γάμος μου είναι σε δύο μήνες. (My wedding is in two months.) · start
+> - [[περίπου]] **about, approximately** (#381): Σε περίπου δύο μήνες. (In about two months.) · change
+> - [[πρόσωπο|το πρόσωπο]] **face, person** (#382): Γιαγιά, το πρόσωπό σου... (Grandma, your face...) · describe
+> - [[πραγματικός]] **real** (#383): Είσαι καλά; Πραγματικά; (Are you OK? Really?) · ask
+> - [[νοσοκομείο|το νοσοκομείο]] **hospital** (#384): Πρέπει να πάμε στο νοσοκομείο. (We have to go to the hospital.) · must
 
 > [!todo]- Thu · day 100 of 300
 > **Today's line:** Γράφω ένα μήνυμα στη μαμά: «Η γιαγιά είναι στο νοσοκομείο.» — Μη φοβάσαι, ξαδέρφη. Είμαι εδώ. (I'm writing a message to mom: "Grandma is in the hospital." — Don't be scared, cousin. I'm here.)
-> - [[ξαδέρφη|η ξαδέρφη]] **cousin (female)** (#1420): Δεν είσαι η ξαδέρφη μου.
-> - [[μήνυμα|το μήνυμα]] **message** (#385): Της στέλνω μήνυμα. (I'm texting her.)
-> - [[αστυνομικός|ο αστυνομικός]] **police officer** (#386): Είμαι αστυνομικός.
-> - [[όποιος]] **whoever** (#387): Όποιος έχει υπομονή βλέπει όσα επιθυμεί. (Patience is a virtue.)
-> - [[συμφωνία|η συμφωνία]] **agreement, deal** (#389): Ποια είναι η συμφωνία;
+> - [[μήνυμα|το μήνυμα]] **message** (#385): Γράφω ένα μήνυμα στη μαμά. (I'm writing a message to mom.) · start
+> - [[ξαδέρφη|η ξαδέρφη]] **cousin (female)** (#1420): Μη φοβάσαι, ξαδέρφη. (Don't be scared, cousin.) · chunk
+> - [[αστυνομικός|ο αστυνομικός]] **police officer** (#386): Ο αστυνομικός μάς βοηθάει. (The police officer is helping us.) · who
+> - [[όποιος]] **whoever** (#387): Όποιος θέλει, έρχεται. (Whoever wants comes along.) · who
+> - [[συμφωνία|η συμφωνία]] **agreement, deal** (#389): Συμφωνία; (Deal?) · ask
 
 > [!todo]- Fri · day 101 of 300
 > **Today's line:** Είναι καλά. Έχει ραντεβού ξανά την Παρασκευή. — Κώστα, έλα, εγγονέ μου... ένα φιλί στο μάγουλο. (She's fine. She has another appointment on Friday. — Kostas, come here, my grandson... a kiss on the cheek.)
-> - [[περιοχή|η περιοχή]] **area, region** (#390): Ζω σε μία αγροτική περιοχή. (I live in a rural community.)
-> - [[εγγονός|ο εγγονός]] **grandson** (#1421): Είσαι ο εγγονός μου.
-> - [[ραντεβού|το ραντεβού]] **appointment, date** (#391): Έχω ένα ραντεβού απόψε. (I have a date tonight.)
-> - [[τηλεφωνώ]] **I phone** (#393): Θα τηλεφωνήσω αργότερα. (I'll call later.)
-> - [[μάγουλο|το μάγουλο]] **cheek** (#1423): Την φίλησε στο μάγουλο.
+> - [[ραντεβού|το ραντεβού]] **appointment, date** (#391): Έχει ραντεβού την Παρασκευή. (She has an appointment on Friday.) · start
+> - [[τηλεφωνώ]] **I phone** (#393): Πρέπει να τηλεφωνήσω στη μαμά. (I have to call mom.) · must
+> - [[περιοχή|η περιοχή]] **area, region** (#390): Είναι ο καλύτερος γιατρός στην περιοχή. (He's the best doctor in the area.) · describe
+> - [[εγγονός|ο εγγονός]] **grandson** (#1421): Έλα, εγγονέ μου. (Come here, my grandson.) · chunk
+> - [[μάγουλο|το μάγουλο]] **cheek** (#1423): Ένα φιλί στο μάγουλο. (A kiss on the cheek.) · story
 
 > [!todo]- Sat · day 102 of 300
 > **Today's line:** Γιαγιά, τι κρατάς στο χέρι; — Το δεύτερο τετράδιο. Μου το έδωσε η Ελένη, πριν φύγει. Κάθομαι στο κρεβάτι και το διαβάζω. — Και το είχες εσύ; Τι παράξενο! (Grandma, what are you holding in your hand? — The second notebook. Eleni gave it to me before she left. I sit in bed and read it. — And you had it all along? How strange!)
-> - [[κρεβάτι|το κρεβάτι]] **bed** (#408): Το κρεβάτι μου είναι μαλακό. (My bed is soft.)
-> - [[παράξενος]] **strange** (#431): Αυτό το σπαθί έχει μια παράξενη ιστορία. (This sword has a strange history.)
-> - [[κρατάω]] **I hold, I keep** (#443): Ο καφές με κρατάει ξύπνιο. (Coffee keeps me awake.)
-> - [[καφέ]] **brown** (#1430): Πίνω καφέ σε ένα καφενείο. (I am drinking coffee at a cafe.)
-> - [[κάθομαι]] **I sit** (#483): Κανείς δεν κάθεται εδώ. (Nobody's sitting here.)
+> - [[κάθομαι]] **I sit** (#483): Κάθομαι στο κρεβάτι. (I'm sitting on the bed.) · start
+> - [[κρεβάτι|το κρεβάτι]] **bed** (#408): Η γιαγιά είναι στο κρεβάτι. (Grandma is in bed.) · who
+> - [[κρατάω]] **I hold, I keep** (#443): Τι κρατάς στο χέρι; (What are you holding in your hand?) · ask
+> - [[καφέ]] **brown** (#1430): Ένα καφέ τετράδιο. (A brown notebook.) · describe
+> - [[παράξενος]] **strange** (#431): Παράξενο! (Strange!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

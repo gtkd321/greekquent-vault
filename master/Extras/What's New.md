@@ -2,6 +2,11 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-10d: Five sentences a day
+> - **Fluent in a Year, every week.** The Words step now gives you five short sentences, one new word in each. Each sentence changes one thing from the one before: add something, ask, say not, change who. Hear each one, then say it.
+> - **The cartoon, always one tap away.** On Today, **▶ Watch the cartoon** sits under the day's steps, whatever step you're on.
+> - **Want more?** At the end of the day, **Explore today's words in the Word Web** shows how they connect. It's optional.
+
 > [!tip] 2026-12-07b: The other way to say it (έχουν, έχουνε)
 > Greeks say **έχουν** and **έχουνε**, **μιλάνε** and **μιλούν**. Both are right. In **Say it** and **Drill this verb**, touch a form in the verb pattern: it says it, and if there is a second everyday version, it shows under it ("also έχουνε"). Touch that to hear it. When you speak, either version counts.
 

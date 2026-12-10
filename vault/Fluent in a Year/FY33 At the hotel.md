@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **at the hotel** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Έχετε ___; · Μείνετε απόψε! (Do you have ___? · Stay tonight!)
 
 > [!todo]- Mon · day 181 of 300
 > **Today's line:** Μείνετε απόψε! Έχουμε πανηγύρι! — Ακούτε; Τι επίπεδο μουσικής! (Stay tonight! We're having a festival! — Do you hear that? What a level of music!)
-> - [[τρύπα|η τρύπα]] **hole** (#758): Η τρύπα είναι στενή.
-> - [[οδηγός|ο οδηγός]] **driver, guide** (#759): Ο Τομ είν' ο οδηγός μας.
-> - [[επίπεδο|το επίπεδο]] **level** (#761): Αυτός λέει ανοησίες σε υψηλό επίπεδο.
-> - [[πίστη|η πίστη]] **faith** (#762): Υπάρχει πια πίστη;
-> - [[πανηγύρι|το πανηγύρι]] **village festival** (#1483): Θα ήθελα να δω το πανηγύρι.
+> - [[πανηγύρι|το πανηγύρι]] **village festival** (#1483): Έχουμε πανηγύρι! (We're having a festival!) · start
+> - [[επίπεδο|το επίπεδο]] **level** (#761): Τι επίπεδο μουσικής! (What great music!) · describe
+> - [[οδηγός|ο οδηγός]] **driver, guide** (#759): Ο οδηγός μάς πάει. (The driver takes us.) · who
+> - [[πίστη|η πίστη]] **faith** (#762): Με πίστη! (With faith!) · chunk
+> - [[τρύπα|η τρύπα]] **hole** (#758): Έχετε μια τρύπα στο παπούτσι! (You have a hole in your shoe!) · story
 
 > [!todo]- Tue · day 182 of 300
 > **Today's line:** Τι κρύβεις πίσω σου, Νίκο; — Ένα λουλούδι. Και μια προσφορά: ένας χορός; — Με χαρά! (What are you hiding behind you, Niko? — A flower. And an offer: a dance? — With pleasure!)
-> - [[κρύβω]] **I hide** (#763): Η φοβισμένη γάτα κρύβεται κάτω από το αυτοκίνητο. (The scared cat is hiding under the car.)
-> - [[προσφορά|η προσφορά]] **offer** (#764): Θα ήθελα να κάνω μια προσφορά.
-> - [[προτιμώ]] **I prefer** (#765): Προτιμώ να παίξω γκόλφ. (I'd rather be playing golf.)
-> - [[χαρτί|το χαρτί]] **paper** (#766): Μου τελείωσε το χαρτί υγείας. (I'm out of toilet paper.)
-> - [[φυσικός]] **natural, physical** (#767): Ο φυσικός δουλεύει πολύ.
+> - [[προσφορά|η προσφορά]] **offer** (#764): Μια προσφορά: ένας χορός; (An offer: a dance?) · start
+> - [[κρύβω]] **I hide** (#763): Τι κρύβεις; (What are you hiding?) · ask
+> - [[χαρτί|το χαρτί]] **paper** (#766): Έχετε χαρτί; (Do you have some paper?) · ask
+> - [[προτιμώ]] **I prefer** (#765): Προτιμώ χορό. (I'd rather dance.) · choose
+> - [[φυσικός]] **natural, physical** (#767): Φυσικά! (Of course!) · chunk
 
 > [!todo]- Wed · day 183 of 300
 > **Today's line:** Είναι η καλύτερη εμπειρία της ζωής μου. — Ο έρωτας είναι στον αέρα! (It's the best experience of my life. — Love is in the air!)
-> - [[έρωτας|ο έρωτας]] **love, passion** (#768): Ο έρωτας είναι τυφλός. (Love is blind.)
-> - [[εμπειρία|η εμπειρία]] **experience** (#769): Χρειάζεστε εμπειρία για να πάρετε τη δουλειά. (You need experience to get the job.)
-> - [[πλησιάζω]] **I approach** (#770): Η κρίση πλησιάζει.
-> - [[πνεύμα|το πνεύμα]] **spirit** (#771): Τι είναι πνεύμα;
-> - [[όποτε]] **whenever** (#772): Όποτε ακούω αυτό το τραγούδι θυμάμαι τον Τομ. (Whenever I hear this song, I think of Tom.)
+> - [[εμπειρία|η εμπειρία]] **experience** (#769): Η καλύτερη εμπειρία. (The best experience.) · start
+> - [[έρωτας|ο έρωτας]] **love, passion** (#768): Ο έρωτας είναι στον αέρα! (Love is in the air!) · chunk
+> - [[πλησιάζω]] **I approach** (#770): Πλησιάζει η μέρα. (The day is approaching.) · when
+> - [[πνεύμα|το πνεύμα]] **spirit** (#771): Το πνεύμα του πανηγυριού. (The spirit of the festival.) · describe
+> - [[όποτε]] **whenever** (#772): Όποτε θέλεις. (Whenever you want.) · when
 
 > [!todo]- Thu · day 184 of 300
 > **Today's line:** Ακούστε! Το τετράδιο λέει: «Το έβδομο το έχει ο νονός.» Είναι η μοίρα! — Ο νονός μου; Έχω τη διεύθυνση του! (Listen! The notebook says: "The godfather has the seventh." It's fate! — My godfather? I have his address!)
-> - [[ταυτότητα|η ταυτότητα]] **identity, ID card** (#773): Δείξτε μου την ταυτότητά σας.
-> - [[διεύθυνση|η διεύθυνση]] **address, management** (#774): Πείτε μου τη διεύθυνσή σας. (Tell me your address.)
-> - [[Πρωτοχρονιά|η Πρωτοχρονιά]] **New Year's Day** (#1485): Την Πρωτοχρονιά θα είμαι εδώ μαζί σου.
-> - [[μοίρα|η μοίρα]] **fate** (#775): Είναι η μοίρα μας. (It's our destiny.)
-> - [[μυρίζω]] **I smell** (#776): Αυτό το αυγό μυρίζει άσχημα. (This egg smells bad.)
+> - [[διεύθυνση|η διεύθυνση]] **address, management** (#774): Έχετε τη διεύθυνση; (Do you have the address?) · start
+> - [[μοίρα|η μοίρα]] **fate** (#775): Είναι η μοίρα! (It's fate!) · chunk
+> - [[ταυτότητα|η ταυτότητα]] **identity, ID card** (#773): Έχετε ταυτότητα; (Do you have ID?) · ask
+> - [[Πρωτοχρονιά|η Πρωτοχρονιά]] **New Year's Day** (#1485): Από την Πρωτοχρονιά! (Since New Year's Day!) · when
+> - [[μυρίζω]] **I smell** (#776): Μυρίζει θάλασσα. (It smells like the sea.) · describe
 
 > [!todo]- Fri · day 185 of 300
 > **Today's line:** Θεία, ξέρεις τον νονό μου; — Αν τον ξέρω; Τον βάφτισα εγώ! — Αγαπητή θεία, ξέρεις τα πάντα! (Auntie, do you know my godfather? — Do I know him? I baptized him myself! — Dear auntie, you know everything!)
-> - [[αγαπητός]] **dear** (#777): Είναι αγαπητός στους φίλους του.
-> - [[διαδικασία|η διαδικασία]] **procedure, process** (#778): Του εξήγησα τη διαδικασία.
-> - [[αρκεί]] **it is enough** (#779): Αρκεί να απαντήσεις την πρώτη ερώτηση. (You only have to answer the first question.)
-> - [[πιθανόν]] **possibly** (#780): Πιθανόν απλώς προσπαθούσα να είμαι φιλαλήθης.
-> - [[βαφτίζω]] **I baptize** (#1486)
+> - [[βαφτίζω]] **I baptize** (#1486): Τον βάφτισα εγώ! (I baptized him!) · start
+> - [[αγαπητός]] **dear** (#777): Αγαπητή θεία! (Dear auntie!) · chunk
+> - [[αρκεί]] **it is enough** (#779): Αρκεί να έρθεις. (As long as you come.) · if
+> - [[πιθανόν]] **possibly** (#780): Πιθανόν αύριο. (Possibly tomorrow.) · when
+> - [[διαδικασία|η διαδικασία]] **procedure, process** (#778): Μεγάλη διαδικασία! (Quite a process!) · describe
 
 > [!todo]- Sat · day 186 of 300
 > **Today's line:** Κοίτα τον ουρανό. Τόσα αστέρια! — Φανταστικός! Και αύριο, στον νονό! (Look at the sky. So many stars! — It's fantastic! And tomorrow, to the godfather!)
-> - [[άλογο|το άλογο]] **horse** (#781): Τα άλογα είναι ζώα. (Horses are animals.)
-> - [[ουρανός|ο ουρανός]] **sky** (#782): Το πουλί είναι στον ουρανό. (The bird is in the sky.)
-> - [[φανταστικός]] **fantastic, imaginary** (#783): Είναι φανταστικές.
-> - [[αντιμετωπίζω]] **I face, I deal with** (#784): Δεν αντιμετωπίζει περίπλοκες καταστάσεις.
-> - [[δόξα|η δόξα]] **glory** (#785): Δόξα τω Θεώ! (Thank God.)
+> - [[ουρανός|ο ουρανός]] **sky** (#782): Κοίτα τον ουρανό. (Look at the sky.) · start
+> - [[φανταστικός]] **fantastic, imaginary** (#783): Φανταστικός! (Fantastic!) · describe
+> - [[άλογο|το άλογο]] **horse** (#781): Ένα άλογο στην παραλία! (A horse on the beach!) · story
+> - [[αντιμετωπίζω]] **I face, I deal with** (#784): Θα το αντιμετωπίσουμε μαζί. (We'll deal with it together.) · who
+> - [[δόξα|η δόξα]] **glory** (#785): Δόξα τω Θεώ! (Thank God!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

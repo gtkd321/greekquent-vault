@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L15 Do you speak Greek-student|L15 Do you speak Greek]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Μιλάς ___; · Μαθαίνω ___ (Do you speak ___? · I'm learning ___)
 
 > [!todo]- Mon · day 91 of 300
 > **Today's line:** Τα γράμματα είναι δύσκολα. Διάβασε σιγά, γιαγιά. Μαθαίνω. — Δεν γράφει κανείς έτσι πια. (The handwriting is hard. Read slowly, grandma. I'm learning. — Nobody writes like this anymore.)
-> - [[μαθαίνω]] **I learn** (#406): Θα 'θελα να μάθω Γαλλικά. (I'd like to learn French.)
-> - [[σιγά]] **slowly, quietly** (#719): Σιγά μη βρεθεί ο κλέφτης. (Fat chance that the thief will be found.)
-> - [[αγγλικός]] **English** (#927): Με συγχωρείτε, μιλάτε αγγλικά; (Excuse me, do you speak English?)
-> - [[κανείς]] **anyone, no one** (#332): Κανείς δεν μπορεί να ξέρει. (No one can know.)
-> - [[ταινία|η ταινία]] **film, movie** (#333): Η ταινία ήταν ρομαντική. (The movie was romantic.)
+> - [[μαθαίνω]] **I learn** (#406): Μαθαίνω ελληνικά. (I'm learning Greek.) · start
+> - [[αγγλικός]] **English** (#927): Μιλάς αγγλικά; (Do you speak English?) · ask
+> - [[σιγά]] **slowly, quietly** (#719): Μίλα σιγά, παρακαλώ. (Speak slowly, please.) · please
+> - [[κανείς]] **anyone, no one** (#332): Κανείς δεν γράφει έτσι πια. (Nobody writes like this anymore.) · not
+> - [[ταινία|η ταινία]] **film, movie** (#333): Μαθαίνω με ελληνικές ταινίες. (I learn with Greek films.) · add
 
 > [!todo]- Tue · day 92 of 300
 > **Today's line:** Εδώ λέει: «Η επιλογή είναι δική σου.» — Ποια επιλογή; Τι σημασία έχει αυτό; — Δεν ξέρω. Διάβασε παρακάτω! (Here it says: "The choice is yours." — What choice? What does that mean? — I don't know. Read on!)
-> - [[επιλογή|η επιλογή]] **choice, option** (#336): Έχουμε μόνο τρεις επιλογές. (We have only three options.)
-> - [[σημασία|η σημασία]] **meaning, importance** (#338): Το μέγεθος δεν έχει σημασία. (Size does not matter.)
-> - [[πρόεδρος|ο πρόεδρος]] **president** (#341): Θα είμαι ο πρόεδρος της ειρήνης.
-> - [[χώρα|η χώρα]] **country** (#344): Καλωσήρθατε στη χώρα μας! (Welcome to our country!)
-> - [[στοιχείο|το στοιχείο]] **element, data** (#345): Πόσα χημικά στοιχεία γνωρίζετε; (How many chemical elements do you know?)
+> - [[επιλογή|η επιλογή]] **choice, option** (#336): Η επιλογή είναι δική σου. (The choice is yours.) · start
+> - [[σημασία|η σημασία]] **meaning, importance** (#338): Τι σημασία έχει; (What does it matter?) · ask
+> - [[χώρα|η χώρα]] **country** (#344): Ποια χώρα; (Which country?) · ask
+> - [[πρόεδρος|ο πρόεδρος]] **president** (#341): Ο πρόεδρος του χωριού ξέρει. (The village president knows.) · who
+> - [[στοιχείο|το στοιχείο]] **element, data** (#345): Έχουμε ένα στοιχείο. (We have a clue.) · story
 
 > [!todo]- Wed · day 93 of 300
 > **Today's line:** Κοίτα! Κάθε σελίδα είναι μια συνταγή. Κάθε λέξη... φαγητό! — Και τα υπόλοιπα τετράδια; Κάπου εδώ γύρω... (Look! Every page is a recipe. Every word... food! — And the rest of the notebooks? Somewhere around here...)
-> - [[λέξη|η λέξη]] **word** (#346): Τι σημαίνει αυτή η λέξη; (What does this word mean?)
-> - [[γύρω]] **around** (#349): Καθίσαμε όλοι γύρω από το τραπέζι. (We all sat around the table.)
-> - [[χάρη|η χάρη]] **favor, grace** (#352): Θα μου κάνεις μια χάρη; (Would you do me a favour?)
-> - [[θάνατος|ο θάνατος]] **death** (#354): Ζωή και θάνατος είναι δύο πλευρές του ίδιου νομίσματος. (Life and death are two sides of the same coin.)
-> - [[υπόλοιπος]] **remaining, the rest** (#358): Θα πω τα υπόλοιπα αύριο.
+> - [[λέξη|η λέξη]] **word** (#346): Μάθε μία λέξη την ημέρα. (Learn one word a day.) · start
+> - [[χάρη|η χάρη]] **favor, grace** (#352): Κάνε μου μια χάρη: διάβασε. (Do me a favor: read.) · please
+> - [[γύρω]] **around** (#349): Κοίτα γύρω. (Look around.) · where
+> - [[υπόλοιπος]] **remaining, the rest** (#358): Πού είναι τα υπόλοιπα τετράδια; (Where are the rest of the notebooks?) · ask
+> - [[θάνατος|ο θάνατος]] **death** (#354): Δεν είναι θέμα ζωής και θανάτου! (It's not a matter of life and death!) · chunk
 
 > [!todo]- Thu · day 94 of 300
 > **Today's line:** Μαρία; Το αφεντικό σου εδώ. Πότε γυρίζεις; — Βασικά... όχι ακόμα. — Δεν είναι αστείο! Σε πληρώνω για να δουλεύεις! (Maria? It's your boss. When are you coming back? — Actually... not yet. — It's not funny! I pay you to work!)
-> - [[σώμα|το σώμα]] **body** (#360): Αισθάνεσαι καλά μέσα στο σώμα σου; (Do you feel comfortable in your skin?)
-> - [[βασικά]] **basically** (#363): Βασικά, έχετε απόλυτο δίκιο.
-> - [[αφεντικό|το αφεντικό]] **boss** (#369): Εγώ είμαι τ' αφεντικό τώρα. (I'm the boss now.)
-> - [[αστείος]] **funny** (#372): Οι γάτες είναι πολύ αστείες.
-> - [[πληρώνω]] **I pay** (#378): Ο Τομ θα πληρώσει. (Tom'll pay.)
+> - [[αφεντικό|το αφεντικό]] **boss** (#369): Το αφεντικό μου μιλάει αγγλικά. (My boss speaks English.) · start
+> - [[βασικά]] **basically** (#363): Βασικά, μιλάει λίγα ελληνικά. (Basically, he speaks a little Greek.) · change
+> - [[αστείος]] **funny** (#372): Δεν είναι αστείο! (It's not funny!) · not
+> - [[πληρώνω]] **I pay** (#378): Σε πληρώνω για να δουλεύεις. (I pay you to work.) · why
+> - [[σώμα|το σώμα]] **body** (#360): Το σώμα μου είναι εδώ, το μυαλό μου στη δουλειά. (My body is here, my mind at work.) · describe
 
 > [!todo]- Fri · day 95 of 300
 > **Today's line:** Και δουλεύω! Εδώ είναι υπέροχα. Δουλεύω καλύτερα. — Εντάξει. Αλλά πρόσεχε. — Γράφω κάθε πρωί, σας το υπόσχομαι. (And I am working! It's wonderful here. I work better. — Okay. But be careful. — I write every morning, I promise you.)
-> - [[υπέροχος]] **wonderful** (#379): Έχεις μια υπέροχη φωνή. (You have a wonderful voice.)
-> - [[καλύτερος]] **better, best** (#401): Είσαι ο καλύτερός μου φίλος. (You are my best friend.)
-> - [[προσέχω]] **I pay attention, I take care** (#413): Προσέχω τον παππού μου.
-> - [[αναφέρω]] **I mention, I report** (#421): Σ'εσένα αναφέρομαι.
-> - [[γράφω]] **I write** (#424): Μου αρέσει να γράφω. (I like to write.)
+> - [[γράφω]] **I write** (#424): Γράφω κάθε πρωί. (I write every morning.) · start
+> - [[καλύτερος]] **better, best** (#401): Δουλεύω καλύτερα εδώ. (I work better here.) · describe
+> - [[υπέροχος]] **wonderful** (#379): Εδώ είναι υπέροχα. (It's wonderful here.) · describe
+> - [[προσέχω]] **I pay attention, I take care** (#413): Πρόσεχε! (Be careful!) · chunk
+> - [[αναφέρω]] **I mention, I report** (#421): Δεν αναφέρω το κλειδί. (I don't mention the key.) · not
 
 > [!todo]- Sat · day 96 of 300
 > **Today's line:** Λοιπόν; Επιστρέφεις ή όχι; — Αποφασίζω όταν τελειώνει η χρονιά. — Καλά, καλά. Θα δούμε. (So? Are you coming back or not? — I'll decide when the year is over. — Fine, fine. We'll see.)
-> - [[ηρεμώ]] **I calm down** (#430): Κάνοντας ένα μπάνιο ηρεμώ.
-> - [[επιστρέφω]] **I return** (#434): Θα επιστρέψει σε δέκα λεπτά. (He will be back in ten minutes.)
-> - [[αποφασίζω]] **I decide** (#441): Θέλεις να αποφασίσω εγώ; (Do you want me to decide?)
-> - [[τελειώνω]] **I finish** (#448): Πότε τελειώνει;
-> - [[βγαίνω]] **I go out** (#450): Το λάδι βγαίνει από ελιές. (The oil comes from olives.)
+> - [[επιστρέφω]] **I return** (#434): Επιστρέφεις ή όχι; (Are you coming back or not?) · start
+> - [[αποφασίζω]] **I decide** (#441): Αποφασίζω αύριο. (I'll decide tomorrow.) · answer
+> - [[τελειώνω]] **I finish** (#448): Όταν τελειώνει η χρονιά. (When the year ends.) · when
+> - [[ηρεμώ]] **I calm down** (#430): Ηρέμησε, αφεντικό! (Calm down, boss!) · please
+> - [[βγαίνω]] **I go out** (#450): Βγαίνω για καφέ. (I'm going out for coffee.) · new verb
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

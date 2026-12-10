@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L19 March 25th and directions-student|L19 March 25th and directions]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Πού είναι ___; · Ευθεία, μετά δεξιά (Where is ___? · Straight, then right)
 
 > [!todo]- Mon · day 115 of 300
 > **Today's line:** Συγγνώμη, πού είναι το δημαρχείο; — Ευθεία, μετά δεξιά, στην πλατεία. — Το μπλε κτίριο; — Όχι, αριστερά από το μπλε! (Excuse me, where is the town hall? — Straight ahead, then right, at the square. — The blue building? — No, to the left of the blue one!)
-> - [[δεξιά]] **right (direction)** (#659): Στρίψε δεξιά. (Turn right.)
-> - [[αριστερά]] **left** (#745): Η βιβλιοθήκη είναι στα αριστερά. (The library is to the left.)
-> - [[μπλε]] **blue** (#795): Η Αιμιλία έχει μπλε μάτια. (Emily has blue eyes.)
-> - [[πλατεία|η πλατεία]] **square (town)** (#1436): Ο σταθμός του μετρό βρίσκεται στην πλατεία. (The subway station is at the square.)
-> - [[ευθεία]] **straight ahead** (#1499): Αυτός σχεδίασε με το μολύβι του μιά ευθεία.
+> - [[πλατεία|η πλατεία]] **square (town)** (#1436): Πού είναι η πλατεία; (Where is the square?) · start
+> - [[ευθεία]] **straight ahead** (#1499): Ευθεία. (Straight ahead.) · answer
+> - [[δεξιά]] **right (direction)** (#659): Ευθεία, μετά δεξιά. (Straight, then right.) · add
+> - [[αριστερά]] **left** (#745): Όχι δεξιά, αριστερά! (Not right, left!) · not
+> - [[μπλε]] **blue** (#795): Δίπλα στο μπλε κτίριο. (Next to the blue building.) · where
 
 > [!todo]- Tue · day 116 of 300
 > **Today's line:** Είναι μακριά; — Όχι, πέντε λεπτά. Δεν έχεις ανάγκη αμάξι. (Is it far? — No, five minutes. You don't need a car.)
-> - [[μακριά]] **far** (#1500): Ζω πολύ μακριά από εδώ. (I live far away from here.)
-> - [[απόλυτα]] **absolutely** (#452): Με έπεισες απόλυτα.
-> - [[έλεγχος|ο έλεγχος]] **control, check** (#453): Το έχω υπό έλεγχο.
-> - [[ανάγκη|η ανάγκη]] **need** (#454): Ακούστε· έχω ανάγκη να σας δω. (Listen, I need to see you.)
-> - [[επίθεση|η επίθεση]] **attack** (#455): Η ομάδα μας κάνει επίθεση. (Our team is attacking.)
+> - [[μακριά]] **far** (#1500): Είναι μακριά; (Is it far?) · start
+> - [[ανάγκη|η ανάγκη]] **need** (#454): Δεν έχεις ανάγκη αμάξι. (You don't need a car.) · not
+> - [[απόλυτα]] **absolutely** (#452): Απόλυτα σωστό. (Absolutely right.) · chunk
+> - [[έλεγχος|ο έλεγχος]] **control, check** (#453): Πρώτα ένας έλεγχος. (First, a check.) · when
+> - [[επίθεση|η επίθεση]] **attack** (#455): Τι επίθεση από ερωτήσεις! (What a barrage of questions!) · story
 
 > [!todo]- Wed · day 117 of 300
 > **Today's line:** Θέλω να κάνω λάδι από τις ελιές μας. — Άρα θέλετε επιχείρηση. Για επιχείρηση χρειάζεστε άδεια. (I want to make oil from our olives. — So you want a business. For a business you need a permit.)
-> - [[άδεια|η άδεια]] **permission, leave, license** (#456): Τα τραπέζια είναι άδεια. (The tables are empty.)
-> - [[επιχείρηση|η επιχείρηση]] **business, operation** (#458): Η επιχείρησή μας δεν πληρώνει καλά. (Our company doesn't pay well.)
-> - [[εντελώς]] **completely** (#459): Είμαι εντελώς τυφλός. (I'm completely blind.)
-> - [[άρα]] **so, therefore** (#462): Σκέφτομαι, άρα υπάρχω.
-> - [[μωβ]] **purple** (#1433): Η φούστα της είναι μωβ. (Her skirt is purple.)
+> - [[επιχείρηση|η επιχείρηση]] **business, operation** (#458): Θέλω να κάνω μια επιχείρηση. (I want to start a business.) · start
+> - [[άδεια|η άδεια]] **permission, leave, license** (#456): Χρειάζεστε άδεια. (You need a permit.) · must
+> - [[άρα]] **so, therefore** (#462): Άρα, πού πάω; (So, where do I go?) · ask
+> - [[εντελώς]] **completely** (#459): Εντελώς ευθεία. (Completely straight.) · change
+> - [[μωβ]] **purple** (#1433): Στο μωβ γραφείο. (To the purple office.) · where
 
 > [!todo]- Thu · day 118 of 300
 > **Today's line:** Μισό λεπτό... Το σπίτι ανήκει στην Ελένη, όχι στη γιαγιά σας. — Τι;! Αυτό δεν το λέει πουθενά! — Εδώ, επάνω, στη γραμμή τρία. (Just a moment... The house belongs to Eleni, not to your grandmother. — What?! It doesn't say that anywhere! — Right here, at the top, on line three.)
-> - [[καλώ]] **I call, I invite** (#464): Ο Θωμάς κάλεσε τον γιατρό.
-> - [[πουθενά]] **nowhere, anywhere** (#465): Μην πας πουθενά. (Don't go anywhere.)
-> - [[ανήκω]] **I belong** (#466): Αυτό το ποδήλατο μου ανήκει. (This bicycle is mine.)
-> - [[επάνω]] **upstairs, on top** (#467): Η πένα είναι επάνω στο τραπέζι.
-> - [[γραμμή|η γραμμή]] **line** (#468): Τράβα μια γραμμή εδώ. (Draw a line here.)
+> - [[επάνω]] **upstairs, on top** (#467): Επάνω, στη γραμμή τρία. (Up top, on line three.) · start
+> - [[γραμμή|η γραμμή]] **line** (#468): Διάβασε τη γραμμή. (Read the line.) · please
+> - [[ανήκω]] **I belong** (#466): Το σπίτι ανήκει στην Ελένη. (The house belongs to Eleni.) · whose
+> - [[πουθενά]] **nowhere, anywhere** (#465): Δεν το λέει πουθενά! (It doesn't say so anywhere!) · not
+> - [[καλώ]] **I call, I invite** (#464): Θα σας καλέσω. (I'll call you.) · when
 
 > [!todo]- Fri · day 119 of 300
 > **Today's line:** Και τώρα; Τι κάνουμε; — Θα σας καλέσω. Ο δήμος έχει συνάντηση την Πέμπτη. — Και η απόφαση; — Μετά τη συνάντηση. Υπομονή. (And now? What do we do? — I'll call you. The town council has a meeting on Thursday. — And the decision? — After the meeting. Patience.)
-> - [[απόφαση|η απόφαση]] **decision** (#469): Πάρε μια απόφαση! (Make a decision!)
-> - [[αγώνας|ο αγώνας]] **match, struggle** (#471): Δεν θα κερδίσεις αυτόν τον αγώνα. (You won't win this game.)
-> - [[συνάντηση|η συνάντηση]] **meeting** (#474): Ήρθε τρέχοντας στη συνάντηση. (He came running to the meeting.)
-> - [[δήμος|ο δήμος]] **municipality** (#1435)
-> - [[ολόκληρος]] **whole, entire** (#475): Πατρίδα μου είναι ολόκληρος ο κόσμος. (My homeland is the whole world.)
+> - [[συνάντηση|η συνάντηση]] **meeting** (#474): Έχουμε συνάντηση την Πέμπτη. (We have a meeting on Thursday.) · start
+> - [[δήμος|ο δήμος]] **municipality** (#1435): Η συνάντηση είναι στον δήμο. (The meeting is at the town hall.) · where
+> - [[απόφαση|η απόφαση]] **decision** (#469): Και η απόφαση; (And the decision?) · ask
+> - [[ολόκληρος]] **whole, entire** (#475): Ολόκληρο το χωριό θα είναι εκεί. (The whole village will be there.) · who
+> - [[αγώνας|ο αγώνας]] **match, struggle** (#471): Είναι σαν αγώνας! (It's like a match!) · story
 
 > [!todo]- Sat · day 120 of 300
 > **Today's line:** Το γεγονός είναι ένα: το σπίτι είναι της Ελένης. — Και η Ελένη πού είναι; — Στην Αμερική. Θα ακολουθήσω τα γράμματα. — Συμφωνώ! (There's one fact: the house is Eleni's. — And where is Eleni? — In America. I'll follow the letters. — I agree!)
-> - [[γεγονός|το γεγονός]] **fact, event** (#476): Δε γνωρίζω τα γεγονότα.
-> - [[κίνηση|η κίνηση]] **movement, traffic** (#479): Οι κινήσεις έχουν αποτελέσματα.
-> - [[συμφωνώ]] **I agree** (#480): Δεν συμφωνώ μαζί σου. (I don't agree with you.)
-> - [[ξενοδοχείο|το ξενοδοχείο]] **hotel** (#484): Πέρσι δούλευα σε ένα ξενοδοχείο. (Last year I worked in a hotel.)
-> - [[ακολουθώ]] **I follow** (#499): Το σκυλί του τον ακολουθεί παντού. (His dog follows him everywhere.)
+> - [[ξενοδοχείο|το ξενοδοχείο]] **hotel** (#484): Πού είναι το ξενοδοχείο; (Where is the hotel?) · start
+> - [[ακολουθώ]] **I follow** (#499): Ακολούθα με. (Follow me.) · please
+> - [[κίνηση|η κίνηση]] **movement, traffic** (#479): Έχει κίνηση στον δρόμο. (There's traffic on the road.) · describe
+> - [[γεγονός|το γεγονός]] **fact, event** (#476): Το γεγονός είναι ένα. (There's one fact.) · story
+> - [[συμφωνώ]] **I agree** (#480): Συμφωνώ! (I agree!) · answer
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

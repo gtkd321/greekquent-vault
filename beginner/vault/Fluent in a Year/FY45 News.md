@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **news** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Διάβασα ότι ___ (I read that ___)
 
 > [!todo]- Mon · day 253 of 300
 > **Today's line:** Μαρία, είμαι περήφανη για σένα! — Ευχαριστώ, Σοφία! Αλλά η βαλίτσα σου; Πού πας; — Στην Αθήνα, για το άρθρο μου! (Maria, I'm proud of you! — Thank you, Sofia! But your suitcase? Where are you going? — To Athens, for my article!)
-> - [[περήφανος]] **proud** (#1127): Είμαι πολύ περήφανος για αυτόν. (I am very proud of him.)
-> - [[δάσκαλος|ο δάσκαλος]] **teacher** (#1128): Δεν είμαι ο δάσκαλός σας. (I'm not your teacher.)
-> - [[βαλίτσα|η βαλίτσα]] **suitcase** (#1129): Ετοιμάστε τις βαλίτσες σας. (Pack your bags.)
-> - [[πάγος|ο πάγος]] **ice** (#1130): Ο πάγος έλιωσε.
-> - [[γουστάρω]] **I like, I fancy** (#1131): Γουστάρω να χορεύω.
+> - [[περήφανος]] **proud** (#1127): Είμαι περήφανη για σένα! (I'm proud of you!) · start
+> - [[βαλίτσα|η βαλίτσα]] **suitcase** (#1129): Και η βαλίτσα σου; (And your suitcase?) · ask
+> - [[δάσκαλος|ο δάσκαλος]] **teacher** (#1128): Ο δάσκαλός μου θα το διαβάσει. (My teacher will read it.) · who
+> - [[πάγος|ο πάγος]] **ice** (#1130): Ένα ποτήρι με πάγο. (A glass with ice.) · add
+> - [[γουστάρω]] **I like, I fancy** (#1131): Το γουστάρω! (I love it!) · chunk
 
 > [!todo]- Tue · day 254 of 300
 > **Today's line:** Τι άρθρο; — Για σένα! Ο τίτλος: «Ο παράδεισος της ελιάς». — Εντυπωσιακό! (What article? — About you! The title: "The paradise of the olive." — Impressive!)
-> - [[παράδεισος|ο παράδεισος]] **paradise** (#1132): Αυτή η παραλία είναι παράδεισος. (This beach is paradise.)
-> - [[λογική|η λογική]] **logic** (#1133): Τα μαθηματικά είναι η μουσική της λογικής.
-> - [[εντυπωσιακός]] **impressive** (#1134): Ο Τομ ήταν εντυπωσιακός.
-> - [[γενέθλια|τα γενέθλια]] **birthday** (#1135): Πότε είναι τα γενέθλιά σου; (When is your birthday?)
-> - [[εκπαίδευση|η εκπαίδευση]] **education, training** (#1136): Δεν σε νοιάζει η εκπαίδευσή σου;
+> - [[παράδεισος|ο παράδεισος]] **paradise** (#1132): Ο παράδεισος της ελιάς. (The olive paradise.) · start
+> - [[εντυπωσιακός]] **impressive** (#1134): Εντυπωσιακό! (Impressive!) · chunk
+> - [[λογική|η λογική]] **logic** (#1133): Έχει λογική. (It makes sense.) · describe
+> - [[γενέθλια|τα γενέθλια]] **birthday** (#1135): Διάβασα ότι έχεις γενέθλια! (I read that it's your birthday!) · I know
+> - [[εκπαίδευση|η εκπαίδευση]] **education, training** (#1136): Η εκπαίδευση των αγροτών. (The training of farmers.) · story
 
 > [!todo]- Wed · day 255 of 300
 > **Today's line:** Γράφεις για εφημερίδα; Δεν το ήξερα! — Ναι, είμαι δημοσιογράφος σε τοπική εφημερίδα. (You write for a newspaper? I didn't know! — Yes, I'm a journalist at a local newspaper.)
-> - [[δημοσιογράφος|ο δημοσιογράφος]] **journalist** (#1137): Ο ξάδερφός μου είναι δημοσιογράφος. (My cousin is a journalist.)
-> - [[τοπικός]] **local** (#1138): Είναι αυτό το φαγητό τοπικό;
-> - [[εξακολουθώ]] **I continue** (#1139): Εξακολουθώ να ψάχνω τον Τομ. (I'm still trying to get in touch with Tom.)
-> - [[τραγουδάω]] **I sing** (#1140): Μου αρέσει να τραγουδάω. (I like to sing.)
-> - [[διαδρομή|η διαδρομή]] **route** (#1141): Αναρωτιέμαι ποια διαδρομή είναι γρηγορότερη. (I wonder which way is faster.)
+> - [[δημοσιογράφος|ο δημοσιογράφος]] **journalist** (#1137): Είμαι δημοσιογράφος. (I'm a journalist.) · start
+> - [[τοπικός]] **local** (#1138): Σε τοπική εφημερίδα. (At a local newspaper.) · where
+> - [[εξακολουθώ]] **I continue** (#1139): Εξακολουθώ να γράφω. (I still write.) · new verb
+> - [[τραγουδάω]] **I sing** (#1140): Διάβασα ότι τραγουδάς! (I read that you sing!) · I know
+> - [[διαδρομή|η διαδρομή]] **route** (#1141): Η διαδρομή είναι μεγάλη. (The route is long.) · describe
 
 > [!todo]- Thu · day 256 of 300
 > **Today's line:** Νίκο, το άρθρο βγήκε. Τηλέφωνα από παντού! Τι φασαρία! — Το περίμενα. Είναι το ταλέντο σου! (Niko, the article came out. Calls from everywhere! What a fuss! — I expected it. It's your talent!)
-> - [[σύμβουλος|ο σύμβουλος]] **advisor** (#1142)
-> - [[φασαρία|η φασαρία]] **noise, fuss** (#1143): Έχει πολύ φασαρία εδώ.
-> - [[εσωτερικός]] **internal** (#1144): Η έρευνα απαιτεί εσωτερική κινητοποίηση.
-> - [[δωρεάν]] **free (of charge)** (#1145): Η ελευθερία δεν είναι δωρεάν. (Freedom isn't free.)
-> - [[ταλέντο|το ταλέντο]] **talent** (#1147): Θαυμάζω το ταλέντο σου. (I admire your talent.)
+> - [[φασαρία|η φασαρία]] **noise, fuss** (#1143): Τι φασαρία! (What a fuss!) · start
+> - [[ταλέντο|το ταλέντο]] **talent** (#1147): Είναι το ταλέντο σου! (It's your talent!) · whose
+> - [[δωρεάν]] **free (of charge)** (#1145): Δωρεάν δείγματα! (Free samples!) · give
+> - [[σύμβουλος|ο σύμβουλος]] **advisor** (#1142): Η σύμβουλός μου είναι η γιαγιά. (My advisor is grandma.) · who
+> - [[εσωτερικός]] **internal** (#1144): Στην εσωτερική σελίδα. (On the inside page.) · where
 
 > [!todo]- Fri · day 257 of 300
 > **Today's line:** Στέκομαι στην πλατεία και όλοι με χαιρετούν! — Σε ζηλεύω! Στείλε μου ένα φιλί! (I stand in the square and everyone says hello to me! — I'm jealous! Send me a kiss!)
-> - [[στέκομαι]] **I stand** (#1148): Στέκομαι φρουρός.
-> - [[πρίγκιπας|ο πρίγκιπας]] **prince** (#1149): Ο πρίγκιπας χάθηκε στο δάσος.
-> - [[τεχνικός]] **technical** (#1150): Βελτίωσε την τεχνική του.
-> - [[φιλί|το φιλί]] **kiss** (#1151): Την αποχαιρέτησε με ένα φιλί. (He kissed her goodbye.)
-> - [[κοινωνία|η κοινωνία]] **society** (#1152): Η κοινωνία εξελίσσεται.
+> - [[στέκομαι]] **I stand** (#1148): Στέκομαι στην πλατεία. (I'm standing in the square.) · start
+> - [[φιλί|το φιλί]] **kiss** (#1151): Στείλε μου ένα φιλί! (Send me a kiss!) · please
+> - [[κοινωνία|η κοινωνία]] **society** (#1152): Διάβασα ότι η κοινωνία αλλάζει. (I read that society is changing.) · I know
+> - [[πρίγκιπας|ο πρίγκιπας]] **prince** (#1149): Ο πρίγκιπάς μου! (My prince!) · chunk
+> - [[τεχνικός]] **technical** (#1150): Ένα τεχνικό πρόβλημα. (A technical problem.) · describe
 
 > [!todo]- Sat · day 258 of 300
 > **Today's line:** Μου λείπεις. Η Αθήνα είναι μεγάλη απόσταση... — Μόνο μία εβδομάδα. Και έχεις την υποστήριξή μου, πάντα! (I miss you. Athens is a long distance away... — Only one week. And you have my support, always!)
-> - [[υποστήριξη|η υποστήριξη]] **support** (#1153)
-> - [[καλεσμένος|ο καλεσμένος]] **guest** (#1154): Δε θα καλωσορίσω τους καλεσμένους.
-> - [[απόσταση|η απόσταση]] **distance** (#1155): Ακολουθεί σε μεγάλη απόσταση.
-> - [[νομικός]] **legal** (#1156): Αυτός σπουδάζει νομικά στο Χάρβαρντ.
-> - [[διπλός]] **double** (#1157): Θα ήθελα ένα διπλό δωμάτιο.
+> - [[απόσταση|η απόσταση]] **distance** (#1155): Μεγάλη απόσταση. (A long distance.) · start
+> - [[υποστήριξη|η υποστήριξη]] **support** (#1153): Έχεις την υποστήριξή μου. (You have my support.) · give
+> - [[καλεσμένος|ο καλεσμένος]] **guest** (#1154): Είσαι καλεσμένη μου. (You're my guest.) · who
+> - [[διπλός]] **double** (#1157): Ένα διπλό δωμάτιο. (A double room.) · describe
+> - [[νομικός]] **legal** (#1156): Ένα νομικό θέμα. (A legal matter.) · describe
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

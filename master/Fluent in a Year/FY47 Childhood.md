@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **childhood** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Όταν ήμουν παιδί ___ (When I was a child ___)
 
 > [!todo]- Mon · day 265 of 300
 > **Today's line:** Εδώ ήταν το σχολείο μου... Τόσα χρόνια, και θυμάμαι τα πάντα. — Μαμά, δεν είσαι επισκέπτης εδώ. Κανονικά θα έπρεπε να μείνεις! (My school was here... So many years, and I remember everything. — Mom, you're not a visitor here. Really, you should stay!)
-> - [[κώδικας|ο κώδικας]] **code** (#1190)
-> - [[επισκέπτης|ο επισκέπτης]] **visitor** (#1192): Όλοι οι επισκέπτες έχουν φύγει.
-> - [[μάσκα|η μάσκα]] **mask** (#1193): Φόρεσε μια μάσκα.
-> - [[κανονικά]] **normally** (#1194): Ο Τομ αναπνέει κανονικά.
-> - [[οδηγία|η οδηγία]] **instruction** (#1195): Οι οδηγίες ήταν πολύ απλές.
+> - [[επισκέπτης|ο επισκέπτης]] **visitor** (#1192): Δεν είσαι επισκέπτης εδώ. (You're not a visitor here.) · start
+> - [[κανονικά]] **normally** (#1194): Κανονικά, ήμουν στο σχολείο. (Normally, I was at school.) · when
+> - [[οδηγία|η οδηγία]] **instruction** (#1195): Όταν ήμουν παιδί, άκουγα τις οδηγίες. (When I was a child, I followed instructions.) · change
+> - [[μάσκα|η μάσκα]] **mask** (#1193): Φορούσα μάσκα στις Απόκριες. (I wore a mask at Carnival.) · add
+> - [[κώδικας|ο κώδικας]] **code** (#1190): Ένας μυστικός κώδικας! (A secret code!) · story
 
 > [!todo]- Tue · day 266 of 300
 > **Today's line:** Μαρία! Καλά νέα! Το εργοστάσιο ανοίγει ξανά! — Βλέπεις; Ο ιερέας φέρνει πάντα καλά νέα! (Maria! Good news! The factory is opening again! — See? The priest always brings good news!)
-> - [[κολέγιο|το κολέγιο]] **college** (#1197): Σπούδασα Γαλλικά στο κολέγιο. (I studied French in college.)
-> - [[εργοστάσιο|το εργοστάσιο]] **factory** (#1198): Δούλευα σε αυτό το εργοστάσιο. (I was working in this factory.)
-> - [[ιερέας|ο ιερέας]] **priest** (#1201): Ο Τομ θέλει να γίνει ιερέας.
-> - [[πισίνα|η πισίνα]] **swimming pool** (#1202): Παραλίγο να πέσω μες στην πισίνα. (I almost fell into the pool.)
-> - [[οφείλω]] **I owe** (#1203): Τι σας οφείλω για τον καφέ;
+> - [[εργοστάσιο|το εργοστάσιο]] **factory** (#1198): Το εργοστάσιο ανοίγει ξανά! (The factory is opening again!) · start
+> - [[ιερέας|ο ιερέας]] **priest** (#1201): Ο ιερέας φέρνει καλά νέα. (The priest brings good news.) · who
+> - [[πισίνα|η πισίνα]] **swimming pool** (#1202): Όταν ήμουν παιδί, δεν είχαμε πισίνα. (When I was a child, we didn't have a pool.) · not
+> - [[κολέγιο|το κολέγιο]] **college** (#1197): Μετά πήγα στο κολέγιο. (Then I went to college.) · when
+> - [[οφείλω]] **I owe** (#1203): Σου οφείλω ένα ευχαριστώ. (I owe you a thank-you.) · thanks
 
 > [!todo]- Wed · day 267 of 300
 > **Today's line:** Τι ιστορικό χωριό. Κάθε πέτρα έχει μια ιστορία. — Και κάθε έξοδος μαζί σου, μαμά! (What a historic village. Every stone has a story. — And so does every outing with you, mom!)
-> - [[εξετάζω]] **I examine** (#1204): Πρέπει να σας εξετάσω.
-> - [[κίνητρο|το κίνητρο]] **motive, incentive** (#1205): Λάβετε κίνητρα για να μάθετε αγγλικά.
-> - [[υποφέρω]] **I suffer** (#1206): Κανείς δε θα υποφέρει. (No one will suffer.)
-> - [[έξοδος|η έξοδος]] **exit** (#1207): Πού είναι η έξοδος κινδύνου; (Where's the emergency exit?)
-> - [[ιστορικός]] **historical; historian** (#1208): Αυτή είναι μια ιστορική στιγμή.
+> - [[ιστορικός]] **historical; historian** (#1208): Τι ιστορικό χωριό. (What a historic village.) · start
+> - [[έξοδος|η έξοδος]] **exit** (#1207): Κάθε έξοδος μαζί σου! (Every outing with you!) · describe
+> - [[εξετάζω]] **I examine** (#1204): Εξετάζω κάθε πέτρα. (I examine every stone.) · new verb
+> - [[υποφέρω]] **I suffer** (#1206): Δεν υποφέρω. (I'm not suffering.) · not
+> - [[κίνητρο|το κίνητρο]] **motive, incentive** (#1205): Ποιο είναι το κίνητρό σου; (What's your motivation?) · ask
 
 > [!todo]- Thu · day 268 of 300
 > **Today's line:** Αύριο πάμε στο κάστρο; — Ναι! Με ένα πακέτο φαγητό! (Shall we go to the castle tomorrow? — Yes! With a packed lunch!)
-> - [[σταθερός]] **stable, steady** (#1209): Αυτό το τραπέζι δεν είναι σταθερό.
-> - [[άδειος]] **empty** (#1210): Το μπουκάλι είναι άδειο. (The bottle is empty.)
-> - [[ασθενοφόρο|το ασθενοφόρο]] **ambulance** (#1211): Το ασθενοφόρο ήρθε γρήγορα.
-> - [[κάστρο|το κάστρο]] **castle** (#1212): Μ' αρέσουν τα κάστρα.
-> - [[πακέτο|το πακέτο]] **package** (#1213): Πόσα για όλο το πακέτο;
+> - [[κάστρο|το κάστρο]] **castle** (#1212): Αύριο πάμε στο κάστρο; (Shall we go to the castle tomorrow?) · start
+> - [[πακέτο|το πακέτο]] **package** (#1213): Με ένα πακέτο φαγητό! (With a packed lunch!) · add
+> - [[άδειος]] **empty** (#1210): Το κάστρο είναι άδειο. (The castle is empty.) · describe
+> - [[σταθερός]] **stable, steady** (#1209): Με σταθερό βήμα. (With a steady step.) · describe
+> - [[ασθενοφόρο|το ασθενοφόρο]] **ambulance** (#1211): Χωρίς ασθενοφόρο, ελπίζω! (No ambulance, I hope!) · hope
 
 > [!todo]- Fri · day 269 of 300
 > **Today's line:** Κυρία... μπορώ να σας ρωτήσω κάτι; Κάτι οικονομικό... και κάτι άλλο. — Με ευχαρίστηση, Νίκο! (Ma'am... may I ask you something? Something about money... and something else. — With pleasure, Niko!)
-> - [[οικονομικός]] **economic, financial** (#1214): Αυτός έχει οικονομικά προβλήματα.
-> - [[ευχαρίστηση|η ευχαρίστηση]] **pleasure** (#1215): Θα είναι ευχαρίστησή μου.
-> - [[πιστός]] **faithful, loyal** (#1216): Ο Τομ είναι πιστός στη σύζυγό του.
-> - [[υπόγειος]] **underground** (#1217): Θα 'μαι στο υπόγειο. (I'll be in the basement.)
-> - [[ισχυρός]] **powerful** (#1218): Έχει έναν ισχυρό χαρακτήρα.
+> - [[ευχαρίστηση|η ευχαρίστηση]] **pleasure** (#1215): Με ευχαρίστηση! (With pleasure!) · start
+> - [[οικονομικός]] **economic, financial** (#1214): Κάτι οικονομικό. (Something financial.) · describe
+> - [[πιστός]] **faithful, loyal** (#1216): Είμαι πιστός φίλος. (I'm a loyal friend.) · who
+> - [[ισχυρός]] **powerful** (#1218): Ένα ισχυρό δέντρο. (A strong tree.) · describe
+> - [[υπόγειος]] **underground** (#1217): Ένα υπόγειο δωμάτιο! (An underground room!) · story
 
 > [!todo]- Sat · day 270 of 300
 > **Today's line:** Θέλω να ζητήσω τη Μαρία σε γάμο. Μας δίνετε την ευχή σας; — Νίκο, χρόνια το περιμένω! Ναι! — Αλλά μην πείτε τίποτα! Οι ειδήσεις τρέχουν στο χωριό! (I want to ask Maria to marry me. Do you give us your blessing? — Niko, I've waited years for this! Yes! — But don't say anything! News travels fast in the village!)
-> - [[τίτλος|ο τίτλος]] **title** (#1219): Ποιος είναι ο τίτλος της ταινίας; (What's the title of the movie?)
-> - [[παντρεμένος]] **married** (#1220): Δεν είναι παντρεμένος. (He isn't married.)
-> - [[συγγραφέας|ο συγγραφέας]] **author** (#1221): Ο θείος μου είναι ο συγγραφέας του βιβλίου. (My uncle is the author of the book.)
-> - [[ειδήσεις|οι ειδήσεις]] **news** (#1222): Εμφανίστηκε στις ειδήσεις. (That was on the news.)
-> - [[ηθικός]] **moral** (#1223): Η ιστορία έχει ένα ηθικό δίδαγμα. (The story has a moral.)
+> - [[παντρεμένος]] **married** (#1220): Είστε παντρεμένοι; (Are you married?) · start
+> - [[συγγραφέας|ο συγγραφέας]] **author** (#1221): Ο συγγραφέας του βιβλίου. (The author of the book.) · who
+> - [[τίτλος|ο τίτλος]] **title** (#1219): Ποιος είναι ο τίτλος; (What's the title?) · ask
+> - [[ειδήσεις|οι ειδήσεις]] **news** (#1222): Καλές ειδήσεις! (Good news!) · chunk
+> - [[ηθικός]] **moral** (#1223): Ηθική υποστήριξη! (Moral support!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

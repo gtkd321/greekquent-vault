@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **olive harvest** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Μαζεύουμε ___ · Φέτος ___ (We're picking ___ · This year ___)
 
 > [!todo]- Mon · day 289 of 300
 > **Today's line:** Γύρισα... Μάλλον είναι η τελευταία μου επίσκεψη. — Τότε ας την κάνουμε ωραία. Μια τελετή στο δέντρο σου, θεία. (I'm back... It's probably my last visit. — Then let's make it beautiful. A ceremony at your tree, auntie.)
-> - [[άθλιος]] **miserable** (#1319)
-> - [[τελετή|η τελετή]] **ceremony** (#1320)
-> - [[επίσκεψη|η επίσκεψη]] **visit** (#1321): Θέλω να κάνω ιδιωτική επίσκεψη.
-> - [[ηγέτης|ο ηγέτης]] **leader** (#1322): Θέλουμε έναν ηγέτη.
-> - [[επικοινωνώ]] **I communicate** (#1323): Χορεύει, άρα να επικοινωνεί.
+> - [[επίσκεψη|η επίσκεψη]] **visit** (#1321): Η τελευταία μου επίσκεψη. (My last visit.) · start
+> - [[τελετή|η τελετή]] **ceremony** (#1320): Μια τελετή στο χωράφι. (A ceremony in the field.) · where
+> - [[επικοινωνώ]] **I communicate** (#1323): Θα επικοινωνούμε κάθε μέρα. (We'll keep in touch every day.) · new verb
+> - [[ηγέτης|ο ηγέτης]] **leader** (#1322): Είσαι ηγέτης! (You're a leader!) · who
+> - [[άθλιος]] **miserable** (#1319): Άθλιος καιρός! (Miserable weather!) · chunk
 
 > [!todo]- Tue · day 290 of 300
 > **Today's line:** Θεία, φέτος μαζέψαμε χίλια κιλά! Ένα ποσό σαν χρυσάφι! — Όπως τότε! Νικάμε, παιδί μου! (Auntie, this year we harvested a thousand kilos! An amount like gold! — Just like back then! We're winning, my child!)
-> - [[δόση|η δόση]] **dose, installment** (#1324): Οι μηνιαίες δόσεις δανείων ξεπέρασαν το κόστος των ενοικίων.
-> - [[ποσό|το ποσό]] **amount** (#1325): Ποσό σύντομη είναι η ζωή!
-> - [[νικάω]] **I win, I defeat** (#1326): Δε θα νικήσουμε.
-> - [[άγριος]] **wild** (#1327)
-> - [[παρεμπιπτόντως]] **by the way** (#1328): Παρεμπιπτόντως, βρήκες την ομπρέλα που πρόσφατα έχασες;
+> - [[ποσό|το ποσό]] **amount** (#1325): Ένα ποσό σαν χρυσάφι! (An amount like gold!) · start
+> - [[νικάω]] **I win, I defeat** (#1326): Νικάμε! (We're winning!) · chunk
+> - [[δόση|η δόση]] **dose, installment** (#1324): Σε δόσεις. (In installments.) · how
+> - [[άγριος]] **wild** (#1327): Άγριες ελιές. (Wild olives.) · describe
+> - [[παρεμπιπτόντως]] **by the way** (#1328): Παρεμπιπτόντως, μαζεύουμε αύριο. (By the way, we're picking tomorrow.) · when
 
 > [!todo]- Wed · day 291 of 300
 > **Today's line:** Το χρυσό λάδι μου... ζει ξανά. — Και το ημερολόγιο της χρονιάς τελειώνει. Πρέπει να αποφασίσω. (My golden oil... lives again. — And the year on the calendar is ending. I have to decide.)
-> - [[μοντέλο|το μοντέλο]] **model** (#1329): Μοιάζει με μοντέλο.
-> - [[χρυσός (golden)|χρυσός]] **golden** (#1331): Η σιωπή είναι χρυσός.
-> - [[ημερολόγιο|το ημερολόγιο]] **calendar, diary** (#1332): Κρατάς ημερολόγιο;
-> - [[στυλ|το στυλ]] **style** (#1333): Αυτό δεν είναι το στυλ μας.
-> - [[λύκος|ο λύκος]] **wolf** (#1334): Πεινάω σαν λύκος.
+> - [[χρυσός (golden)|χρυσός]] **golden** (#1331): Το χρυσό λάδι! (The golden oil!) · start
+> - [[ημερολόγιο|το ημερολόγιο]] **calendar, diary** (#1332): Το ημερολόγιο τελειώνει. (The calendar is ending.) · when
+> - [[στυλ|το στυλ]] **style** (#1333): Τι στυλ! (What style!) · chunk
+> - [[μοντέλο|το μοντέλο]] **model** (#1329): Σαν μοντέλο! (Like a model!) · chunk
+> - [[λύκος|ο λύκος]] **wolf** (#1334): Πεινάω σαν λύκος! (I'm as hungry as a wolf!) · chunk
 
 > [!todo]- Thu · day 292 of 300
 > **Today's line:** Εγώ πάντα αποφάσιζα τα μεσάνυχτα, κάτω από αυτό το δέντρο. — Τι σοφία, θεία! Τότε θα περιμένω. (I always made decisions at midnight, under this tree. — What wisdom, auntie! Then I'll wait.)
-> - [[πορτοφόλι|το πορτοφόλι]] **wallet** (#1335): Έχω χάσει το πορτοφόλι μου.
-> - [[κινούμαι]] **I move** (#1336): Τουλάχιστον κινούμαι στη σωστή κατεύθυνση.
-> - [[γουρούνι|το γουρούνι]] **pig** (#1337): Εχω φάει σαν γουρούνι. (I've eaten like a pig.)
-> - [[σοφία|η σοφία]] **wisdom** (#1338): Με την ηλικία αποκτάμε σοφία.
-> - [[μεσάνυχτα|τα μεσάνυχτα]] **midnight** (#1339): Είναι μεσάνυχτα.
+> - [[μεσάνυχτα|τα μεσάνυχτα]] **midnight** (#1339): Τα μεσάνυχτα. (At midnight.) · start
+> - [[σοφία|η σοφία]] **wisdom** (#1338): Τι σοφία! (What wisdom!) · chunk
+> - [[κινούμαι]] **I move** (#1336): Κινούμαι γρήγορα. (I move fast.) · new verb
+> - [[πορτοφόλι|το πορτοφόλι]] **wallet** (#1335): Πού είναι το πορτοφόλι μου; (Where's my wallet?) · ask
+> - [[γουρούνι|το γουρούνι]] **pig** (#1337): Τρώω σαν γουρούνι! (I eat like a pig!) · chunk
 
 > [!todo]- Fri · day 293 of 300
 > **Today's line:** Και μην αμφιβάλλεις ποτέ για την καρδιά σου. — Δεν αμφιβάλλω. Αλλά πάρε το παλτό σου, κάνει κρύο! (And never doubt your heart. — I don't. But take your coat, it's cold!)
-> - [[παίκτης|ο παίκτης]] **player** (#1340): Είσαι παίκτης του τένις. (You are a tennis player.)
-> - [[καταφύγιο|το καταφύγιο]] **shelter** (#1341)
-> - [[τιμωρία|η τιμωρία]] **punishment** (#1342): Η τιμωρία θα έπρεπε να είναι ανάλογη του εγκλήματος.
-> - [[αμφιβάλλω]] **I doubt** (#1343): Αμφιβάλλω ότι αυτός είναι δικηγόρος. (I doubt that he's a lawyer.)
-> - [[παλτό|το παλτό]] **coat** (#1344): Αγόρασε ένα παλτό. (She bought a coat.)
+> - [[αμφιβάλλω]] **I doubt** (#1343): Δεν αμφιβάλλω. (I don't doubt it.) · start
+> - [[παλτό|το παλτό]] **coat** (#1344): Πάρε το παλτό σου. (Take your coat.) · please
+> - [[καταφύγιο|το καταφύγιο]] **shelter** (#1341): Το σπίτι είναι το καταφύγιό μου. (The house is my shelter.) · whose
+> - [[παίκτης|ο παίκτης]] **player** (#1340): Είσαι καλός παίκτης. (You're a good player.) · who
+> - [[τιμωρία|η τιμωρία]] **punishment** (#1342): Χωρίς τιμωρία! (No punishment!) · not
 
 > [!todo]- Sat · day 294 of 300
 > **Today's line:** Μεσάνυχτα. Ποια είναι η απόφασή σου; Έχεις το θάρρος; — Έχω. Επομένως... μένω! (Midnight. What's your decision? Do you have the courage? — I do. So... I'm staying!)
-> - [[αρκούδα|η αρκούδα]] **bear** (#1345): Φοβάμαι τις αρκούδες.
-> - [[επομένως]] **therefore** (#1346): Η αδερφή μου έχει δύο γιούς, επομένως εγώ έχω δύο ανιψιούς.
-> - [[θάρρος|το θάρρος]] **courage** (#1347): Προχωρήστε με πίστη, θάρρος, δύναμη!
-> - [[συνάδελφος|ο συνάδελφος]] **colleague** (#1348): Κάλεσε τους συναδέλφους του στο γάμο του.
-> - [[καναπές|ο καναπές]] **sofa** (#1349): Ο καναπές είναι άνετος. (The sofa is comfortable.)
+> - [[θάρρος|το θάρρος]] **courage** (#1347): Έχεις το θάρρος; (Do you have the courage?) · start
+> - [[επομένως]] **therefore** (#1346): Επομένως, μένω! (Therefore, I'm staying!) · answer
+> - [[συνάδελφος|ο συνάδελφος]] **colleague** (#1348): Οι συνάδελφοί μου θα λείψουν. (I'll miss my colleagues.) · who
+> - [[καναπές|ο καναπές]] **sofa** (#1349): Κάτσε στον καναπέ. (Sit on the sofa.) · please
+> - [[αρκούδα|η αρκούδα]] **bear** (#1345): Μια αγκαλιά σαν αρκούδα! (A bear hug!) · chunk
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

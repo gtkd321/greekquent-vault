@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the theme **films and music** where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Μου άρεσε ___ · Ήταν ___ (I liked ___ · It was ___)
 
 > [!todo]- Mon · day 247 of 300
 > **Today's line:** Απόψε έχει ταινία στην πλατεία. Η επιτροπή του χωριού το κανόνισε. — Τέλεια! Μια οικογενειακή βραδιά! (Tonight there's a movie in the square. The village committee arranged it. — Perfect! A family night!)
-> - [[όροφος|ο όροφος]] **floor (story)** (#1096): Μένουμε στον τρίτο όροφο. (We live on the third floor.)
-> - [[τάφος|ο τάφος]] **grave** (#1097): Επισκεφτήκαμε τον τάφο του παππού. (We visited grandpa's grave.)
-> - [[στραβά]] **crookedly, wrong** (#1098): Όλα πήγαν στραβά.
-> - [[επιτροπή|η επιτροπή]] **committee** (#1099): Είμαστε μέλη της επιτροπής.
-> - [[οικογενειακός]] **family (adj.)** (#1100): Τι θαυμάσιο οικογενειακό κειμήλιο!
+> - [[επιτροπή|η επιτροπή]] **committee** (#1099): Η επιτροπή του χωριού το κανόνισε. (The village committee arranged it.) · start
+> - [[οικογενειακός]] **family (adj.)** (#1100): Μια οικογενειακή βραδιά! (A family evening!) · describe
+> - [[όροφος|ο όροφος]] **floor (story)** (#1096): Στον πρώτο όροφο. (On the first floor.) · where
+> - [[στραβά]] **crookedly, wrong** (#1098): Η εικόνα είναι στραβά! (The picture is crooked!) · describe
+> - [[τάφος|ο τάφος]] **grave** (#1097): Σαν τάφος, ήσυχα! (Quiet as a grave!) · chunk
 
 > [!todo]- Tue · day 248 of 300
 > **Today's line:** Μαρία! Ο θείος σου ο Γιάννης! Με θυμάσαι; — Θείε! Πάμε να περπατήσουμε μετά την ταινία; (Maria! It's your uncle Giannis! Do you remember me? — Uncle! Shall we go for a walk after the movie?)
-> - [[νευρικός]] **nervous** (#1101): Είμαι νευρικός.
-> - [[άρθρο|το άρθρο]] **article** (#1102): Γράφω άρθρα τακτικά.
-> - [[περπατάω]] **I walk** (#1103): Θα περπατήσουμε.
-> - [[τρέλα|η τρέλα]] **madness** (#1104): Θα τελειώσει ποτέ αυτή η τρέλα;
-> - [[θείος|ο θείος]] **uncle** (#1105): Αυτός είναι ο θείος μου. (He's my uncle.)
+> - [[θείος|ο θείος]] **uncle** (#1105): Ο θείος μου ο Γιάννης! (My uncle Giannis!) · start
+> - [[περπατάω]] **I walk** (#1103): Πάμε να περπατήσουμε; (Shall we go for a walk?) · let's
+> - [[νευρικός]] **nervous** (#1101): Είμαι νευρικός. (I'm nervous.) · describe
+> - [[άρθρο|το άρθρο]] **article** (#1102): Μου άρεσε το άρθρο. (I liked the article.) · add
+> - [[τρέλα|η τρέλα]] **madness** (#1104): Τι τρέλα! (How crazy!) · chunk
 
 > [!todo]- Wed · day 249 of 300
 > **Today's line:** Άκου... Το ποτάμι είναι τόσο ήσυχο. — Και με το φεγγάρι, είναι σαν πίνακας! (Listen... The river is so calm. — And with the moon, it's like a painting!)
-> - [[εξουσία|η εξουσία]] **power, authority** (#1106): Ο χαρακτήρας αλλάζει όταν έρχεσαι στην εξουσία. (Character changes when you come into power.)
-> - [[έγγραφο|το έγγραφο]] **document** (#1107): Δε μπορώ να ανοίξω το έγγραφο.
-> - [[ποτάμι|το ποτάμι]] **river** (#1108): Πήγα στο ποτάμι για ψάρεμα. (I went fishing in the river.)
-> - [[πίνακας|ο πίνακας]] **painting, board, table** (#1109): Ο δάσκαλος έγραψε το όνομά του στον πίνακα. (The teacher wrote his name on the blackboard.)
-> - [[πέμπτος]] **fifth** (#1110): Μένω στον πέμπτο όροφο.
+> - [[ποτάμι|το ποτάμι]] **river** (#1108): Το ποτάμι είναι ήσυχο. (The river is calm.) · start
+> - [[πίνακας|ο πίνακας]] **painting, board, table** (#1109): Σαν πίνακας! (Like a painting!) · chunk
+> - [[πέμπτος]] **fifth** (#1110): Η πέμπτη ταινία. (The fifth film.) · describe
+> - [[έγγραφο|το έγγραφο]] **document** (#1107): Ένα παλιό έγγραφο. (An old document.) · story
+> - [[εξουσία|η εξουσία]] **power, authority** (#1106): Δεν έχω εξουσία εδώ. (I have no authority here.) · not
 
 > [!todo]- Thu · day 250 of 300
 > **Today's line:** Μαρία, θέλω να σου πω κάτι. Άκου προσεκτικά... — Τι; Είσαι καλά; — Ναι... απλώς πεινάω! (Maria, I want to tell you something. Listen carefully... — What? Are you okay? — Yes... I'm just hungry!)
-> - [[ενημερώνω]] **I inform** (#1111): Ήρθε χωρίς να ενημερώσει.
-> - [[προσεκτικά]] **carefully** (#1112): Ο Τζον άκουσε προσεκτικά. (John listened carefully.)
-> - [[πεινάω]] **I am hungry** (#1113): Δεν πεινάω πολύ αυτή τη στιγμή. (I'm not very hungry right now.)
-> - [[περιουσία|η περιουσία]] **property, fortune** (#1114): Έφαγε την περιουσία του στα χαρτιά.
-> - [[άνετα]] **comfortably** (#1115): Δεν αισθανόμουν άνετα επειδή δεν μιλούσα γαλλικά.
+> - [[προσεκτικά]] **carefully** (#1112): Άκου προσεκτικά. (Listen carefully.) · start
+> - [[πεινάω]] **I am hungry** (#1113): Πεινάω! (I'm hungry!) · chunk
+> - [[ενημερώνω]] **I inform** (#1111): Σε ενημερώνω. (I'm letting you know.) · new verb
+> - [[άνετα]] **comfortably** (#1115): Κάτσε άνετα. (Sit comfortably.) · please
+> - [[περιουσία|η περιουσία]] **property, fortune** (#1114): Η περιουσία μου: ένα χωράφι! (My fortune: a field!) · story
 
 > [!todo]- Fri · day 251 of 300
 > **Today's line:** Νίκο, σοβαρά τώρα. Τι ήθελες να πεις; — Μαρία, είμαι ερωτευμένος μαζί σου. — Κι εγώ, απόλυτα. (Niko, seriously now. What did you want to say? — Maria, I'm in love with you. — Me too, completely.)
-> - [[δικαιολογία|η δικαιολογία]] **excuse** (#1116): Άσε τις δικαιολογίες!
-> - [[απόλυτος]] **absolute** (#1117): Έχεις απόλυτο δίκαιο!
-> - [[ερωτευμένος]] **in love** (#1118): Είναι ερωτευμένος μέχρι τα μπούνια. (He's head over heels in love.)
-> - [[όχημα|το όχημα]] **vehicle** (#1119): Η γλώσσα είναι το όχημα της σκέψης.
-> - [[τριγύρω]] **all around** (#1120)
+> - [[ερωτευμένος]] **in love** (#1118): Είμαι ερωτευμένος μαζί σου. (I'm in love with you.) · start
+> - [[απόλυτος]] **absolute** (#1117): Απόλυτα! (Absolutely!) · answer
+> - [[δικαιολογία|η δικαιολογία]] **excuse** (#1116): Χωρίς δικαιολογίες! (No excuses!) · not
+> - [[τριγύρω]] **all around** (#1120): Τριγύρω, μόνο ησυχία. (All around, only quiet.) · where
+> - [[όχημα|το όχημα]] **vehicle** (#1119): Ένα παλιό όχημα. (An old vehicle.) · describe
 
 > [!todo]- Sat · day 252 of 300
 > **Today's line:** Κοίτα! Πυροτεχνήματα! Μια έκρηξη από χρώματα! — Και εσείς οι δύο; Πότε παντρεύεστε; — Γιαγιά! (Look! Fireworks! An explosion of colors! — And you two? When are you getting married? — Grandma!)
-> - [[έκρηξη|η έκρηξη]] **explosion** (#1121): Ακούσαμε μια δυνατή έκρηξη.
-> - [[περασμένος]] **past, last** (#1122): Πού ήσουν την περασμένη Δευτέρα; (Where were you last Monday?)
-> - [[διασκεδαστικός]] **fun, entertaining** (#1123): Το παιχνίδι είναι διασκεδαστικό. (The game is fun.)
-> - [[παντρεύομαι]] **I get married** (#1124): Παντρεύομαι τη Δευτέρα.
-> - [[λειτουργία|η λειτουργία]] **operation, function; liturgy** (#1125): Το ασανσέρ είναι εκτός λειτουργίας. (The elevator is out of order.)
+> - [[έκρηξη|η έκρηξη]] **explosion** (#1121): Μια έκρηξη από χρώματα! (An explosion of colors!) · start
+> - [[διασκεδαστικός]] **fun, entertaining** (#1123): Μου άρεσε, ήταν διασκεδαστικό! (I liked it, it was fun!) · describe
+> - [[περασμένος]] **past, last** (#1122): Την περασμένη εβδομάδα. (Last week.) · when
+> - [[παντρεύομαι]] **I get married** (#1124): Πότε παντρεύεστε; (When are you getting married?) · ask
+> - [[λειτουργία|η λειτουργία]] **operation, function; liturgy** (#1125): Πάμε στη λειτουργία την Κυριακή. (We go to the liturgy on Sunday.) · when
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

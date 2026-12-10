@@ -23,55 +23,57 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 ## This week's words
 
-Five a day. The words are the next most frequent on the list, pulled toward the [[L25 Christ is risen and the pharmacy-student|L25 Christ is risen and the pharmacy]] scene where they fit. Lesson words you meet in class come first.
+Five sentences a day, one new word in each. The words are still the next most frequent on the list; each sentence changes one thing from the one before: add something, ask, say not, change who.
+
+**Pattern:** Με πονάει ___ · Πονάω (My ___ hurts · I'm in pain)
 
 > [!todo]- Mon · day 151 of 300
 > **Today's line:** Ωχ, το δόντι μου! Πονάω! — Πάλι ποδόσφαιρο και συζήτηση με τον γείτονα; — Όχι! Έφαγα καρύδια! (Ow, my tooth! It hurts! — Football and arguing with the neighbor again? — No! I ate walnuts!)
-> - [[λαιμός|ο λαιμός]] **neck, throat** (#680): Πρήστηκε ο λαιμός μου.
-> - [[πονάω]] **I hurt, I ache** (#723): Πονάει το κεφάλι μου. (My head hurts.)
-> - [[δόντι|το δόντι]] **tooth** (#848): Βουρτσίζω τα δόντια μου. (I brush my teeth.)
-> - [[συζήτηση|η συζήτηση]] **discussion** (#612): Μπήκαμε σε μία σοβαρή συζήτηση. (We entered into a serious conversation.)
-> - [[ποδόσφαιρο|το ποδόσφαιρο]] **soccer** (#1458): Του αρέσει να παίζει ποδόσφαιρο. (He likes playing soccer.)
+> - [[δόντι|το δόντι]] **tooth** (#848): Με πονάει το δόντι μου. (My tooth hurts.) · start
+> - [[πονάω]] **I hurt, I ache** (#723): Πονάω! (It hurts!) · change
+> - [[λαιμός|ο λαιμός]] **neck, throat** (#680): Με πονάει και ο λαιμός μου. (My throat hurts too.) · add
+> - [[ποδόσφαιρο|το ποδόσφαιρο]] **soccer** (#1458): Πάλι ποδόσφαιρο; (Soccer again?) · ask
+> - [[συζήτηση|η συζήτηση]] **discussion** (#612): Πάλι συζήτηση με τον γείτονα; (Another chat with the neighbor?) · swap
 
 > [!todo]- Tue · day 152 of 300
 > **Today's line:** Πάμε, παππού. Πρώτα στην τράπεζα, μετά στο φαρμακείο. — Πονάει το δόντι; Δοκιμάστε αυτό, παππού. — Ευχαριστώ, κορίτσι μου. (Let's go, grandpa. First to the bank, then to the pharmacy. — Does the tooth hurt? Try this, grandpa. — Thank you, my girl.)
-> - [[μπαρ|το μπαρ]] **bar** (#614): Πήγαν σε ένα μπαρ. (They went to a bar.)
-> - [[τραπέζι|το τραπέζι]] **table** (#615): Αυτό το τραπέζι είναι εδώ. (This table is here.)
-> - [[τράπεζα|η τράπεζα]] **bank** (#616): Δουλεύει σε μια τράπεζα. (She works in a bank.)
-> - [[με ενδιαφέρει]] **it interests me** (#617): Με ενδιαφέρει πολύ να ακούσω τι έχεις να πεις.
-> - [[δοκιμάζω]] **I try, I taste** (#618): Θέλω να δοκιμάσω κάτι καινούριο. (I want to try something new.)
+> - [[τράπεζα|η τράπεζα]] **bank** (#616): Πρώτα στην τράπεζα. (First to the bank.) · start
+> - [[μπαρ|το μπαρ]] **bar** (#614): Όχι στο μπαρ! (Not to the bar!) · not
+> - [[τραπέζι|το τραπέζι]] **table** (#615): Κάτσε στο τραπέζι. (Sit at the table.) · please
+> - [[δοκιμάζω]] **I try, I taste** (#618): Δοκιμάστε αυτό. (Try this.) · please
+> - [[με ενδιαφέρει]] **it interests me** (#617): Με ενδιαφέρει το λάδι. (I'm interested in the oil.) · swap
 
 > [!todo]- Wed · day 153 of 300
 > **Today's line:** Έχω κι ένα άλλο πρόβλημα: το σπίτι είναι της Ελένης, όχι δικό μας. — Η κόρη μου είναι δικηγόρος. Μην το ξεχάσετε! — Αντί για φάρμακο, μια δικηγόρος! (I have another problem too: the house is Eleni's, not ours. — My daughter is a lawyer. Don't forget that! — Instead of medicine, a lawyer!)
-> - [[λευκός]] **white** (#619): Σας αρέσει το λευκό κρασί; (Do you like white wine?)
-> - [[αντί]] **instead of** (#620): Αντί για αυτό, παίρνω εκείνο. (Instead of this, I take that.)
-> - [[εποχή|η εποχή]] **season, era** (#622): Έχει η Αυστραλία τέσσερις εποχές; (Does Australia have four seasons?)
-> - [[ξεχνάω]] **I forget** (#623): Μου είπε ότι τον ξέχασαν.
-> - [[ίχνος|το ίχνος]] **trace** (#624): Αγνοούνται τα ίχνη του εδώ και ένα μήνα.
+> - [[ξεχνάω]] **I forget** (#623): Μην το ξεχάσεις! (Don't forget it!) · start
+> - [[λευκός]] **white** (#619): Ένα λευκό χάπι. (A white pill.) · describe
+> - [[αντί]] **instead of** (#620): Τσάι αντί για καφέ. (Tea instead of coffee.) · change
+> - [[εποχή|η εποχή]] **season, era** (#622): Είναι η εποχή του κρύου. (It's cold season.) · when
+> - [[ίχνος|το ίχνος]] **trace** (#624): Κανένα ίχνος της Ελένης. (No trace of Eleni.) · not
 
 > [!todo]- Thu · day 154 of 300
 > **Today's line:** Παππού, κουρασμένος; — Ένας γέρος σαν εμένα θέλει ύπνο. — Και το σκυλί κοιμάται μαζί σου! (Grandpa, tired? — An old man like me needs sleep. — And the dog sleeps with you!)
-> - [[ζωγραφική|η ζωγραφική]] **painting (art)** (#1460): Ο Τομ τα καταφέρνει στη ζωγραφική.
-> - [[ανόητος]] **foolish** (#625): Πόσο ανόητοι είμαστε;
-> - [[γέρος|ο γέρος]] **old man** (#626): γράφεις σαν ένας γέρος. (You write like an old person.)
-> - [[ύπνος|ο ύπνος]] **sleep** (#627): Μου 'φυγε ο ύπνος.
-> - [[σκυλί|το σκυλί]] **dog** (#628): Είδα ένα σκυλί. (I saw a dog.)
+> - [[ύπνος|ο ύπνος]] **sleep** (#627): Θέλω ύπνο. (I want sleep.) · start
+> - [[γέρος|ο γέρος]] **old man** (#626): Ένας γέρος σαν εμένα. (An old man like me.) · who
+> - [[σκυλί|το σκυλί]] **dog** (#628): Το σκυλί κοιμάται μαζί σου. (The dog sleeps with you.) · story
+> - [[ανόητος]] **foolish** (#625): Μην είσαι ανόητος! (Don't be silly!) · chunk
+> - [[ζωγραφική|η ζωγραφική]] **painting (art)** (#1460): Μου αρέσει η ζωγραφική. (I like painting.) · swap
 
 > [!todo]- Fri · day 155 of 300
 > **Today's line:** Η Ελένη είναι ενενήντα χρονών. Σε αυτή την ηλικία, πρέπει να αποφασίσει για το σπίτι. — Και αν δεν αποφασίσει; Είμαστε σε κίνδυνο; — Όχι ακόμα. Γράψτε της. (Eleni is ninety. At this age, she has to decide about the house. — And if she doesn't decide? Are we in danger? — Not yet. Write to her.)
-> - [[ηλικία|η ηλικία]] **age** (#629): Τι ηλικία έχει ο αδελφός σου; (How old is your brother?)
-> - [[κίνδυνος|ο κίνδυνος]] **danger** (#630): Αυτός είναι ο κίνδυνος.
-> - [[τέχνη|η τέχνη]] **art** (#1461): Η λογοτεχνία είναι τέχνη; (Is literature an art?)
-> - [[κυβέρνηση|η κυβέρνηση]] **government** (#633): Κάθε κράτος έχει κυβέρνηση.
-> - [[δικηγόρος|ο δικηγόρος]] **lawyer** (#634): Δεν είμαι δικηγόρος. (I am not a lawyer.)
+> - [[ηλικία|η ηλικία]] **age** (#629): Σε αυτή την ηλικία. (At this age.) · start
+> - [[δικηγόρος|ο δικηγόρος]] **lawyer** (#634): Η κόρη μου είναι δικηγόρος. (My daughter is a lawyer.) · who
+> - [[κίνδυνος|ο κίνδυνος]] **danger** (#630): Δεν υπάρχει κίνδυνος. (There's no danger.) · not
+> - [[τέχνη|η τέχνη]] **art** (#1461): Το λάδι είναι τέχνη. (Oil is an art.) · describe
+> - [[κυβέρνηση|η κυβέρνηση]] **government** (#633): Δεν είναι θέμα της κυβέρνησης. (It's not the government's business.) · not
 
 > [!todo]- Sat · day 156 of 300
 > **Today's line:** Ένα email από την Αμερική! Το μεταφράζω... — «Είμαι η εγγονή της Ελένης. Ειδικά για σένα, μια βιντεοκλήση.» (An email from America! I'm translating it... — "I'm Eleni's granddaughter. Especially for you, a video call.")
-> - [[σύμφωνα με]] **according to** (#636): Σύμφωνα με αυτόν, ναι.
-> - [[μεταφράζω]] **I translate** (#1462): Είναι δύσκολο να μεταφραστεί αυτή η λέξη. (This word is difficult to translate.)
-> - [[ειδικά]] **especially** (#637): Αυτή έιναι καλή σε όλα, ειδικά στα αγγλικά!
-> - [[ενέργεια|η ενέργεια]] **energy, action** (#638): Σήμερα δεν έχω ενέργεια.
-> - [[μηχανή|η μηχανή]] **machine, engine, motorbike** (#639): Αυτή η μηχανή είναι πολύ χρήσιμη. (This machine is very useful.)
+> - [[μεταφράζω]] **I translate** (#1462): Το μεταφράζω. (I'll translate it.) · start
+> - [[σύμφωνα με]] **according to** (#636): Σύμφωνα με το email, είναι η εγγονή. (According to the email, she's the granddaughter.) · according to
+> - [[ειδικά]] **especially** (#637): Ειδικά για σένα. (Especially for you.) · add
+> - [[ενέργεια|η ενέργεια]] **energy, action** (#638): Έχω πολλή ενέργεια σήμερα. (I have a lot of energy today.) · describe
+> - [[μηχανή|η μηχανή]] **machine, engine, motorbike** (#639): Πάμε με τη μηχανή; (Shall we go on the motorbike?) · ask
 
 > [!check]- Sun · review
 > 0. Read [[#This week's story|this week's story]] aloud from the top, all six lines.

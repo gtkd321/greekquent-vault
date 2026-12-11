@@ -141,7 +141,7 @@ function frame() {
   };
   // One search for the whole app, at the top left of every screen. It is the Words search: typing opens Words and filters the list there,
   // so there is one place that finds a word (English, Greek or the say-it spelling). It appears once Words is unlocked.
-  const hs = createEl('input', { type: 'search', attr: { id: 'gq-hsearch', placeholder: 'Find a word', 'aria-label': 'Find a word: English or Greek', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'search' } });
+  const hs = createEl('input', { type: 'search', attr: { id: 'gq-hsearch', placeholder: 'Find a word or a screen', 'aria-label': 'Find a word in English or Greek, or a screen of the app', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'search' } });
   title.after(hs);
   const inner = () => document.querySelector('#gq-main .gq-words-head input[type=search]');
   const wordsBtn = () => G.ribbon.find(r => r.title === 'Words');

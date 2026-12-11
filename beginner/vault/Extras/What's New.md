@@ -2,6 +2,12 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-10f
+> - **Search finds screens too.** Type what you are looking for in the search box: alphabet, quiz, crossword, settings, a lesson. A **Go to** row takes you there. Words still show underneath.
+> - **Highlight a word, quiz it later.** On a lesson page, highlight a Greek word (press and hold it). Touch **Add to my quiz** and it joins Quiz my words.
+> - **Cousin spelling.** A new activity for English cousins of Greek words. It shows how Greek letters are spelled in English (φ is ph, χ is ch, υ is y), then asks eight questions, Greek to English and back. In some you spell the Greek word yourself from its letters. Find it in Resources or type "cousin" in the search box.
+> - **Move to another week.** The long list is gone. Every week is a number on one screen: touch a week, then **Start here**. It is in the three dots on Today, or type "skip ahead" in the search box.
+
 > [!tip] 2026-12-10e
 > - **Say a whole sentence.** Say it now waits while you say a full sentence. Pauses are fine. It stops as soon as it hears the sentence.
 > - **One hand or two.** One hand to yourself is I, to the person across from you is you, off to the side is he or she. Two hands mean more than one: we, you, they.

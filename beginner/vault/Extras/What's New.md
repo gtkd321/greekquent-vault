@@ -2,6 +2,12 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-11a
+> - **A new scene every day.** The story now moves on by itself each day you open the app, finished or not. **Back a day** under the card takes you back.
+> - **Go to any step.** Touch any step name at the top of the day to open it, in any order.
+> - **Change week from the heading.** Touch the Day and Week line to move to another week.
+> - **Letter sets on the letters.** Touch **set 1 of 4** to pick another set or letter names.
+
 > [!tip] 2026-12-10f
 > - **Search finds screens too.** Type what you are looking for in the search box: alphabet, quiz, crossword, settings, a lesson. A **Go to** row takes you there. Words still show underneath.
 > - **Highlight a word, quiz it later.** On a lesson page, highlight a Greek word (press and hold it). Touch **Add to my quiz** and it joins Quiz my words.

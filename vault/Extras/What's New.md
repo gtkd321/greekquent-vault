@@ -2,6 +2,11 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-12c
+> - **Pause in the cartoon.** While a scene plays, a faint pause button sits in the middle of the picture. Tap it to pause, tap again to go on from the same line. When the scene ends it becomes the replay button.
+> - **A bar to move through the scene.** Under the picture, drag the bar to jump to any line. Most useful in the long Whole week scene.
+> - **Other languages.** On a word's page, 531 words with an English cousin now have an Other languages button. It opens the cousin in Spanish, French, Italian and German, and closes again. Not in Kids.
+
 > [!tip] 2026-12-12b
 > - **Stay with the scene.** After the cartoon, nothing moves. Tap ↻ to watch it again. Back on Today, press **Next: the words** when you are ready.
 

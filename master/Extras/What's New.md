@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-12e
+> - **Κρεμάλα (Hangman), for class.** A word the class has already met, the 24 Greek letters as keys with their names, and the Greek to say while playing: Έχει άλφα; Ναι, έχει άλφα. Όχι, δεν έχει άλφα. Seven olives; a miss drops one. "Use my own word" lets the teacher type a word hidden. Find it in Resources or by searching Hangman. Not in Kids. It changes no colors.
+
 > [!tip] 2026-12-12d
 > - **The form after να and θα, on every verb.** A verb's word page now has a small box, After να or θα, with the one-time form for all six persons (μιλήσω, μιλήσεις … μιλήσουμε) and one line to say: Μπορούμε να μιλήσουμε; (Can we speak?). 226 verbs have it; where the form does not change (κάνω, έχω, περιμένω) the box says so.
 

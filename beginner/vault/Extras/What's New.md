@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-12d
+> - **The form after να and θα, on every verb.** A verb's word page now has a small box, After να or θα, with the one-time form for all six persons (μιλήσω, μιλήσεις … μιλήσουμε) and one line to say: Μπορούμε να μιλήσουμε; (Can we speak?). 226 verbs have it; where the form does not change (κάνω, έχω, περιμένω) the box says so.
+
 > [!tip] 2026-12-12c
 > - **Pause in the cartoon.** While a scene plays, a faint pause button sits in the middle of the picture. Tap it to pause, tap again to go on from the same line. When the scene ends it becomes the replay button.
 > - **A bar to move through the scene.** Under the picture, drag the bar to jump to any line. Most useful in the long Whole week scene.

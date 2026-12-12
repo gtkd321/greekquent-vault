@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-12b
+> - **Stay with the scene.** After the cartoon, nothing moves. Tap ↻ to watch it again. Back on Today, press **Next: the words** when you are ready.
+
 > [!tip] 2026-12-11a
 > - **A new scene every day.** The story now moves on by itself each day you open the app, finished or not. **Back a day** under the card takes you back.
 > - **Go to any step.** Touch any step name at the top of the day to open it, in any order.

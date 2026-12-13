@@ -2,6 +2,11 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-12f
+> - **Today as tracks.** The steps of the day now stand in a column on the left: Cartoon, Words, Build, Say it, and the day's extras. Tap any track to work on it, in any order. Under each name is a small line of the last 14 days with a peak on each day you finished that track, so the tracks can be compared. The lines start empty today. Scene is now called Cartoon.
+> - **Letters step aside.** Letters is a track of its own at the bottom of the column. It opens when tapped; the app no longer puts it in front of the cartoon.
+> - **Touch a word in the cartoon.** Touching a word in the line pauses the scene, says the word, and shows its meaning under the line. Tap play to go on.
+
 > [!tip] 2026-12-12e
 > - **Κρεμάλα (Hangman), for class.** A word the class has already met, the 24 Greek letters as keys with their names, and the Greek to say while playing: Έχει άλφα; Ναι, έχει άλφα. Όχι, δεν έχει άλφα. Seven olives; a miss drops one. "Use my own word" lets the teacher type a word hidden. Find it in Resources or by searching Hangman. Not in Kids. It changes no colors.
 

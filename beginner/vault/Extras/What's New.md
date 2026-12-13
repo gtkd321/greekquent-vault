@@ -2,6 +2,10 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-12g
+> - **Letters no longer come back in front.** On a return visit Letters could reappear as a card of its own ahead of Today. It now stays in its track.
+> - **The cartoon opens on your day.** Opened from Resources or search as Story Lines, the cartoon started at Week 1, day 1. It now opens on the day you are on, however you open it.
+
 > [!tip] 2026-12-12f
 > - **Today as tracks.** The steps of the day now stand in a column on the left: Cartoon, Words, Build, Say it, and the day's extras. Tap any track to work on it, in any order. Under each name is a small line of the last 14 days with a peak on each day you finished that track, so the tracks can be compared. The lines start empty today. Scene is now called Cartoon.
 > - **Letters step aside.** Letters is a track of its own at the bottom of the column. It opens when tapped; the app no longer puts it in front of the cartoon.

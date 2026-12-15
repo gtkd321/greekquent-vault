@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-15b
+> - **One question: Do you read Greek letters?** New students get it once, after the six opening guesses, unless they already read both sentences. Students already under way see it once at the top of the Letters track. Yes turns off letter practice and the sounds under words; Not yet keeps both. It can be changed any time in Options.
+
 > [!tip] 2026-12-15a
 > - **Your colors go with your homework.** When you send homework, one short line, My words, now goes with it: the words your own practice has turned green, yellow or red. Your teacher sees where you are without asking. Nothing to do.
 

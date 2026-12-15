@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-15a
+> - **Your colors go with your homework.** When you send homework, one short line, My words, now goes with it: the words your own practice has turned green, yellow or red. Your teacher sees where you are without asking. Nothing to do.
+
 > [!tip] 2026-12-12g
 > - **Letters no longer come back in front.** On a return visit Letters could reappear as a card of its own ahead of Today. It now stays in its track.
 > - **The cartoon opens on your day.** Opened from Resources or search as Story Lines, the cartoon started at Week 1, day 1. It now opens on the day you are on, however you open it.

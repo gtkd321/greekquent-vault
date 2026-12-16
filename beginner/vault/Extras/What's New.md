@@ -7,6 +7,10 @@ Back to [[Today]].
 
 > [!tip] 2026-12-15c
 > - **Build what you heard no longer gets stuck.** For students starting by ear, this card stayed in front of Today with the same three puzzles until they were finished. It now moves with the calendar: different puzzles each day, shown on three days at most and only in the first week, finished or not.
+> - **Κρεμάλα says every guess.** Each letter you try is said out loud: Ναι, έχει άλφα, or Όχι, δεν έχει άλφα. When the word is out, its picture from the cartoon shows, for the words the cartoon draws.
+> - **Older words come back in Build.** Next to today's words, Build offers one word from three days ago and one from seven.
+> - **A missed word comes back once.** In Recall, a word you miss returns at the end, so you can try it again a few minutes later.
+> - **Anki deck both ways.** The Fluent in a Year deck now makes a Greek to English card and an English to Greek card for each word.
 
 > [!tip] 2026-12-15b
 > - **One question: Do you read Greek letters?** New students get it once, after the six opening guesses, unless they already read both sentences. Students already under way see it once at the top of the Letters track. Yes turns off letter practice and the sounds under words; Not yet keeps both. It can be changed any time in Options.

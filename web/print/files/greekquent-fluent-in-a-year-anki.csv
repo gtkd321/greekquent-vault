@@ -1,6 +1,7 @@
 #separator:Comma
 #html:false
 #columns:Greek,English,Example,Tags
+#notetype:Basic (and reversed card)
 #tags column:4
 και,and,Αυτή κι εγώ είμαστε ξαδέρφια. (She and I are cousins.),fiay::w01 fiay::d001
 εγώ,I,Άσε κάτι και για μένα. (Leave something for me too.),fiay::w01 fiay::d001

@@ -2,6 +2,11 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-16c
+> - **The day moves on without a reload.** Left open overnight, or asleep in a pocket, the app kept yesterday's cartoon. It now notices the new day when the phone wakes, and on its own while the app is open. Nothing to tap.
+> - **Homework, ready to send.** A new card at the end of Today appears only when there is something to send. It gathers this week's sentences by itself, with no note to open first. Copy puts the whole thing on the clipboard to paste to your teacher; Text it opens a message as before. Sending counts the same 3 φόρα, once a day.
+> - **Copy works anywhere.** Copying the homework is the way that works on a computer and on any phone, including ones where the messages link does nothing.
+
 > [!tip] 2026-12-15d
 > - **Language Transfer steps into the background.** Nobody is sent into the audio course any more. Students who were on the by-ear path now get the same Today as everyone: Cartoon, Words, Build, Say it. Listening is an optional **Listen** track near the bottom of the column, opened only when tapped. The after-class listening step and the Build what you heard card are off. Listened tracks and all progress are kept.
 

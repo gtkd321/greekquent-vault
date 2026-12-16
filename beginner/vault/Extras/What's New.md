@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-15d
+> - **Language Transfer steps into the background.** Nobody is sent into the audio course any more. Students who were on the by-ear path now get the same Today as everyone: Cartoon, Words, Build, Say it. Listening is an optional **Listen** track near the bottom of the column, opened only when tapped. The after-class listening step and the Build what you heard card are off. Listened tracks and all progress are kept.
+
 > [!tip] 2026-12-15c
 > - **Build what you heard no longer gets stuck.** For students starting by ear, this card stayed in front of Today with the same three puzzles until they were finished. It now moves with the calendar: different puzzles each day, shown on three days at most and only in the first week, finished or not.
 

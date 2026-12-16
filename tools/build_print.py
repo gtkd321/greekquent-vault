@@ -12,6 +12,13 @@ master, out = sys.argv[1], sys.argv[2]
 if os.path.exists(out): shutil.rmtree(out)
 os.makedirs(out)
 shutil.copytree(os.path.join(SRC, 'files'), os.path.join(out, 'files'))
+# The Fluent in a Year deck makes cards both ways (Greek to English and English to Greek): keep its note type line.
+_fy = os.path.join(out, 'files', 'greekquent-fluent-in-a-year-anki.csv')
+if os.path.exists(_fy):
+    _b = open(_fy, 'rb').read()
+    if b'#notetype:' not in _b:
+        _b = _b.replace(b'#columns:Greek,English,Example,Tags\n', b'#columns:Greek,English,Example,Tags\n#notetype:Basic (and reversed card)\n', 1)
+        open(_fy, 'wb').write(_b)
 
 FOOT = ('<footer>Questions? Ask the class in the app: Class, then Ask the class.<br>'
         '© 2026 Daniel Houlis. All rights reserved. Greekquent™ and Frequent™ are trademarks of Daniel Houlis.</footer>')

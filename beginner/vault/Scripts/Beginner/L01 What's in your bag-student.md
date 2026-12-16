@@ -10,6 +10,8 @@ tags: [greek-student]
 
 **How to study this page:** cover the Greek, say it out loud from the English, then check. Saying it from memory works better than reading it again.
 
+Greek π, τ, κ have no puff of air. Hold a tissue in front of your mouth: it should not move.
+
 > [!abstract]- Fluent in a Year · week 1 of 52 (optional tier): 30 words, 30 of 1,500 after this week
 > Five new list words a day, Monday to Saturday. Sunday is review. Black-mark each word on your printed list the day you start it, then re-mark red, yellow, or green at review.
 >

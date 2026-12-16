@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-15c
+> - **Build what you heard no longer gets stuck.** For students starting by ear, this card stayed in front of Today with the same three puzzles until they were finished. It now moves with the calendar: different puzzles each day, shown on three days at most and only in the first week, finished or not.
+
 > [!tip] 2026-12-15b
 > - **One question: Do you read Greek letters?** New students get it once, after the six opening guesses, unless they already read both sentences. Students already under way see it once at the top of the Letters track. Yes turns off letter practice and the sounds under words; Not yet keeps both. It can be changed any time in Options.
 

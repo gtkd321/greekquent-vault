@@ -15,7 +15,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 > [!quote]- The week in six lines
 > 1. Καλησπέρα! Πόσα άτομα; — Δύο, παρακαλώ. Τι έχετε σήμερα; — Φρέσκο ψάρι! Και κρύα μπίρα. (Good evening! How many people? — Two, please. What do you have today? — Fresh fish! And cold beer.)
-> 2. Ένα ψάρι για μένα. Κι εσύ; Κρέας; — Όχι, εγώ δεν τρώω κρέας. Ένα ποτήρι κρασί και μια σαλάτα. (A fish for me. And you? Meat? — No, I don't eat meat. A glass of wine and a salad.)
+> 2. Ένα ψάρι για μένα. Και εσύ; Κρέας; — Όχι, εγώ δεν τρώω κρέας. Ένα ποτήρι κρασί και μια σαλάτα. (A fish for me. And you? Meat? — No, I don't eat meat. A glass of wine and a salad.)
 > 3. Διάβασε τη σελίδα! — «Το λάδι δίνει δύναμη.» Τι είδος μήνυμα είναι αυτό; — Ίσως μια συνταγή; (Read the page! — "Oil gives strength." What kind of message is that? — Maybe a recipe?)
 > 4. Η σελίδα της Ελένης; Πρώτα φάτε. Μετά, μια παλιά ιστορία. — Δηλαδή την ξέρετε; — Όλοι την ξέρουν! (Eleni's page? Eat first. Then, an old story. — You mean you know her? — Everyone knows her!)
 > 5. Η Ελένη ήταν δυνατή γυναίκα. Έκρυψε τα τετράδιά της σε τουλάχιστον επτά μέρη. — Σοβαρά; Επτά; (Eleni was a strong woman. She hid her notebooks in at least seven places. — Seriously? Seven?)
@@ -36,7 +36,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[λογαριασμός|ο λογαριασμός]] **bill, account** (#572): Τον λογαριασμό, παρακαλώ. (The bill, please.) · please
 
 > [!todo]- Tue · day 80 of 300
-> **Today's line:** Ένα ψάρι για μένα. Κι εσύ; Κρέας; — Όχι, εγώ δεν τρώω κρέας. Ένα ποτήρι κρασί και μια σαλάτα. (A fish for me. And you? Meat? — No, I don't eat meat. A glass of wine and a salad.)
+> **Today's line:** Ένα ψάρι για μένα. Και εσύ; Κρέας; — Όχι, εγώ δεν τρώω κρέας. Ένα ποτήρι κρασί και μια σαλάτα. (A fish for me. And you? Meat? — No, I don't eat meat. A glass of wine and a salad.)
 > - [[κρέας|το κρέας]] **meat** (#1078): Για μένα κρέας. (Meat for me.) · start
 > - [[τρώω]] **I eat** (#902): Εγώ δεν τρώω κρέας. (I don't eat meat.) · not
 > - [[ποτήρι|το ποτήρι]] **glass** (#951): Ένα ποτήρι κρασί, παρακαλώ. (A glass of wine, please.) · swap

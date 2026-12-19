@@ -15,7 +15,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 > [!quote]- The week in six lines
 > 1. Μαρία μου! Καλώς ήρθες στην Ελλάδα! — Γιαγιά! Επιτέλους! Δύο μέρες πριν τα Χριστούγεννα! — Το καλύτερο δώρο, από την Αμερική! (My Maria! Welcome to Greece! — Grandma! At last! Two days before Christmas! — The best present, all the way from America!)
-> 2. Είσαι ίδια η μαμά σου! — Το λένε όλοι, πάντα, όπως κι εσύ! — Έλα, ας μπούμε μέσα. Ο παππούς είναι πίσω, στην αυλή. (You look just like your mom! — Everyone always says that, just like you! — Come, let's go inside. Grandpa is out back, in the yard.)
+> 2. Είσαι ίδια η μαμά σου! — Το λένε όλοι, πάντα, όπως και εσύ! — Έλα, ας μπούμε μέσα. Ο παππούς είναι πίσω, στην αυλή. (You look just like your mom! — Everyone always says that, just like you! — Come, let's go inside. Grandpa is out back, in the yard.)
 > 3. Ποια είναι εκείνη εκεί έξω; — Η Μαρία μας, από την Αμερική! — Τόσο νέα! Και ήρθε μέχρι εδώ! (Who is that girl out there? — Our Maria, from America! — So young! And she came all the way here!)
 > 4. Μαρία! Με θυμάσαι; Είμαι ο πατέρας του μπαμπά σου! — Παππού! Μένετε εδώ πάνω όλο τον χρόνο; Μόνοι σας; — Ναι. Ούτε τον χειμώνα ούτε την άνοιξη φεύγουμε! (Maria! Do you remember me? I'm your dad's father! — Grandpa! Do you live up here all year? On your own? — Yes. We don't leave, not in winter and not in spring!)
 > 5. Ο γιος μου, ο μπαμπάς σου, έφυγε από εδώ ένα φθινόπωρο. — Γιατί έφυγε; — Μεγάλη ιστορία, Μαρία. Άλλη φορά. (My son, your dad, left here one autumn. — Why did he leave? — A long story, Maria. Another time.)
@@ -36,10 +36,10 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[Χριστούγεννα|τα Χριστούγεννα]] **Christmas** (#690): Ήρθα για τα Χριστούγεννα. (I came for Christmas.) · why
 
 > [!todo]- Tue · day 44 of 300
-> **Today's line:** Είσαι ίδια η μαμά σου! — Το λένε όλοι, πάντα, όπως κι εσύ! — Έλα, ας μπούμε μέσα. Ο παππούς είναι πίσω, στην αυλή. (You look just like your mom! — Everyone always says that, just like you! — Come, let's go inside. Grandpa is out back, in the yard.)
+> **Today's line:** Είσαι ίδια η μαμά σου! — Το λένε όλοι, πάντα, όπως και εσύ! — Έλα, ας μπούμε μέσα. Ο παππούς είναι πίσω, στην αυλή. (You look just like your mom! — Everyone always says that, just like you! — Come, let's go inside. Grandpa is out back, in the yard.)
 > - [[ίδιος]] **same** (#107): Είσαι ίδια η μαμά σου! (You look just like your mom!) · start
 > - [[πάντα]] **always** (#92): Το λένε πάντα. (They always say that.) · when
-> - [[όπως]] **as, like** (#98): Όπως κι εσύ! (Just like you!) · chunk
+> - [[όπως]] **as, like** (#98): Όπως και εσύ! (Just like you!) · chunk
 > - [[ας]] **let (particle)** (#106): Ας μπούμε μέσα. (Let's go inside.) · let's
 > - [[πίσω]] **back, behind** (#95): Ο παππούς είναι πίσω, στην αυλή. (Grandpa is out back, in the yard.) · where
 

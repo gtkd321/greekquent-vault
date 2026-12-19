@@ -15,7 +15,7 @@ tags: [greek-student, intermediate]
 ## Scene
 
 - A: **Πόσο μεγάλη είναι η οικογένειά σου;** — How big is your family?
-- B: **Αρκετά μεγάλη. Οι γονείς μου έχουν τέσσερα παιδιά, κι εγώ είμαι η μικρότερη.** — Pretty big. My parents have four kids, and I'm the youngest.
+- B: **Αρκετά μεγάλη. Οι γονείς μου έχουν τέσσερα παιδιά, και εγώ είμαι η μικρότερη.** — Pretty big. My parents have four kids, and I'm the youngest.
 - A: **Μένετε όλοι κοντά;** — Do you all live close by?
 - B: **Όχι. Ο μεγάλος μου αδελφός μένει στην Αθήνα με τη γυναίκα του και τα δίδυμα. Οι άλλοι είμαστε εδώ.** — No. My older brother lives in Athens with his wife and the twins. The rest of us are here.
 - A: **Δίδυμα! Πόσων χρονών είναι;** — Twins! How old are they?

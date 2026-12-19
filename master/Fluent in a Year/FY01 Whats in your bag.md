@@ -16,7 +16,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 [Watch this week's story](obsidian://greekquent?open=story&hash=%23d%3D1) as a short cartoon with Greek subtitles, or [play it as a text adventure](obsidian://greekquent?open=story&hash=%23play%26d%3D1) where the scene only moves when you type the right Greek word.
 
 > [!quote]- The week in six lines
-> 1. Είμαι σε ένα μάθημα. Είσαι σε ένα μάθημα; (I am in a class. Are you in a class?)
+> 1. Έχω ένα μάθημα. Έχεις ένα μάθημα; (I have a class. Do you have a class?)
 > 2. Τι έχεις; — Έχω το κινητό σου. — Όχι! — Ναι! (What do you have? — I have your phone. — No! — Yes!)
 > 3. Πώς σε λένε, παρακαλώ; — Μαρία. — Ευχαριστώ. (What's your name, please? — Maria. — Thank you.)
 > 4. Γεια! Ορίστε το νερό, το βιβλίο και το κλειδί. (Hi! Here are the water, the book and the key.)
@@ -30,12 +30,10 @@ Five sentences a day, one new word in each. The words are still the next most fr
 **Pattern:** Έχω ___ · Τι έχεις; (I have ___ · What do you have?)
 
 > [!todo]- Mon · day 1 of 300
-> **Today's line:** Είμαι σε ένα μάθημα. Είσαι σε ένα μάθημα; (I am in a class. Are you in a class?)
+> **Today's line:** Έχω ένα μάθημα. Έχεις ένα μάθημα; (I have a class. Do you have a class?)
 > - [[ένας, μία, ένα]] **a, one** (#10): Έχω ένα κινητό. (I have a phone.) · start
 > - [[και]] **and** (#2): Έχω ένα κινητό και ένα βιβλίο. (I have a phone and a book.) · add
 > - [[σε]] **in, at, to** (#8): Σε μια τσάντα έχω ένα κινητό και ένα βιβλίο. (In a bag I have a phone and a book.) · where
-> - [[εγώ]] **I** (#5): Εγώ έχω την τσάντα. (I'm the one with the bag.) · who
-> - [[εσύ]] **you (singular)** (#15): Εσύ τι έχεις; (What do you have?) · ask
 
 > [!todo]- Tue · day 2 of 300
 > **Today's line:** Τι έχεις; — Έχω το κινητό σου. — Όχι! — Ναι! (What do you have? — I have your phone. — No! — Yes!)
@@ -92,7 +90,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 
 **Bridge:** Ask about someone else's bag: Τι έχει ο Νίκος; Έχει ένα κινητό.
 
-**Use at least 5 of this week's words:** [[και]] · [[εγώ]] · [[σε]] · [[ένας, μία, ένα]] · [[εσύ]] · [[σου]] · [[έχω]] · [[τι]] · [[όχι]] · [[ναι]] · [[λέω]] · [[σας]] · [[ευχαριστώ]] · [[πώς]] · [[παρακαλώ]] · [[γεια]] · [[ορίστε]] · [[νερό|το νερό]] · [[βιβλίο|το βιβλίο]] · [[κλειδί|το κλειδί]] · [[τσάντα|η τσάντα]] · [[κινητό|το κινητό]] · [[τετράδιο|το τετράδιο]] · [[στυλό|το στυλό]] · [[κάνω]] · [[μπορώ]] · [[θέλω]] · [[ξέρω]] · [[νομίζω]] · [[βλέπω]]
+**Use at least 5 of this week's words:** [[και]] · [[σε]] · [[ένας, μία, ένα]] · [[σου]] · [[έχω]] · [[τι]] · [[όχι]] · [[ναι]] · [[λέω]] · [[σας]] · [[ευχαριστώ]] · [[πώς]] · [[παρακαλώ]] · [[γεια]] · [[ορίστε]] · [[νερό|το νερό]] · [[βιβλίο|το βιβλίο]] · [[κλειδί|το κλειδί]] · [[τσάντα|η τσάντα]] · [[κινητό|το κινητό]] · [[τετράδιο|το τετράδιο]] · [[στυλό|το στυλό]] · [[κάνω]] · [[μπορώ]] · [[θέλω]] · [[ξέρω]] · [[νομίζω]] · [[βλέπω]]
 
 ---
 [[07 Fluent in a Year|All weeks]] · [[FY02 Guest at home|FY02 Guest at home]] →

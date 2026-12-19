@@ -25,7 +25,7 @@ tags: [greek-student, intermediate]
 - A: **Γιατί θέλω να μιλάω με τη γιαγιά μου χωρίς μεταφραστή.** — Because I want to talk with my grandmother without a translator.
 - B: **Πολύ ωραίος λόγος. Τι κάνετε στην οικογένειά σου τα Χριστούγεννα;** — That's a great reason. What does your family do at Christmas?
 - A: **Τρώμε μελομακάρονα και κουραμπιέδες, και τα παιδιά λένε τα κάλαντα την παραμονή.** — We eat melomakarona and kourabiedes, and the kids sing carols on Christmas Eve.
-- B: **Το ίδιο κι εμείς! Καλά Χριστούγεννα, Ελένη.** — Same for us! Merry Christmas, Eleni.
+- B: **Το ίδιο και εμείς! Καλά Χριστούγεννα, Ελένη.** — Same for us! Merry Christmas, Eleni.
 - A: **Χρόνια πολλά, Γιώργο!** — Many happy returns, Giorgos!
 
 ## After the scene

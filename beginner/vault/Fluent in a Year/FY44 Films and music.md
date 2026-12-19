@@ -18,7 +18,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > 2. Μαρία! Ο θείος σου ο Γιάννης! Με θυμάσαι; — Θείε! Πάμε να περπατήσουμε μετά την ταινία; (Maria! It's your uncle Giannis! Do you remember me? — Uncle! Shall we go for a walk after the movie?)
 > 3. Άκου... Το ποτάμι είναι τόσο ήσυχο. — Και με το φεγγάρι, είναι σαν πίνακας! (Listen... The river is so calm. — And with the moon, it's like a painting!)
 > 4. Μαρία, θέλω να σου πω κάτι. Άκου προσεκτικά... — Τι; Είσαι καλά; — Ναι... απλώς πεινάω! (Maria, I want to tell you something. Listen carefully... — What? Are you okay? — Yes... I'm just hungry!)
-> 5. Νίκο, σοβαρά τώρα. Τι ήθελες να πεις; — Μαρία, είμαι ερωτευμένος μαζί σου. — Κι εγώ, απόλυτα. (Niko, seriously now. What did you want to say? — Maria, I'm in love with you. — Me too, completely.)
+> 5. Νίκο, σοβαρά τώρα. Τι ήθελες να πεις; — Μαρία, είμαι ερωτευμένος μαζί σου. — Και εγώ, απόλυτα. (Niko, seriously now. What did you want to say? — Maria, I'm in love with you. — Me too, completely.)
 > 6. Κοίτα! Πυροτεχνήματα! Μια έκρηξη από χρώματα! — Και εσείς οι δύο; Πότε παντρεύεστε; — Γιαγιά! (Look! Fireworks! An explosion of colors! — And you two? When are you getting married? — Grandma!)
 
 ## This week's words
@@ -60,7 +60,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[περιουσία|η περιουσία]] **property, fortune** (#1114): Η περιουσία μου: ένα χωράφι! (My fortune: a field!) · story
 
 > [!todo]- Fri · day 251 of 300
-> **Today's line:** Νίκο, σοβαρά τώρα. Τι ήθελες να πεις; — Μαρία, είμαι ερωτευμένος μαζί σου. — Κι εγώ, απόλυτα. (Niko, seriously now. What did you want to say? — Maria, I'm in love with you. — Me too, completely.)
+> **Today's line:** Νίκο, σοβαρά τώρα. Τι ήθελες να πεις; — Μαρία, είμαι ερωτευμένος μαζί σου. — Και εγώ, απόλυτα. (Niko, seriously now. What did you want to say? — Maria, I'm in love with you. — Me too, completely.)
 > - [[ερωτευμένος]] **in love** (#1118): Είμαι ερωτευμένος μαζί σου. (I'm in love with you.) · start
 > - [[απόλυτος]] **absolute** (#1117): Απόλυτα! (Absolutely!) · answer
 > - [[δικαιολογία|η δικαιολογία]] **excuse** (#1116): Χωρίς δικαιολογίες! (No excuses!) · not

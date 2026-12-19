@@ -14,12 +14,12 @@ tags: [greek-fiay]
 One line a day, same people, one scene. Read it from the top each day, then add today's line. On Sunday, read the whole thing aloud.
 
 > [!quote]- The week in six lines
-> 1. Κόκκινα αυγά για το Πάσχα! Βάψε κι εσύ! — Ωχ! Ένα μικρό ατύχημα... Τα χέρια μου είναι κόκκινα! (Red eggs for Easter! You dye some too! — Oops! A little accident... My hands are red!)
+> 1. Κόκκινα αυγά για το Πάσχα! Βάψε και εσύ! — Ωχ! Ένα μικρό ατύχημα... Τα χέρια μου είναι κόκκινα! (Red eggs for Easter! You dye some too! — Oops! A little accident... My hands are red!)
 > 2. Έτοιμη για την εκκλησία; — Σχεδόν! Ντύνομαι... Γιαγιά, αισθάνομαι Ελληνίδα! — Είσαι Ελληνίδα, κορίτσι μου! (Ready for church? — Almost! I'm getting dressed... Grandma, I feel Greek! — You are Greek, my girl!)
 > 3. Χριστός Ανέστη! — Νίκο;! Αληθώς Ανέστη! Ειλικρινά, δεν το πιστεύω! — Είμαι Έλληνας, Μαρία. Το Πάσχα είμαι στο χωριό! (Christ is risen! — Niko?! Truly He is risen! Honestly, I can't believe it! — I'm Greek, Maria. At Easter, I'm in the village!)
 > 4. Και έτσι, ξαφνικά, εμφανίζεσαι; — Ναι! Ανάμεσα σε χιλιάδες κεριά! (And just like that, you suddenly appear? — Yes! Among thousands of candles!)
 > 5. Τσουγκρίζουμε αυγά! Εδώ είναι σπορ! — Τι παρέα! Είναι τελείως άλλο Πάσχα από την Αμερική. (We're cracking eggs! Here it's a sport! — What company! It's a completely different Easter from America.)
-> 6. Συγχαρητήρια, Νίκο! Το αυγό σου κερδίζει! — Και έχω κι άλλα νέα: στέλνω γράμμα στην Ελένη, στην Αμερική! — Αλήθεια; Τι της γράφεις; — Ότι η Μαρία την περιμένει! (Congratulations, Niko! Your egg wins! — And I have more news: I'm sending a letter to Eleni, in America! — Really? What are you writing to her? — That Maria is waiting for her!)
+> 6. Συγχαρητήρια, Νίκο! Το αυγό σου κερδίζει! — Και έχω και άλλα νέα: στέλνω γράμμα στην Ελένη, στην Αμερική! — Αλήθεια; Τι της γράφεις; — Ότι η Μαρία την περιμένει! (Congratulations, Niko! Your egg wins! — And I have more news: I'm sending a letter to Eleni, in America! — Really? What are you writing to her? — That Maria is waiting for her!)
 
 ## This week's words
 
@@ -28,7 +28,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 **Pattern:** Το Πάσχα ___ · Χριστός Ανέστη! (At Easter ___ · Christ is risen!)
 
 > [!todo]- Mon · day 145 of 300
-> **Today's line:** Κόκκινα αυγά για το Πάσχα! Βάψε κι εσύ! — Ωχ! Ένα μικρό ατύχημα... Τα χέρια μου είναι κόκκινα! (Red eggs for Easter! You dye some too! — Oops! A little accident... My hands are red!)
+> **Today's line:** Κόκκινα αυγά για το Πάσχα! Βάψε και εσύ! — Ωχ! Ένα μικρό ατύχημα... Τα χέρια μου είναι κόκκινα! (Red eggs for Easter! You dye some too! — Oops! A little accident... My hands are red!)
 > - [[Πάσχα|το Πάσχα]] **Easter** (#1484): Καλό Πάσχα! (Happy Easter!) · start
 > - [[αυγό|το αυγό]] **egg** (#1283): Κόκκινα αυγά για το Πάσχα. (Red eggs for Easter.) · add
 > - [[ατύχημα|το ατύχημα]] **accident** (#585): Ένα μικρό ατύχημα! (A little accident!) · story
@@ -68,7 +68,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[αλλαγή|η αλλαγή]] **change** (#605): Μεγάλη αλλαγή! (A big change!) · chunk
 
 > [!todo]- Sat · day 150 of 300
-> **Today's line:** Συγχαρητήρια, Νίκο! Το αυγό σου κερδίζει! — Και έχω κι άλλα νέα: στέλνω γράμμα στην Ελένη, στην Αμερική! — Αλήθεια; Τι της γράφεις; — Ότι η Μαρία την περιμένει! (Congratulations, Niko! Your egg wins! — And I have more news: I'm sending a letter to Eleni, in America! — Really? What are you writing to her? — That Maria is waiting for her!)
+> **Today's line:** Συγχαρητήρια, Νίκο! Το αυγό σου κερδίζει! — Και έχω και άλλα νέα: στέλνω γράμμα στην Ελένη, στην Αμερική! — Αλήθεια; Τι της γράφεις; — Ότι η Μαρία την περιμένει! (Congratulations, Niko! Your egg wins! — And I have more news: I'm sending a letter to Eleni, in America! — Really? What are you writing to her? — That Maria is waiting for her!)
 > - [[συγχαρητήρια]] **congratulations** (#608): Συγχαρητήρια, Νίκο! (Congratulations, Niko!) · start
 > - [[καθένας]] **each one, everyone** (#607): Καθένας έχει ένα αυγό. (Everyone has an egg.) · who
 > - [[στέλνω]] **I send** (#610): Στέλνω γράμμα στην Ελένη. (I'm sending a letter to Eleni.) · new verb

@@ -14,8 +14,8 @@
 "size": 676
 },
 ".obsidian/plugins/greekquent-student-layout/apps/buzzer.html": {
-"sha256": "c843cfccf7753daef4b6e49a5161f8f35f8c80ceb6e31e75455b6c91af0577ec",
-"size": 129345
+"sha256": "d45371195f89064c19d87278bc9ba5a5a67179616c1d01857cb2f65557288946",
+"size": 129357
 },
 ".obsidian/plugins/greekquent-student-layout/apps/cousins.html": {
 "sha256": "a17b5e4e1005a42a536161423f2f2340c65a26ec164fad44cab05af08aa16438",
@@ -30,8 +30,8 @@
 "size": 38086
 },
 ".obsidian/plugins/greekquent-student-layout/apps/giagia.html": {
-"sha256": "c8ec8d08be15f0330899e9ff58e3bd2f4b80af1fcd5fdd5bcc849083ddabf0f8",
-"size": 146879
+"sha256": "cd5d9dcb707e198b24c89566dd578157fc45b73cd6da4168967c164f087dd392",
+"size": 146891
 },
 ".obsidian/plugins/greekquent-student-layout/apps/hello.html": {
 "sha256": "78cb523fcba56bc70c2fa3e3bb4f1ecdd2a74d10427fb5d4763c40e98c5700a5",
@@ -42,20 +42,20 @@
 "size": 39095
 },
 ".obsidian/plugins/greekquent-student-layout/apps/storylines.html": {
-"sha256": "9fdf93666f873259a78d0c01e9da8642a858040142dd4672fc8df77d235815d7",
-"size": 275859
+"sha256": "d5918c6f8287894141cc5832641a32d5cd86e3b96cb20381429afd3f7b04a7d6",
+"size": 275838
 },
 ".obsidian/plugins/greekquent-student-layout/cousins4.json": {
 "sha256": "ff285dd82b11e213c26627e3cc0ee9618d611bd24d5f4839fce6b538a4510f89",
 "size": 31842
 },
 ".obsidian/plugins/greekquent-student-layout/lines.json": {
-"sha256": "92a98ff65b8f805d404f8794cb9d3e3d2821fea528486359134e839451782b67",
-"size": 95503
+"sha256": "2e0ee3d65edbd0fe0a1322464e47e57f4dae6c26f39df7523551af80dfdd12bf",
+"size": 95533
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "093c3d176f1bc8c7a85733e7e3494f4c6165949752ed60a1bec9d2155b087acb",
-"size": 874255
+"sha256": "17e613e4e59172f1167c3768819a6d5fde535a01e604a3ba8725ec653658c4af",
+"size": 875541
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
 "sha256": "38dfa8425ffee6feed22ff995ab1f8fab86a29f136635197966b933549c59893",
@@ -66,12 +66,12 @@
 "size": 7595
 },
 ".obsidian/plugins/greekquent-student-layout/pairs.json": {
-"sha256": "211b4451b627558982144431ce5b038d87a7c9ee4969d18dab62163fcccb0a11",
-"size": 272119
+"sha256": "9905e0fcdb88611dd59da942a49b207c836bfe2aea79f91f036f4eed7d0fcc67",
+"size": 272125
 },
 ".obsidian/plugins/greekquent-student-layout/styles.css": {
-"sha256": "72cb993707bd8360c6b6c976a9571604b857010a4430cdf4fbee2599a8657aef",
-"size": 127381
+"sha256": "7fd00eb7e87fab21d4462f6d24da461b518d8ffc805863d9d9be3d6658deeb23",
+"size": 127382
 },
 ".obsidian/plugins/greekquent-student-layout/verbs.json": {
 "sha256": "00e00b6ade1bfc6dc9bdc85b7daef690e8a4a0e3cbb2b57ae0c9e0596c27767d",
@@ -174,8 +174,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "a5fcc532eef6c5efbfe774f771b3fa5f7b3a1c12b5ef86ba8ec3f1913f8b61ea",
-"size": 85627
+"sha256": "13d032627b73a736177fffd1d68f9aad918da64ce4a559a59b1068200fe7f8e6",
+"size": 86076
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "270a87b8416f52e2fe5bc2df29fccd7be6b751cacea5a357906f5da98c1c57ba",
@@ -218,12 +218,12 @@
 "size": 10063
 },
 "Fluent in a Year/FY01 Whats in your bag.md": {
-"sha256": "184f2920a530977eb7f4cb400f8279582f2703b3a984cf283b5c5ffd1f3795ce",
-"size": 7948
+"sha256": "f0d6e7bf1caef1be56006f985c5798b7815575f1a61a8a44ec7767714bb29668",
+"size": 7703
 },
 "Fluent in a Year/FY02 Guest at home.md": {
-"sha256": "733027ce5c407ea9df012511e1029766f70dd4e01d6b3be32a22388284b5a7a9",
-"size": 10506
+"sha256": "bcb21e3434379b26cd1f71192d60db989011f1e237ab9f52bc2e17730b8bd4b2",
+"size": 10510
 },
 "Fluent in a Year/FY03 Making plans.md": {
 "sha256": "b2882d31f47768314edef98a43642999f8149e466de62e051885468feaeb50fa",
@@ -242,12 +242,12 @@
 "size": 9838
 },
 "Fluent in a Year/FY07 Coffee plans.md": {
-"sha256": "4d0b9c1041f8ec4584921c593aab93ba74aa4fa89d1bc1fc02fb02d217bf25e0",
-"size": 10119
+"sha256": "59414b49a97b02175304121993f74e960fe8f0b8b3936cfef4cba9169d3c034f",
+"size": 10129
 },
 "Fluent in a Year/FY08 Who are you.md": {
-"sha256": "87c9ba26cd8316a7efcbb4ed52d094dee0d60465870eaa4a6e3f122926a25ae2",
-"size": 10447
+"sha256": "04c0878fae4f4c5e21e4fad623b82e0848275d7c4888ec5e0612c6b1724e172a",
+"size": 10453
 },
 "Fluent in a Year/FY09 Rest week Christmas.md": {
 "sha256": "5a81e79cd583d936fbc187db519191cadf6b4ad45ba2158f84038e2c64d5b89a",
@@ -258,12 +258,12 @@
 "size": 788
 },
 "Fluent in a Year/FY11 Who has the coin.md": {
-"sha256": "08a9dc9f64aade82ee66db8d8bc06f7614014049207054f3121ddd3483c13168",
-"size": 10279
+"sha256": "066adffcd8ae99514d1991087db7c184cb62295c65308725086ed77c1289248f",
+"size": 10287
 },
 "Fluent in a Year/FY12 My family.md": {
-"sha256": "e9b9894489a16f26eb575e8466381385a33fc4f92520d2abbbf34ca238684fa1",
-"size": 10303
+"sha256": "861fb8f658b81e41b6121586fcc4caea4d577d69b237c5b43e4eff80a93e28cc",
+"size": 10307
 },
 "Fluent in a Year/FY13 My day.md": {
 "sha256": "3ad15173579f23bf8f885f979a3acb17248f397d28c5446b398327caa32f9898",
@@ -274,12 +274,12 @@
 "size": 10179
 },
 "Fluent in a Year/FY15 At the laiki.md": {
-"sha256": "a07492e4acc28198d7d265768f4c65969cd84120531173173ade1721522434d8",
-"size": 10282
+"sha256": "f1b0a6e0797b33b2d0cbde595ecb20c705757268f8d6493ea0cf8d208a19067f",
+"size": 10286
 },
 "Fluent in a Year/FY16 At the taverna.md": {
-"sha256": "fb9466e32d7a4fcabd08954113dad90b0940ffa8d8d68f9bbadf8dd3acc4402b",
-"size": 9663
+"sha256": "00a38ec57155799bbb5ee61d0837114e7ea9304d9fdc5f50cb4af487e75617e4",
+"size": 9667
 },
 "Fluent in a Year/FY17 Time and days.md": {
 "sha256": "9351cdb7dd83dea2710b0b3cf1831e68e98464624b9c7d4c6935b4513470ace8",
@@ -306,36 +306,36 @@
 "size": 10354
 },
 "Fluent in a Year/FY23 My house.md": {
-"sha256": "a6242b7259cc3c9ffef1d7311ee62cb59f532380a0c0a98724df8978a223a068",
-"size": 10251
+"sha256": "b5ff4e4cd38b7d08601b51c128c3fab9df7854e9a378b229e48d9b33bf6d3363",
+"size": 10255
 },
 "Fluent in a Year/FY24 Likes and hobbies.md": {
 "sha256": "1f776032fd1bf4f43330a09f3de2ab494c2944f6cfccb98ae19e9ca47b8fadfa",
 "size": 9610
 },
 "Fluent in a Year/FY25 When I was little.md": {
-"sha256": "d755d9089478615514c3e75ec64626237db39e784608dba55827e28c7bd1b760",
-"size": 10342
+"sha256": "16ee29305f4c5dd07380700ec57f78091a7d9481fcc0cfe4166950628257e25c",
+"size": 10346
 },
 "Fluent in a Year/FY26 Last weekend.md": {
 "sha256": "598811920fd4dce9d53bf306e3e36871de0d0ce0cc9abfc863b2a834d84ea284",
 "size": 9965
 },
 "Fluent in a Year/FY27 Easter.md": {
-"sha256": "ff9c4501b19c1a4ef3661f067e6f6eb29f1f3ce261173fc52c92869cd2d4beb5",
-"size": 10238
+"sha256": "81819012999343284e91e3980512e2c1b7002bcc8b2eedeab2638c0af252784f",
+"size": 10246
 },
 "Fluent in a Year/FY28 At the pharmacy.md": {
-"sha256": "607ab6bc5040864dc159dcf61c2f4b727f6d9dc506e085888f5ef0571f9e36f3",
-"size": 10916
+"sha256": "73dee828c08234d78ec3bd72841d95ee194b327f5ae6359e00bda77d86c8b2c1",
+"size": 10920
 },
 "Fluent in a Year/FY29 A year of Greek so far.md": {
 "sha256": "bed383f18d48101274a4eeec989eefb1d3239016cd45b8e1635f9f00caec9a76",
 "size": 10578
 },
 "Fluent in a Year/FY30 Summer plans.md": {
-"sha256": "d55d6fa9b4bbc2374a94424a3a82bab84671a400b67db8beb10510d0db15e6c1",
-"size": 9522
+"sha256": "171edfe03ddb8d06b10c602babbb7894e6a0d97cef2ec6ff98253367ec775f1b",
+"size": 9526
 },
 "Fluent in a Year/FY31 At the beach.md": {
 "sha256": "736fdfbff17b2b1b3be13b2f1f7a1187acc24919ad43e1459c89f3609f9681d9",
@@ -390,8 +390,8 @@
 "size": 9663
 },
 "Fluent in a Year/FY44 Films and music.md": {
-"sha256": "64f8bba82f79bbddeef8b5d7cb984d3a71adc87b8f7106939f15a3b287fefba9",
-"size": 9789
+"sha256": "71069a15fbc136a5318a38d8f699aede52702bf213ce67cc88d20ebb88d4d5f4",
+"size": 9793
 },
 "Fluent in a Year/FY45 News.md": {
 "sha256": "9813e59a38cdaeffcb054077fbdc794f8d90188b4767bb82a48180f1effeba52",
@@ -434,8 +434,8 @@
 "size": 10003
 },
 "Scripts/Beginner/L02 Guest at a Greek home-student.md": {
-"sha256": "203cab2ebc0cb4a61a273fc1435d8af91d8df3a2b1c26ef8732f549863811728",
-"size": 10808
+"sha256": "ee8e9b77809adfb7bc33c4aff796a453c8ad841944f84bfc075ed68077c0ab90",
+"size": 10810
 },
 "Scripts/Beginner/L03 Making plans-student.md": {
 "sha256": "6d1b9e3a23f063914c888f086fa1dca7f29c8287825770b24fbbf980c69fc8be",
@@ -458,16 +458,16 @@
 "size": 12206
 },
 "Scripts/Beginner/L08 Vasilopita - who has the coin-student.md": {
-"sha256": "e6856b2b1f0990e57aae9a93c82c0336f60e8e14a5b9dda67ee486720cad89b2",
-"size": 10929
+"sha256": "cc229c5a783d67bd48ea9a0c6737c3d927a9ff5ab41e9055afc2a21a32ef48a4",
+"size": 10931
 },
 "Scripts/Beginner/L09 My family-student.md": {
 "sha256": "37cb4f9835c949b2699304d49fc93b7aa0e8a20257855a28f371bc227eb13458",
 "size": 12799
 },
 "Scripts/Beginner/L10 My day-student.md": {
-"sha256": "a89302af7dc8506afece49f78c269707f0dac05c8400d0a81a77217b93a3184f",
-"size": 12145
+"sha256": "4e7f64364129b9885fdf96654944c3cce7bb21224ec961750a7885ed13ca14cd",
+"size": 12147
 },
 "Scripts/Beginner/L11 Going places-student.md": {
 "sha256": "3bdb0535f1e6ae6727565675979bb229bfded5a4a4739b70c586f518fb0e1ba4",
@@ -510,16 +510,16 @@
 "size": 13346
 },
 "Scripts/Beginner/L21 Likes and hobbies-student.md": {
-"sha256": "c942f6362694c4b5ea98b603e7f33a9f44b878f6cf4d2bc398916343a3c5db95",
-"size": 12724
+"sha256": "b9572c6e5c78353243f435b1815ee67fb243dc96f4577fecf59599e2ca6d0fd0",
+"size": 12728
 },
 "Scripts/Beginner/L22 Yesterday I wanted-student.md": {
-"sha256": "ee4e286cf813d62d024e590c829e9746e42dafee0d8b762de658db9d37c55a9f",
-"size": 13627
+"sha256": "f8f1c9e240d60a7e1dcefb1c17dd3700fe8a5d42ec2c7feb83f3dd797f6d714e",
+"size": 13629
 },
 "Scripts/Beginner/L23 Last weekend-student.md": {
-"sha256": "526b55d2300622c43207f33231164db5de126ec902705e5fd35a1f712c5ab88e",
-"size": 12809
+"sha256": "251e756d8ff351b660fc0e0548abfc57cdec42f7ddd0d6e18f19ad12ccb39048",
+"size": 12813
 },
 "Scripts/Beginner/L24 Holy Week-student.md": {
 "sha256": "f4afb69f5186a5b45a948b11780627f27322a6877f3a002a4bc414030467faae",
@@ -558,16 +558,16 @@
 "size": 5418
 },
 "Scripts/Intermediate/I07 New in the parish work roots and Christmas customs-student.md": {
-"sha256": "0884c96430131743dfb2ee5c21a6504f04470275e79ccb01a5dce32135369377",
-"size": 5026
+"sha256": "3fbe397b831038ed3a06408a8683854d67936e76857b4c7896cb41d4f8bbef9e",
+"size": 5028
 },
 "Scripts/Intermediate/I08 New Year's call who found the coin and resolutions-student.md": {
 "sha256": "b65c9b8433c001ebaac9487f33051c3f9089515afea0bfadbea03e3c924ecba0",
 "size": 4976
 },
 "Scripts/Intermediate/I09 The extended family who lives where-student.md": {
-"sha256": "a98c0d60e234d41f114bdf8e6da79611ef70ac409f32be15a1ddb567fd190a62",
-"size": 4936
+"sha256": "e859ef6621b75085ce7d0803d8b95c0f387d53d33e7555a465497b26943ba952",
+"size": 4938
 },
 "Scripts/Intermediate/I10 A normal day weekdays and weekends-student.md": {
 "sha256": "5eff50a12356626692a4ec959504bd10ff59e21549968861c37b1742160cb54d",
@@ -614,12 +614,12 @@
 "size": 5656
 },
 "Scripts/Intermediate/I21 Hobbies in depth-student.md": {
-"sha256": "de55f83dc3d067cbdadf590d4fc3400e49f44773c641cd0eff826a116bb72590",
-"size": 5272
+"sha256": "bc1a6fa2551ea6b5fdc60093c2efdd384a6b4f6963e7bbca63f6defbcc64d4c0",
+"size": 5274
 },
 "Scripts/Intermediate/I22 Childhood summers-student.md": {
-"sha256": "2f92bded80f8d7ea18683f934f223a6d86fa0b6a85b5c4ea8f7da7d02d1a5a2d",
-"size": 5333
+"sha256": "5bf53438a64c9b9cdecebfce87388a44da089ad25041f40e3652ff389ca5a19d",
+"size": 5335
 },
 "Scripts/Intermediate/I23 A travel story that went wrong-student.md": {
 "sha256": "919517d9d9b2a4670c93552f92668fa17153168642a1dd066d6b7c60bfb42808",
@@ -654,8 +654,8 @@
 "size": 2482
 },
 "Words/Δευτέρα.md": {
-"sha256": "81541bcf5abd8dc7f2d883b57753028198b45663c360faae0e1c5df76bfc859c",
-"size": 2116
+"sha256": "985493fa3802e834969fc1b9069b7881f6714fb71c62b2e1cc9f5ead0e04623f",
+"size": 2118
 },
 "Words/Ελλάδα.md": {
 "sha256": "7ad753af1273bc646c4175213de399925687be14997954b0e1aa21c4a8066087",
@@ -862,8 +862,8 @@
 "size": 1809
 },
 "Words/έπειτα.md": {
-"sha256": "68863377ec22a27f557c28b6737ae7c03d6bac1faa5c07ea57aa61bd24d9262e",
-"size": 942
+"sha256": "7a6117480cfb89f0edcd20e3f47af15c24d9bc8f9b0d5791d735396d96ba4645",
+"size": 944
 },
 "Words/έργο.md": {
 "sha256": "e768800a8b8fc074c0b911d0a1d08162cc63bfd99b5f9ddefadf25580a8d5461",
@@ -882,8 +882,8 @@
 "size": 1433
 },
 "Words/έστω.md": {
-"sha256": "a5a5f1fd6c90cdd4b894dd019480698eb9a0ea727959f5ec6d36e0022d3bbb1d",
-"size": 815
+"sha256": "28c053325595b76ab266cad0e9c63d29224246d980d651a6ed119da4b5969937",
+"size": 817
 },
 "Words/έτοιμος.md": {
 "sha256": "fefe605e17dba5da0a7cf5b22c27b88a529126de34147dd65ce3e5b6b8cee27a",
@@ -1078,8 +1078,8 @@
 "size": 1140
 },
 "Words/ακόμα.md": {
-"sha256": "bb41d098f9b50f8ba4d30bde93092034a754e5f74d3f5cdd3eb46b358990ad73",
-"size": 2615
+"sha256": "017998a632014c2602f96179b0ee530f520d3d8d5c7c6fbc4c2bcc1d6382702d",
+"size": 2619
 },
 "Words/ακόμη.md": {
 "sha256": "0c529698d6f2073688fa75f7b82391fd51d7a57f570a3a472ec58df7f16ba8b0",
@@ -1114,8 +1114,8 @@
 "size": 1326
 },
 "Words/αλλιώς.md": {
-"sha256": "f21594077c7de0eb047677f488e840dfbdd9b1dccdd499bee39bb6d0d16d6e64",
-"size": 1014
+"sha256": "29dd00bece66a49dc42bee9cce3e574d90a5906ba9825f42bfef120a6a7f4593",
+"size": 1016
 },
 "Words/αλλού.md": {
 "sha256": "42465671ffdeaa1d601aa3a6eb6458549c883a015bb3ae71e05e7953c1e01093",
@@ -1150,8 +1150,8 @@
 "size": 1334
 },
 "Words/αν.md": {
-"sha256": "c839b9f467bad049381ef2e1c8258dc51b910bfdda783677058b74fcc52377e6",
-"size": 1907
+"sha256": "83a7874cd003d066659eaa66b39cd834a1d117397f1f601ea6ff11d624c60350",
+"size": 1915
 },
 "Words/ανάγκη.md": {
 "sha256": "73d67c94bd93758d7f9b2eb15dde3c908dfdbf66b167b3841d06b9aa1b85dfe3",
@@ -2230,8 +2230,8 @@
 "size": 1075
 },
 "Words/εγώ.md": {
-"sha256": "fee009d7bb3329605b4f7fe79b1f072d36e06354d471981a60b623f896f48cfc",
-"size": 3874
+"sha256": "723c5a31fc1b39906e20c5f2695bc1f069e314d531230ec5fdbaef434119bc99",
+"size": 3880
 },
 "Words/εδώ.md": {
 "sha256": "18c993bb44eacaefa28e2836bc7810413db44595870d74d7ae13e3683add25bb",
@@ -2354,8 +2354,8 @@
 "size": 1723
 },
 "Words/εμείς.md": {
-"sha256": "90348049e70ba819878c5c164035ca94fccc3c3c7fc20e2e8f4acce9c71952c0",
-"size": 1805
+"sha256": "4443d221190a70ba1ed936c500cd9c36c6cde77f3ade92992144ac0fddc69cf9",
+"size": 1813
 },
 "Words/εμπειρία.md": {
 "sha256": "1a3a09923e3f95c4c3fe7f1d45598e0e69b0fad10ee0567db8df1c6cb42e9c5f",
@@ -2522,8 +2522,8 @@
 "size": 1000
 },
 "Words/επειδή.md": {
-"sha256": "b09caf135513727d7b07e71313c9e3522c4b4bd3ad3e54e2a4057d4d8346279a",
-"size": 733
+"sha256": "ddcceb3d9102aa4116240ff29f2738651d30da3f87a93a1c3f44326fb9e7f9f1",
+"size": 735
 },
 "Words/επεισόδιο.md": {
 "sha256": "44689640fc27852eda36509559a3e12aee3e53f3314e58f616ab739755b38be8",
@@ -2638,8 +2638,8 @@
 "size": 2436
 },
 "Words/εσείς.md": {
-"sha256": "a93a7bb58a52a60395fa6b4aeeee91eb77bdccb339e42b372a0af71e9a36fb56",
-"size": 1738
+"sha256": "1edb2c669c38705f28abc8c497d837a69818d501e68e025076ef7cf3f354346f",
+"size": 1744
 },
 "Words/εστιατόριο.md": {
 "sha256": "a69a6788e94c8b913aef65105f0cf803a4b8ccd513024d709e03e0b0c78e7f8d",
@@ -2650,8 +2650,8 @@
 "size": 1081
 },
 "Words/εσύ.md": {
-"sha256": "aab3925a87ec6d7b2c79325d931b280208d7dac122b9e97863697cda6e622024",
-"size": 4448
+"sha256": "3b3e522f11ce10ea00a26c978fbf6e2753cf33747d0e45bea2a412ac9d621bcc",
+"size": 4456
 },
 "Words/εταιρεία.md": {
 "sha256": "641328e59c498ccd7a5c48a4dc4642ab2cc19212f15b6f16c09fd39c92b54027",
@@ -3070,8 +3070,8 @@
 "size": 794
 },
 "Words/και.md": {
-"sha256": "9b48c9a39b544fe483ed0aa5b4aba3b4939a08b983a1aaa9f68a3e0fac3dad24",
-"size": 6681
+"sha256": "820f2622abd06a3515197592757ff6cf50d1efccaec71bae55b20ea460ea1872",
+"size": 6693
 },
 "Words/καινούργιος.md": {
 "sha256": "d7721e1610fa621592fed5dbd8de9ac5bf1a3cb9124c3bf7d4d5267194db8e9b",
@@ -3974,8 +3974,8 @@
 "size": 1327
 },
 "Words/μοιάζω.md": {
-"sha256": "1369fdb0ee6b3792390b540b10435117de5d6b41d6487c21f9a8bd9f0e9e1657",
-"size": 2339
+"sha256": "7d543d134e90e46c4f808e12df2559d4dce4e596bb1bbf2b952a9af1d93fc5f0",
+"size": 2341
 },
 "Words/μολύβι.md": {
 "sha256": "9633ad75b3904a8be7b52dd35f83520cecc32b868c3d0ef1680b3731190c2a80",
@@ -5126,8 +5126,8 @@
 "size": 2034
 },
 "Words/πόλεμος.md": {
-"sha256": "3b9ed3e732fbb1812953afeef0f65209f6931ed8658da6ff9bcf4644ab82f934",
-"size": 1576
+"sha256": "f7c69510757aa08ddc899553fb9c3e695bfae53f09a8edd5328343c33f669bea",
+"size": 1578
 },
 "Words/πόλη.md": {
 "sha256": "cf0edf0929411cf3a925a4fafabf21b32b8c6cfa437873e74cee1bd898aabb24",
@@ -6582,12 +6582,12 @@
 "size": 923
 },
 "Words/όπου.md": {
-"sha256": "cfaf7365afbd523a46cfd90ce7ebbf50c99eeca2f5f7e43b6a07ad095c4005f7",
-"size": 1483
+"sha256": "ee81d765be762544dd6635a2378cc0271b0e0a01575e375cbe2192eda0f0f735",
+"size": 1487
 },
 "Words/όπως.md": {
-"sha256": "71c1933665761bb30d29e46194cec36dc13dcaec40dc5bf75b614bc4022254cf",
-"size": 1239
+"sha256": "5bd8e7d293ade98f39a2e20e9f8fcce1419ddb058947851a911ef731b7f9402c",
+"size": 1241
 },
 "Words/όρεξη.md": {
 "sha256": "e2379bd6392203e41172be6b1003ebe0d7fddbc4c5b82b51921d02a9f0611813",
@@ -6610,8 +6610,8 @@
 "size": 1146
 },
 "Words/όταν.md": {
-"sha256": "fd5c378db9bacf601c4ddcd5748ed38a85d3dd82f7e14b32ec303a6dcefba15a",
-"size": 1718
+"sha256": "95c1567945111394b7a25a5f72b5b2f312d3d453fd40908ff3f851581f3d3886",
+"size": 1720
 },
 "Words/ότι.md": {
 "sha256": "ef8c264dc694ecfb028db24b60393291acef589daf06edf7fadfae0e7f85ebb9",

@@ -103,7 +103,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 - B: **Κάθε μέρα; Μπράβο! Σου αρέσει η μουσική;** — Every day? Good for you! Do you like music?
 - A: **Ναι, μου αρέσει πολύ η ελληνική μουσική.** — Yes, I really like Greek music.
 - B: **Μου αρέσουν τα ελληνικά τραγούδια, αλλά δεν καταλαβαίνω τα λόγια.** — I like Greek songs, but I don't understand the lyrics.
-- A: **Κι εγώ! Σου αρέσουν οι ταινίες;** — Me neither! Do you like movies?
+- A: **Και εγώ! Σου αρέσουν οι ταινίες;** — Me neither! Do you like movies?
 - B: **Όχι πολύ. Μου αρέσει να διαβάζω.** — Not much. I like to read.
 - A: **Τι σου αρέσει να μαγειρεύεις;** — What do you like to cook?
 - B: **Μου αρέσει να μαγειρεύω μουσακά!** — I like to make moussaka!
@@ -119,7 +119,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 >
 > - One thing (αρέσει): η μουσική · ο καφές · το ψάρι · να τρέχω · να διαβάζω · να μαγειρεύω
 > - Many things (αρέσουν): οι ταινίες · τα τραγούδια · τα ζώα · τα ταξίδια
-> - Reaction: Κι εμένα! · Εμένα όχι. · Πολύ! · Όχι πολύ.
+> - Reaction: Και εμένα! · Εμένα όχι. · Πολύ! · Όχι πολύ.
 > - An old line: work in one review phrase, for example **Έχω ένα μικρό σπίτι.**
 >
 > **Every time**

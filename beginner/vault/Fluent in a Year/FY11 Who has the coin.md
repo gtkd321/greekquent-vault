@@ -15,11 +15,11 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 > [!quote]- The week in six lines
 > 1. Η βασιλόπιτα! Ένα κομμάτι για το σπίτι, ένα για τον Χριστό... — Πόσα κομμάτια; Δέκα; — Όχι, έξι! Τρία για εμάς, τρία για τους άλλους. (The vasilopita! A piece for the house, one for Christ... — How many pieces? Ten? — No, six! Three for us, three for the others.)
-> 2. Γιαγιά, ποιο κομμάτι είναι για μένα; — Το τέσσερα. Καλή χρονιά, κορίτσι μου! — Μα κι εγώ; Δεν έχω κομμάτι! — Έχεις, Νίκο: το πέντε! (Grandma, which piece is for me? — Number four. Happy New Year, my girl! — But what about me? I don't have a piece! — You do, Niko: number five!)
+> 2. Γιαγιά, ποιο κομμάτι είναι για μένα; — Το τέσσερα. Καλή χρονιά, κορίτσι μου! — Μα και εγώ; Δεν έχω κομμάτι! — Έχεις, Νίκο: το πέντε! (Grandma, which piece is for me? — Number four. Happy New Year, my girl! — But what about me? I don't have a piece! — You do, Niko: number five!)
 > 3. Εγώ πρώτος! ... Τίποτα. Το κομμάτι μου είναι χωρίς φλουρί. — Όμως υπομονή, Νίκο. Κάθε κομμάτι έχει την τύχη του. (Me first! ... Nothing. My piece has no coin. — But be patient, Niko. Every piece has its own luck.)
 > 4. Μόλις δάγκωσα κάτι σκληρό! — Το φλουρί! Ακριβώς στο δικό σου κομμάτι! (I just bit into something hard! — The coin! Right in your piece!)
 > 5. Χίλια μπράβο, Μαρία! Καλή τύχη για όλη τη χρονιά. — Και τώρα, με το κλειδί, πάμε στην παλιά πόρτα; — Τώρα; Είναι έντεκα το βράδυ! — Ε, και; Πάμε! (A thousand bravos, Maria! Good luck for the whole year. — And now, with the key, shall we go to the old door? — Now? It's eleven at night! — So what? Let's go!)
-> 6. Είναι νύχτα... Και μπροστά μας, το παλιό σπίτι. — Η καρδιά μου χτυπάει δυνατά! — Κι η δική μου. Άνοιξε! (It's night... And in front of us, the old house. — My heart is pounding! — Mine too. Open it!)
+> 6. Είναι νύχτα... Και μπροστά μας, το παλιό σπίτι. — Η καρδιά μου χτυπάει δυνατά! — Και η δική μου. Άνοιξε! (It's night... And in front of us, the old house. — My heart is pounding! — Mine too. Open it!)
 
 ## This week's words
 
@@ -36,7 +36,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[μπράβο]] **well done** (#405): Μπράβο, σωστά! (Well done, that's right!) · chunk
 
 > [!todo]- Tue · day 50 of 300
-> **Today's line:** Γιαγιά, ποιο κομμάτι είναι για μένα; — Το τέσσερα. Καλή χρονιά, κορίτσι μου! — Μα κι εγώ; Δεν έχω κομμάτι! — Έχεις, Νίκο: το πέντε! (Grandma, which piece is for me? — Number four. Happy New Year, my girl! — But what about me? I don't have a piece! — You do, Niko: number five!)
+> **Today's line:** Γιαγιά, ποιο κομμάτι είναι για μένα; — Το τέσσερα. Καλή χρονιά, κορίτσι μου! — Μα και εγώ; Δεν έχω κομμάτι! — Έχεις, Νίκο: το πέντε! (Grandma, which piece is for me? — Number four. Happy New Year, my girl! — But what about me? I don't have a piece! — You do, Niko: number five!)
 > - [[γιαγιά|η γιαγιά]] **grandmother** (#606): Γιαγιά, ποιο κομμάτι είναι για μένα; (Grandma, which piece is for me?) · start
 > - [[τέσσερα]] **four** (#631): Το τέσσερα είναι για σένα. (Number four is for you.) · answer
 > - [[εννιά]] **nine** (#1392): Εννιά κομμάτια; Όχι, έξι! (Nine pieces? No, six!) · not
@@ -68,7 +68,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[πόρτα|η πόρτα]] **door** (#225): Πάμε στην παλιά πόρτα! (Let's go to the old door!) · story
 
 > [!todo]- Sat · day 54 of 300
-> **Today's line:** Είναι νύχτα... Και μπροστά μας, το παλιό σπίτι. — Η καρδιά μου χτυπάει δυνατά! — Κι η δική μου. Άνοιξε! (It's night... And in front of us, the old house. — My heart is pounding! — Mine too. Open it!)
+> **Today's line:** Είναι νύχτα... Και μπροστά μας, το παλιό σπίτι. — Η καρδιά μου χτυπάει δυνατά! — Και η δική μου. Άνοιξε! (It's night... And in front of us, the old house. — My heart is pounding! — Mine too. Open it!)
 > - [[νύχτα|η νύχτα]] **night** (#261): Είναι νύχτα. (It's night.) · start
 > - [[μπροστά]] **in front** (#264): Μπροστά μας είναι το σπίτι. (In front of us is the house.) · where
 > - [[καρδιά|η καρδιά]] **heart** (#267): Η καρδιά μου χτυπάει! (My heart is pounding!) · describe

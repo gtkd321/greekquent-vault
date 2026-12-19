@@ -18,7 +18,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > 2. Ωχ, καφέ δεν έχω. Τσάι; — Εντάξει, τσάι. Και λίγο ψωμί; Πεινάω! — Βέβαια. Και κρασί; — Κρασί; Το πρωί; Όχι! (Oh, I don't have coffee. Tea? — Okay, tea. And a little bread? I'm hungry! — Of course. And wine? — Wine? In the morning? No!)
 > 3. Γεια σου, παιδί μου! Εσύ είσαι ο Νίκος; — Ναι, κυρία. Απλά Νίκος. — Χαίρω πολύ! Η Μαρία λέει ότι είσαι καλό παιδί. — Προσπαθώ! (Hello, dear! Are you Nikos? — Yes, ma'am. Just Nikos. — Nice to meet you! Maria says you're a good kid. — I try!)
 > 4. Έλα μέσα! Αυτό είναι το σπίτι μου. — Πόσα πράγματα! Όλα δικά σου; — Όχι, πολλά είναι από τη γιαγιά. Πάμε να δεις; (Come in! This is my house. — So many things! All yours? — No, a lot of them are from grandma. Shall we go and look?)
-> 5. Παιδιά, χρειάζεστε κάτι; Μετά πάω στη δουλειά. — Όχι, μαμά, ευχαριστώ. — Η μαμά σου είναι πολύ καλή. Μου αρέσει! — Κι εσύ της αρέσεις, φίλε! (Kids, do you need anything? After this I'm going to work. — No, mom, thank you. — Your mom is really nice. I like her! — She likes you too, buddy!)
+> 5. Παιδιά, χρειάζεστε κάτι; Μετά πάω στη δουλειά. — Όχι, μαμά, ευχαριστώ. — Η μαμά σου είναι πολύ καλή. Μου αρέσει! — Και εσύ της αρέσεις, φίλε! (Kids, do you need anything? After this I'm going to work. — No, mom, thank you. — Your mom is really nice. I like her! — She likes you too, buddy!)
 > 6. Κοίτα! Ένα κλειδί, κάτω από τα βιβλία. — Ωραίο κλειδί! Μαμά, τι είναι αυτό; — Φαίνεται ότι είναι από τη γιαγιά. Λυπάμαι, δεν ξέρω τι ανοίγει. (Look! A key, under the books. — A nice key! Mom, what is this? — It looks like it's from grandma. I'm sorry, I don't know what it opens.)
 
 ## This week's words
@@ -60,7 +60,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[πάμε]] **let's go** (#78): Πάμε για καφέ; (Shall we go for coffee?) · story
 
 > [!todo]- Fri · day 11 of 300
-> **Today's line:** Παιδιά, χρειάζεστε κάτι; Μετά πάω στη δουλειά. — Όχι, μαμά, ευχαριστώ. — Η μαμά σου είναι πολύ καλή. Μου αρέσει! — Κι εσύ της αρέσεις, φίλε! (Kids, do you need anything? After this I'm going to work. — No, mom, thank you. — Your mom is really nice. I like her! — She likes you too, buddy!)
+> **Today's line:** Παιδιά, χρειάζεστε κάτι; Μετά πάω στη δουλειά. — Όχι, μαμά, ευχαριστώ. — Η μαμά σου είναι πολύ καλή. Μου αρέσει! — Και εσύ της αρέσεις, φίλε! (Kids, do you need anything? After this I'm going to work. — No, mom, thank you. — Your mom is really nice. I like her! — She likes you too, buddy!)
 > - [[χρειάζομαι]] **I need** (#93): Χρειάζεσαι κάτι; (Do you need anything?) · start
 > - [[δουλειά|η δουλειά]] **work, job** (#94): Έχω πολλή δουλειά. (I have a lot of work.) · answer
 > - [[πάω]] **I go** (#108): Πάω στη δουλειά. (I'm going to work.) · new verb

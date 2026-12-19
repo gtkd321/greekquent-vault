@@ -15,7 +15,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 > [!quote]- The week in six lines
 > 1. Η Ελένη έρχεται! Και το σπίτι; — Το απόγευμα καθαρίζουμε. — Και μετά, ησυχία! (Eleni is coming! And the house? — This afternoon we clean. — And afterwards, some peace and quiet!)
-> 2. Βήμα βήμα, το σπίτι γίνεται ωραίο. — Μαρία, άκου: το νούμερο της πτήσης μου. Τον Ιούλιο έρχομαι κι εγώ! (Step by step, the house is getting beautiful. — Maria, listen: my flight number. In July I'm coming too!)
+> 2. Βήμα βήμα, το σπίτι γίνεται ωραίο. — Μαρία, άκου: το νούμερο της πτήσης μου. Τον Ιούλιο έρχομαι και εγώ! (Step by step, the house is getting beautiful. — Maria, listen: my flight number. In July I'm coming too!)
 > 3. Απίστευτο! Ο Νίκος έρχεται! — Τι; Μίλα δυνατά, παιδί μου! — Ο ΝΙΚΟΣ ΕΡΧΕΤΑΙ! (Unbelievable! Nikos is coming! — What? Speak up, my child! — NIKOS IS COMING!)
 > 4. Πού είναι ο σκύλος; Στο δάσος; — Δεν ξέρω. Είναι χαμένος! (Where's the dog? In the woods? — I don't know. He's lost!)
 > 5. Τον βρήκα! Ήταν πάνω σε μια πέτρα και φοβόταν. — Τον σώσατε! Πράγματι, είστε ήρωας! (I found him! He was on a rock and he was scared. — You saved him! You really are a hero!)
@@ -36,7 +36,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[προφέρω]] **I pronounce** (#1468): Πώς το προφέρεις; (How do you pronounce it?) · ask
 
 > [!todo]- Tue · day 164 of 300
-> **Today's line:** Βήμα βήμα, το σπίτι γίνεται ωραίο. — Μαρία, άκου: το νούμερο της πτήσης μου. Τον Ιούλιο έρχομαι κι εγώ! (Step by step, the house is getting beautiful. — Maria, listen: my flight number. In July I'm coming too!)
+> **Today's line:** Βήμα βήμα, το σπίτι γίνεται ωραίο. — Μαρία, άκου: το νούμερο της πτήσης μου. Τον Ιούλιο έρχομαι και εγώ! (Step by step, the house is getting beautiful. — Maria, listen: my flight number. In July I'm coming too!)
 > - [[βήμα|το βήμα]] **step** (#678): Βήμα βήμα. (Step by step.) · start
 > - [[νούμερο|το νούμερο]] **number, size** (#676): Το νούμερο της πτήσης μου. (My flight number.) · story
 > - [[επαναλαμβάνω]] **I repeat** (#1469): Επανάλαβε, παρακαλώ. (Repeat that, please.) · please

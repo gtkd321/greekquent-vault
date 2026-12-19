@@ -106,7 +106,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 - Everyone: **Μπράβο! Καλή χρονιά!** — Well done! Happy New Year!
 - A: **Πόσα κομμάτια έχεις;** — How many pieces do you have?
 - B: **Έχω δύο.** — I have two.
-- A: **Δύο; Θέλω κι εγώ ένα!** — Two? I want one too!
+- A: **Δύο; Θέλω και εγώ ένα!** — Two? I want one too!
 
 ## Practice
 

@@ -91,7 +91,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 - Guest: **Όχι, ευχαριστώ.** — No, thank you.
 - Host: **Λίγο; Θέλεις λίγο;** — A little? Do you want a little?
 - Guest: **Ναι, λίγο! Ευχαριστώ.** — Yes, a little! Thank you.
-- Host: **Νίκο, θέλεις κι εσύ τσάι;** — Nikos, do you want tea too?
+- Host: **Νίκο, θέλεις και εσύ τσάι;** — Nikos, do you want tea too?
 - Nikos: **Όχι, θέλω καφέ.** — No, I want coffee.
 - Host: **Ο Νίκος θέλει καφέ, αλλά δεν έχω καφέ! Έχω τσάι.** — Nikos wants coffee, but I don't have coffee! I have tea.
 - Nikos: **Ναι, τσάι!** — Yes, tea!

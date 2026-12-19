@@ -3,7 +3,9 @@
 Back to [[Today]].
 
 > [!tip] 2026-12-19a
-> - **Day 1 starts with I.** The first cartoon line is now Είμαι σε ένα μάθημα (I am in a class), then it turns to you: Είσαι σε ένα μάθημα; (Are you in a class?). It used to open with the two of us together.
+> - **Day 1 starts with I have.** The first cartoon line is now Έχω ένα μάθημα (I have a class), then it turns to you: Έχεις ένα μάθημα; (Do you have a class?). It used to open with the two of us together. Day 1 also drops the words I and you, so it teaches just a, and, and in. The verb already says who.
+> - **Recently viewed.** Touch the search box on Words and the last word cards and screens you opened drop down, newest first. Tap one to go back to it.
+> - **Και everywhere.** The short κι is gone from the word cards, lessons, week notes, games and cartoon. It is και every time, even before a vowel. Saying κι to the microphone still counts.
 
 > [!tip] 2026-12-16c
 > - **The day moves on without a reload.** Left open overnight, or asleep in a pocket, the app kept yesterday's cartoon. It now notices the new day when the phone wakes, and on its own while the app is open. Nothing to tap.
@@ -228,7 +230,7 @@ Back to [[Today]].
 > The moves on each lesson now go with that lesson's own lines: a car you drive through the air in the mystery bag, wolf claws in Τι ώρα είναι κύριε Λύκε, swimming for στη θάλασσα. A few lines were made more kid-sized too: no coffee, no kilos, no "can you on Tuesday".
 
 > [!tip]- No εγώ in front of I verbs (2026-11-24b)
-> Greek verb endings already say who, so word notes now teach θέλω, έχω, βλέπω on their own: the Who line reads "θέλω (I) · εσύ θέλεις · …". You will still hear εγώ when someone wants to stress it: Κι εγώ (me too), or "Who has the coin?" "Εγώ!"
+> Greek verb endings already say who, so word notes now teach θέλω, έχω, βλέπω on their own: the Who line reads "θέλω (I) · εσύ θέλεις · …". You will still hear εγώ when someone wants to stress it: Και εγώ (me too), or "Who has the coin?" "Εγώ!"
 
 > [!tip]- Word web: chunks for σύμφωνα με and more (2026-11-24a)
 > σύμφωνα με is one entry in the 1,500 because σύμφωνα almost never comes without με. Its web now has chunks when you hold a word: σύμφωνα με την αστυνομία, σύμφωνα με τα στοιχεία, and more. δικός μου, παρόλο που and με συγχωρείτε got chunks too. When two words have no chunk written yet, holding one now shows a short example line that uses both, if there is one.
@@ -285,7 +287,7 @@ Back to [[Today]].
 > When Say it hears a word that is close but spelled a little differently (κε for και), it turns green, you move on, and it shows the right spelling underneath.
 
 > [!tip]- Say it hears single words better (2026-11-20h)
-> Say it on a word card now counts any one form of a word listed with commas (say ένας, μία or ένα), reads a phone's digits as words (1 counts for ένα), and accepts how phones often write short words (κι or κε for και, σαι for σε).
+> Say it on a word card now counts any one form of a word listed with commas (say ένας, μία or ένα), reads a phone's digits as words (1 counts for ένα), and accepts how phones often write short words (και or κε for και, σαι for σε).
 
 > [!tip]- New words first, and the steps take you back (2026-11-20g)
 > If Fluent in a Year is on, its card now comes first on Today, before the story, with Word web and Build a sentence for the day's words. If there's no verb that day, Build a sentence brings one in, like θέλω or μου αρέσει. In the story, tap a green step to look back, and tap the step you're on to return.

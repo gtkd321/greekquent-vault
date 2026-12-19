@@ -169,3 +169,10 @@ body.gq-hsearch .gq-headmore { margin-left: 0; }
 
 .gq-headabc { font-size: 16px; font-weight: 650; font-family: inherit; }
 .gq-headabc + .gq-headmore { margin-left: 0; }
+
+.gq-recent { display: none; position: fixed; z-index: 60; max-height: 60vh; overflow: auto; background: var(--background-primary); border: 1px solid var(--background-modifier-border); border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.2); padding: 6px; }
+.gq-recent.is-on { display: block; }
+.gq-recent-h { padding: 4px 10px; font-size: 13px; color: var(--text-muted); }
+.gq-recent-row { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px; background: transparent; border: 0; box-shadow: none; text-align: left; border-radius: 10px; color: var(--text-normal); font: inherit; font-size: 16px; }
+.gq-recent-row:active, .gq-recent-row:hover { background: var(--background-modifier-hover); }
+.gq-recent-k { font-size: 13px; color: var(--text-muted); }

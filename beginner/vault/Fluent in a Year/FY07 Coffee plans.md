@@ -16,8 +16,8 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > [!quote]- The week in six lines
 > 1. Τι θα πάρετε, κύριε; — Δύο καφέδες, παρακαλώ. Και οι δύο για μένα! — Δύο; Εγώ ποτέ δεν πίνω τόσο καφέ! (What will you have, sir? — Two coffees, please. Both for me! — Two? I never drink that much coffee!)
 > 2. Λοιπόν; Πας στο χωριό; — Ναι, πριν τα Χριστούγεννα. — Τότε θα δεις το σπίτι... και τι έχει μέσα! (So? Are you going to the village? — Yes, before Christmas. — Then you'll see the house... and what's inside!)
-> 3. Ίσως έρθω κι εγώ, λίγο μετά. — Αλήθεια; Ποιος είναι ο λόγος; — Η γιαγιά η δική μου μένει δύο χωριά πιο πέρα! (Maybe I'll come too, a little later. — Really? What's the reason? — My own grandma lives two villages further on!)
-> 4. Ποιο χωριό; Μίλα αργά! — Κα-στρά-κι. Πολύ κοντά στο δικό σου! — Τέλεια! Τώρα είμαι έτοιμη! (Which village? Speak slowly! — Kas-tra-ki. Very close to yours! — Perfect! Now I'm ready!)
+> 3. Ίσως έρθω και εγώ, λίγο μετά. — Αλήθεια; Ποιος είναι ο λόγος; — Η γιαγιά η δική μου μένει δύο χωριά πιο πέρα! (Maybe I'll come too, a little later. — Really? What's the reason? — My own grandma lives two villages further on!)
+> 4. Ποιο χωριό; Μίλα αργά! — Κα-στρά-και. Πολύ κοντά στο δικό σου! — Τέλεια! Τώρα είμαι έτοιμη! (Which village? Speak slowly! — Kas-tra-ki. Very close to yours! — Perfect! Now I'm ready!)
 > 5. Είσαι σίγουρος ότι θα έρθεις; — Σίγουρος! Αγαπάω το χωριό μου. Είναι πολύ ωραίο. — Έχεις δίκιο. Το βλέπω στα μάτια σου! (Are you sure you'll come? — Sure! I love my village. It's really beautiful. — You're right. I can see it in your eyes!)
 > 6. Θυμάμαι μια ιστορία από τη γιαγιά μου: κάποιος ψάχνει κάτι στο σπίτι σας. — Τι εννοείς; Ποιος; — Δεν ξέρω. Αλλά με νοιάζει. Μην αφήνεις το κλειδί πουθενά! (I remember a story from my grandma: someone is looking for something in your house. — What do you mean? Who? — I don't know. But I care. Don't leave the key anywhere!)
 
@@ -44,15 +44,15 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[μέσα]] **inside** (#76): Πάμε μέσα; Κάνει κρύο. (Shall we go inside? It's cold.) · story
 
 > [!todo]- Wed · day 39 of 300
-> **Today's line:** Ίσως έρθω κι εγώ, λίγο μετά. — Αλήθεια; Ποιος είναι ο λόγος; — Η γιαγιά η δική μου μένει δύο χωριά πιο πέρα! (Maybe I'll come too, a little later. — Really? What's the reason? — My own grandma lives two villages further on!)
-> - [[ίσως]] **maybe** (#82): Ίσως θα έρθω κι εγώ. (Maybe I'll come too.) · start
+> **Today's line:** Ίσως έρθω και εγώ, λίγο μετά. — Αλήθεια; Ποιος είναι ο λόγος; — Η γιαγιά η δική μου μένει δύο χωριά πιο πέρα! (Maybe I'll come too, a little later. — Really? What's the reason? — My own grandma lives two villages further on!)
+> - [[ίσως]] **maybe** (#82): Ίσως θα έρθω και εγώ. (Maybe I'll come too.) · start
 > - [[μετά]] **after** (#90): Θα έρθω λίγο μετά. (I'll come a little later.) · when
 > - [[λόγος|ο λόγος]] **reason, speech** (#144): Ποιος είναι ο λόγος; (What's the reason?) · ask
 > - [[δικός μου]] **my own, mine** (#88): Η γιαγιά η δική μου μένει εκεί. (My own grandma lives there.) · whose
 > - [[πιο]] **more** (#86): Μένει δύο χωριά πιο πέρα. (She lives two villages further on.) · where
 
 > [!todo]- Thu · day 40 of 300
-> **Today's line:** Ποιο χωριό; Μίλα αργά! — Κα-στρά-κι. Πολύ κοντά στο δικό σου! — Τέλεια! Τώρα είμαι έτοιμη! (Which village? Speak slowly! — Kas-tra-ki. Very close to yours! — Perfect! Now I'm ready!)
+> **Today's line:** Ποιο χωριό; Μίλα αργά! — Κα-στρά-και. Πολύ κοντά στο δικό σου! — Τέλεια! Τώρα είμαι έτοιμη! (Which village? Speak slowly! — Kas-tra-ki. Very close to yours! — Perfect! Now I'm ready!)
 > - [[ποιο]] **which (one)** (#1381): Ποιο χωριό; (Which village?) · start
 > - [[αργά]] **slowly, late** (#185): Μίλα αργά, παρακαλώ. (Speak slowly, please.) · please
 > - [[τρόπος|ο τρόπος]] **way, manner** (#146): Με ποιον τρόπο θα πάμε; (How will we get there?) · ask

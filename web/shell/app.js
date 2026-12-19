@@ -158,6 +158,23 @@ function frame() {
   hs.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(hsTm); hsGo().then(() => hs.blur()); } });
   hs.addEventListener('focus', () => { try { hs.select(); } catch (e) {} });
   hs.addEventListener('blur', () => { const q = inner(); if (q && q.value === hs.value) q.dispatchEvent(new Event('blur')); });
+  // Touch the search box and the last things viewed drop down, newest first (word cards, pages, games, tabs). Kept on this device only.
+  const dd = createEl('div', { cls: 'gq-recent', attr: { role: 'listbox', 'aria-label': 'Recently viewed' } }); document.body.appendChild(dd);
+  const ddHide = () => dd.classList.remove('is-on');
+  const ddShow = () => {
+    if (hs.value.trim() || !G.plugin || !G.plugin.recents) return ddHide();
+    const rs = G.plugin.recents(); if (!rs.length) return ddHide();
+    dd.textContent = ''; const h = document.createElement('div'); h.className = 'gq-recent-h'; h.textContent = 'Recently viewed'; dd.appendChild(h);
+    for (const x of rs) {
+      const b = document.createElement('button'); b.className = 'gq-recent-row'; b.setAttribute('role', 'option');
+      const a = document.createElement('span'); a.textContent = x.l; const k = document.createElement('span'); k.className = 'gq-recent-k'; k.textContent = x.t === 'n' ? (/^Words\//.test(x.k) ? 'word' : 'page') : x.t === 'g' ? 'web' : x.t === 'a' ? 'game' : 'screen';
+      b.append(a, k); b.onclick = () => { ddHide(); hs.blur(); G.plugin.openRecent(x); }; dd.appendChild(b);
+    }
+    const r = hs.getBoundingClientRect(); dd.style.top = (r.bottom + 6) + 'px'; dd.style.left = Math.max(8, r.left) + 'px'; dd.style.width = Math.min(window.innerWidth - 16, Math.max(r.width, 260)) + 'px';
+    dd.classList.add('is-on');
+  };
+  dd.addEventListener('pointerdown', e => e.preventDefault());
+  hs.addEventListener('focus', ddShow); hs.addEventListener('click', ddShow); hs.addEventListener('input', () => { if (hs.value.trim()) ddHide(); else ddShow(); }); hs.addEventListener('blur', () => setTimeout(ddHide, 150));
   G.hsSync = () => {
     const r = wordsBtn(), on = !!(r && r.el && !r.el.classList.contains('gq-hide'));
     document.body.classList.toggle('gq-hsearch', on); hs.hidden = !on;

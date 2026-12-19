@@ -25,7 +25,7 @@ tags: [greek-student, intermediate]
 - A: **Ήθελα να γίνω πιλότος! Μπορούσα να κοιτάζω τα αεροπλάνα για ώρες.** — I wanted to be a pilot! I could watch airplanes for hours.
 - B: **Χα! Εγώ ήθελα να γίνω δασκάλα, και τελικά έγινα!** — Ha! I wanted to be a teacher, and in the end I became one!
 - A: **Μπράβο σου. Μου λείπουν εκείνα τα χρόνια.** — Good for you. I miss those years.
-- B: **Κι εμένα.** — Me too.
+- B: **Και εμένα.** — Me too.
 
 ## After the scene
 

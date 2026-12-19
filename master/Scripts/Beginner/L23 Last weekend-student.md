@@ -123,12 +123,12 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 - B: **Με τη Μαρία. Είδα και τον Νίκο εκεί!** — With Maria. I saw Nikos there too!
 - A: **Αλήθεια; Τι είπε;** — Really? What did he say?
 - B: **Είπε «Γεια σας!» και μετά έφαγε ένα παγωτό.** — He said "Hi!" and then he ate an ice cream.
-- A: **Χα! Κι εσύ; Τι έφαγες;** — Ha! And you? What did you eat?
+- A: **Χα! Και εσύ; Τι έφαγες;** — Ha! And you? What did you eat?
 - B: **Έφαγα ψάρι και ήπια μια μπίρα. Εσύ τι έκανες;** — I ate fish and had a beer. What did you do?
 - A: **Είχα πολλή δουλειά. Την Κυριακή πήγα στην εκκλησία και μετά ήπια έναν καφέ με τη γιαγιά μου.** — I had a lot of work. On Sunday I went to church and then had a coffee with my grandmother.
 - B: **Πώς είναι η γιαγιά σου;** — How's your grandmother?
 - A: **Καλά! Είπε ότι θέλει να σε δει.** — Good! She said she wants to see you.
-- B: **Κι εγώ!** — Me too!
+- B: **Και εγώ!** — Me too!
 
 ## Practice
 

@@ -119,7 +119,7 @@ Make the gesture every time you say the phrase. It helps the phrase stick.
 - A: **Το μεσημέρι κάνω ένα διάλειμμα.** — At midday I take a break.
 - B: **Και το βράδυ;** — And in the evening?
 - A: **Το βράδυ θέλω να κάνω γυμναστική, αλλά δεν μπορώ. Είμαι κουρασμένη!** — In the evening I want to exercise, but I can't. I'm tired!
-- B: **Κι εγώ! Το βράδυ θέλω να διαβάσω, αλλά βλέπω τηλεόραση.** — Me too! In the evening I want to read, but I watch TV.
+- B: **Και εγώ! Το βράδυ θέλω να διαβάσω, αλλά βλέπω τηλεόραση.** — Me too! In the evening I want to read, but I watch TV.
 - A: **Χα! Μπορούμε να κάνουμε γυμναστική μαζί;** — Ha! Can we exercise together?
 - B: **Ναι! Το πρωί μπορώ.** — Yes! I can in the morning.
 - A: **Τέλεια! Πάντα το πρωί!** — Perfect! Always in the morning!

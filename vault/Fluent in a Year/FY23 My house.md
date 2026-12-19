@@ -17,7 +17,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > 1. Η κουζίνα είναι παλιά. Το μπάνιο... πολύ παλιό! — Αλλά κοίτα: μια κόκκινη πόρτα, καινούργια! Ποιος την έβαλε; (The kitchen is old. The bathroom... very old! — But look: a red door, a new one! Who put it there?)
 > 2. Τι χρώμα για τον κήπο; — Πράσινο, φυσικά! Και ο σκύλος... πάλι εδώ! (What color for the garden? — Green, of course! And the dog... here again!)
 > 3. Μαρία! Στο φαρμακείο, στο κέντρο, ήρθε ένα γράμμα για σένα! — Για μένα; Από ποιον; — Από την Αμερική! (Maria! A letter came for you, at the pharmacy in the center! — For me? From whom? — From America!)
-> 4. «Το σπίτι είναι το μέλλον σου, αν το θέλεις. Έχεις το δικαίωμα.» Ελένη. — Κι εσύ; Το θέλεις; — Ναι! Ο στόχος μου: λάδι από τις ελιές μας! ("The house is your future, if you want it. You have the right." Eleni. — And you? Do you want it? — Yes! My goal: oil from our olives!)
+> 4. «Το σπίτι είναι το μέλλον σου, αν το θέλεις. Έχεις το δικαίωμα.» Ελένη. — Και εσύ; Το θέλεις; — Ναι! Ο στόχος μου: λάδι από τις ελιές μας! ("The house is your future, if you want it. You have the right." Eleni. — And you? Do you want it? — Yes! My goal: oil from our olives!)
 > 5. Έγραψα μια λίστα: είτε μένω, είτε φεύγω. — Σοβαρά πράγματα αυτά. Και τι λέει η λίστα; — Ακόμα τίποτα! (I wrote a list: either I stay, or I leave. — That's serious stuff. And what does the list say? — Nothing yet!)
 > 6. Γιαγιά, πώς έφυγε η Ελένη; — Κάποτε, με ένα καράβι, από τον Πειραιά. Και πήρε μαζί της το τρίτο τετράδιο. (Grandma, how did Eleni leave? — Long ago, on a ship, from Piraeus. And she took the third notebook with her.)
 
@@ -52,7 +52,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[φωνή|η φωνή]] **voice** (#482): Τι ωραία φωνή! (What a lovely voice!) · describe
 
 > [!todo]- Thu · day 124 of 300
-> **Today's line:** «Το σπίτι είναι το μέλλον σου, αν το θέλεις. Έχεις το δικαίωμα.» Ελένη. — Κι εσύ; Το θέλεις; — Ναι! Ο στόχος μου: λάδι από τις ελιές μας! ("The house is your future, if you want it. You have the right." Eleni. — And you? Do you want it? — Yes! My goal: oil from our olives!)
+> **Today's line:** «Το σπίτι είναι το μέλλον σου, αν το θέλεις. Έχεις το δικαίωμα.» Ελένη. — Και εσύ; Το θέλεις; — Ναι! Ο στόχος μου: λάδι από τις ελιές μας! ("The house is your future, if you want it. You have the right." Eleni. — And you? Do you want it? — Yes! My goal: oil from our olives!)
 > - [[μέλλον|το μέλλον]] **future** (#487): Το σπίτι είναι το μέλλον σου. (The house is your future.) · start
 > - [[δικαίωμα|το δικαίωμα]] **right (legal)** (#493): Έχεις το δικαίωμα. (You have the right.) · add
 > - [[στόχος|ο στόχος]] **goal, target** (#492): Ο στόχος μου: λάδι! (My goal: oil!) · story

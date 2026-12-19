@@ -16,7 +16,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > [!quote]- The week in six lines
 > 1. Ωχ, το δόντι μου! Πονάω! — Πάλι ποδόσφαιρο και συζήτηση με τον γείτονα; — Όχι! Έφαγα καρύδια! (Ow, my tooth! It hurts! — Football and arguing with the neighbor again? — No! I ate walnuts!)
 > 2. Πάμε, παππού. Πρώτα στην τράπεζα, μετά στο φαρμακείο. — Πονάει το δόντι; Δοκιμάστε αυτό, παππού. — Ευχαριστώ, κορίτσι μου. (Let's go, grandpa. First to the bank, then to the pharmacy. — Does the tooth hurt? Try this, grandpa. — Thank you, my girl.)
-> 3. Έχω κι ένα άλλο πρόβλημα: το σπίτι είναι της Ελένης, όχι δικό μας. — Η κόρη μου είναι δικηγόρος. Μην το ξεχάσετε! — Αντί για φάρμακο, μια δικηγόρος! (I have another problem too: the house is Eleni's, not ours. — My daughter is a lawyer. Don't forget that! — Instead of medicine, a lawyer!)
+> 3. Έχω και ένα άλλο πρόβλημα: το σπίτι είναι της Ελένης, όχι δικό μας. — Η κόρη μου είναι δικηγόρος. Μην το ξεχάσετε! — Αντί για φάρμακο, μια δικηγόρος! (I have another problem too: the house is Eleni's, not ours. — My daughter is a lawyer. Don't forget that! — Instead of medicine, a lawyer!)
 > 4. Παππού, κουρασμένος; — Ένας γέρος σαν εμένα θέλει ύπνο. — Και το σκυλί κοιμάται μαζί σου! (Grandpa, tired? — An old man like me needs sleep. — And the dog sleeps with you!)
 > 5. Η Ελένη είναι ενενήντα χρονών. Σε αυτή την ηλικία, πρέπει να αποφασίσει για το σπίτι. — Και αν δεν αποφασίσει; Είμαστε σε κίνδυνο; — Όχι ακόμα. Γράψτε της. (Eleni is ninety. At this age, she has to decide about the house. — And if she doesn't decide? Are we in danger? — Not yet. Write to her.)
 > 6. Ένα email από την Αμερική! Το μεταφράζω... — «Είμαι η εγγονή της Ελένης. Ειδικά για σένα, μια βιντεοκλήση.» (An email from America! I'm translating it... — "I'm Eleni's granddaughter. Especially for you, a video call.")
@@ -44,7 +44,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[με ενδιαφέρει]] **it interests me** (#617): Με ενδιαφέρει το λάδι. (I'm interested in the oil.) · swap
 
 > [!todo]- Wed · day 153 of 300
-> **Today's line:** Έχω κι ένα άλλο πρόβλημα: το σπίτι είναι της Ελένης, όχι δικό μας. — Η κόρη μου είναι δικηγόρος. Μην το ξεχάσετε! — Αντί για φάρμακο, μια δικηγόρος! (I have another problem too: the house is Eleni's, not ours. — My daughter is a lawyer. Don't forget that! — Instead of medicine, a lawyer!)
+> **Today's line:** Έχω και ένα άλλο πρόβλημα: το σπίτι είναι της Ελένης, όχι δικό μας. — Η κόρη μου είναι δικηγόρος. Μην το ξεχάσετε! — Αντί για φάρμακο, μια δικηγόρος! (I have another problem too: the house is Eleni's, not ours. — My daughter is a lawyer. Don't forget that! — Instead of medicine, a lawyer!)
 > - [[ξεχνάω]] **I forget** (#623): Μην το ξεχάσεις! (Don't forget it!) · start
 > - [[λευκός]] **white** (#619): Ένα λευκό χάπι. (A white pill.) · describe
 > - [[αντί]] **instead of** (#620): Τσάι αντί για καφέ. (Tea instead of coffee.) · change

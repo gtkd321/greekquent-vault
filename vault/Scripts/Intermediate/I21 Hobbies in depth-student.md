@@ -37,7 +37,7 @@ tags: [greek-student, intermediate]
 > - **Ποιο χόμπι θέλεις να ξεκινήσεις;** — What hobby do you want to take up?
 
 > [!tip]- Push it further
-> - Find three things in common with your partner, using Κι εμένα! and Εμένα όχι!
+> - Find three things in common with your partner, using Και εμένα! and Εμένα όχι!
 > - Interview and report: Στη Μαρία αρέσει…, στον Νίκο αρέσουν…
 > - Then and now: Παλιά μου άρεσε…, τώρα μου αρέσει…
 >

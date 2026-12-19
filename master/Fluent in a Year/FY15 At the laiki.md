@@ -19,7 +19,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > 3. Κανείς δεν κάνει λάδι από εκεί πια. — Τότε... έχω ένα σχέδιο! — Σιγά, Μαρία. Είναι σημαντικό. (Nobody makes oil from there anymore. — Then... I have a plan! — Slow down, Maria. This is important.)
 > 4. Μιλάς καλά ελληνικά! — Λίγα! Μαθαίνω. Δώστε μου και φρούτα και λαχανικά, παρακαλώ. (You speak Greek well! — A little! I'm learning. Give me some fruit and vegetables too, please.)
 > 5. Και τώρα για το γλυκό: μήλα, γιαούρτι, ζάχαρη... — Και φέτα; — Φέτα στο γλυκό; Όχι, κορίτσι μου! (And now for the dessert: apples, yogurt, sugar... — And feta? — Feta in the dessert? No, my girl!)
-> 6. Ένα κουλούρι, παρακαλώ. — Ορίστε. Και... με συγχωρείτε, πάρτε κι αυτό. — Μια σελίδα; Από το τετράδιο της Ελένης! (A bread ring, please. — Here you go. And... excuse me, take this too. — A page? From Eleni's notebook!)
+> 6. Ένα κουλούρι, παρακαλώ. — Ορίστε. Και... με συγχωρείτε, πάρτε και αυτό. — Μια σελίδα; Από το τετράδιο της Ελένης! (A bread ring, please. — Here you go. And... excuse me, take this too. — A page? From Eleni's notebook!)
 
 ## This week's words
 
@@ -68,7 +68,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[φέτα|η φέτα]] **feta; slice** (#1410): Και φέτα; Όχι, κορίτσι μου! (And feta? No, my girl!) · story
 
 > [!todo]- Sat · day 78 of 300
-> **Today's line:** Ένα κουλούρι, παρακαλώ. — Ορίστε. Και... με συγχωρείτε, πάρτε κι αυτό. — Μια σελίδα; Από το τετράδιο της Ελένης! (A bread ring, please. — Here you go. And... excuse me, take this too. — A page? From Eleni's notebook!)
+> **Today's line:** Ένα κουλούρι, παρακαλώ. — Ορίστε. Και... με συγχωρείτε, πάρτε και αυτό. — Μια σελίδα; Από το τετράδιο της Ελένης! (A bread ring, please. — Here you go. And... excuse me, take this too. — A page? From Eleni's notebook!)
 > - [[κουλούρι|το κουλούρι]] **bread ring** (#1413): Ένα κουλούρι, παρακαλώ. (A bread ring, please.) · start
 > - [[με συγχωρείτε]] **excuse me** (#359): Με συγχωρείτε, πόσο κάνει; (Excuse me, how much is it?) · ask
 > - [[αξίζει]] **it is worth** (#356): Αξίζει πολύ! (It's well worth it!) · answer

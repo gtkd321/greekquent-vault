@@ -15,7 +15,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 
 > [!quote]- The week in six lines
 > 1. Μια φωτογραφία! Ο παππούς, η γιαγιά... και ποιο είναι το κορίτσι; — Η αδερφή μου, η Ελένη. Γλυκό κορίτσι. (A photo! Grandpa, grandma... and who's the girl? — My sister, Eleni. A sweet girl.)
-> 2. Κι αυτός ο τύπος με το μουστάκι; — Εγώ! — Θεέ μου, παππού! Ήσουν πολύ ωραίος! — Ήμουν; Οπότε τώρα δεν είμαι; (And this guy with the mustache? — Me! — My God, grandpa! You were so handsome! — I was? So now I'm not?)
+> 2. Και αυτός ο τύπος με το μουστάκι; — Εγώ! — Θεέ μου, παππού! Ήσουν πολύ ωραίος! — Ήμουν; Οπότε τώρα δεν είμαι; (And this guy with the mustache? — Me! — My God, grandpa! You were so handsome! — I was? So now I'm not?)
 > 3. Και η Ελένη πού είναι τώρα; — Έφυγε γρήγορα για την Αμερική. Ήρθε πάλι μόνο μία φορά. — Ζει ακόμη; — Ναι! Και όλο γράφει γράμματα. (And where is Eleni now? — She left for America in a hurry. She came back only once. — Is she still alive? — Yes! And she's always writing letters.)
 > 4. Και ποια σχέση έχει η Ελένη με το κλειδί; — Αύριο, παιδιά. Αρκετά για σήμερα. (And what does Eleni have to do with the key? — Tomorrow, kids. Enough for today.)
 > 5. Ένα μικρό δωμάτιο... και πενήντα παλιά γράμματα! — Πενήντα; Θέλεις βοήθεια; — Ναι! Εσύ διάβασε αυτά, εγώ αυτά. (A small room... and fifty old letters! — Fifty? Do you want help? — Yes! You read these, I'll read those.)
@@ -36,7 +36,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[γλυκός]] **sweet** (#373): Είναι πολύ γλυκό κορίτσι. (She's a very sweet girl.) · describe
 
 > [!todo]- Tue · day 56 of 300
-> **Today's line:** Κι αυτός ο τύπος με το μουστάκι; — Εγώ! — Θεέ μου, παππού! Ήσουν πολύ ωραίος! — Ήμουν; Οπότε τώρα δεν είμαι; (And this guy with the mustache? — Me! — My God, grandpa! You were so handsome! — I was? So now I'm not?)
+> **Today's line:** Και αυτός ο τύπος με το μουστάκι; — Εγώ! — Θεέ μου, παππού! Ήσουν πολύ ωραίος! — Ήμουν; Οπότε τώρα δεν είμαι; (And this guy with the mustache? — Me! — My God, grandpa! You were so handsome! — I was? So now I'm not?)
 > - [[τύπος|ο τύπος]] **type, guy** (#160): Ποιος είναι αυτός ο τύπος; (Who is this guy?) · start
 > - [[θεός|ο θεός]] **God, god** (#152): Θεέ μου, είσαι εσύ! (My God, it's you!) · chunk
 > - [[όσο]] **as much as** (#157): Είσαι ωραίος όσο τότε. (You're as handsome as back then.) · describe

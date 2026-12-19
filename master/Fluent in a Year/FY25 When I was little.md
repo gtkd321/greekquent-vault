@@ -18,7 +18,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 > 2. Η Ελένη ήταν σπουδαία. Ήξερε για κάθε σπόρο. — Θέλω να συζητήσουμε γι' αυτήν, γιαγιά. Για όλα. (Eleni was remarkable. She knew about every seed. — I want us to talk about her, grandma. About everything.)
 > 3. Μια χρονιά, η σοδειά ήταν τρελή! Χίλια κιλά ελιές! — Χίλια; Και πού πήγαν όλες; — Λάδι για όλο το χωριό! (One year, the harvest was crazy! A thousand kilos of olives! — A thousand? And where did they all go? — Oil for the whole village!)
 > 4. Εξήγησέ μου: γιατί έφυγε η Ελένη; — Ο άντρας της ήταν άρρωστος. (Explain to me: why did Eleni leave? — Her husband was sick.)
-> 5. Ο σύζυγός της χρειαζόταν γιατρό στην Αμερική. Έκλεισαν το σπίτι και έφυγαν. — Κι εσύ μάζευες τις ελιές της; — Κάθε χρόνο. (Her husband needed a doctor in America. They closed up the house and left. — And you harvested her olives? — Every year.)
+> 5. Ο σύζυγός της χρειαζόταν γιατρό στην Αμερική. Έκλεισαν το σπίτι και έφυγαν. — Και εσύ μάζευες τις ελιές της; — Κάθε χρόνο. (Her husband needed a doctor in America. They closed up the house and left. — And you harvested her olives? — Every year.)
 > 6. Φύτεψα ένα δέντρο για την Ελένη, στην άκρη του χωραφιού. — Ένα δέντρο; Γιατί; — Ψάξε εκεί, και θα καταλάβεις. (I planted a tree for Eleni, at the edge of the field. — A tree? Why? — Look there, and you'll understand.)
 
 ## This week's words
@@ -60,7 +60,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 > - [[δεσποινίς|η δεσποινίς]] **miss (title)** (#545): Δεσποινίς Μαρία! (Miss Maria!) · who
 
 > [!todo]- Fri · day 137 of 300
-> **Today's line:** Ο σύζυγός της χρειαζόταν γιατρό στην Αμερική. Έκλεισαν το σπίτι και έφυγαν. — Κι εσύ μάζευες τις ελιές της; — Κάθε χρόνο. (Her husband needed a doctor in America. They closed up the house and left. — And you harvested her olives? — Every year.)
+> **Today's line:** Ο σύζυγός της χρειαζόταν γιατρό στην Αμερική. Έκλεισαν το σπίτι και έφυγαν. — Και εσύ μάζευες τις ελιές της; — Κάθε χρόνο. (Her husband needed a doctor in America. They closed up the house and left. — And you harvested her olives? — Every year.)
 > - [[κλείνω]] **I close** (#546): Έκλεισαν το σπίτι. (They closed up the house.) · start
 > - [[σύζυγος|ο σύζυγος]] **husband, spouse** (#548): Ο σύζυγός της χρειαζόταν γιατρό. (Her husband needed a doctor.) · who
 > - [[μαζεύω]] **I gather, I pick** (#1447): Μάζευες τις ελιές της; (Did you pick her olives?) · ask

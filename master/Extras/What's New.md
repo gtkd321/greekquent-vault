@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-19b
+> - **Look-ups no longer show junk.** When the free translator is busy or at its daily limit, a look-up now says so instead of showing a stray line of text. Try again in a bit.
+
 > [!tip] 2026-12-19a
 > - **Day 1 starts with I have.** The first cartoon line is now Έχω ένα μάθημα (I have a class), then it turns to you: Έχεις ένα μάθημα; (Do you have a class?). It used to open with the two of us together. Day 1 also drops the words I and you, so it teaches just a, and, and in. The verb already says who.
 > - **Recently viewed.** Touch the search box on Words and the last word cards and screens you opened drop down, newest first. Tap one to go back to it.

@@ -1,5 +1,5 @@
 {
-"release": "2026-12-16c",
+"release": "2026-12-19a",
 "files": {
 ".obsidian/app.json": {
 "sha256": "f99c0a40bb98a4cf0f067ab50a14dc1cbfe91f78ee44047941cf16595c885443",
@@ -42,8 +42,8 @@
 "size": 39095
 },
 ".obsidian/plugins/greekquent-student-layout/apps/storylines.html": {
-"sha256": "1c60a2a55a1f425d36032064af49aeb1224380eebde098f34ee3583482e6c4f1",
-"size": 275840
+"sha256": "9fdf93666f873259a78d0c01e9da8642a858040142dd4672fc8df77d235815d7",
+"size": 275859
 },
 ".obsidian/plugins/greekquent-student-layout/cousins4.json": {
 "sha256": "ff285dd82b11e213c26627e3cc0ee9618d611bd24d5f4839fce6b538a4510f89",
@@ -54,7 +54,7 @@
 "size": 95503
 },
 ".obsidian/plugins/greekquent-student-layout/main.js": {
-"sha256": "56bbd8c3479d36a667c0a36e8f5357ab8413ef50f3adf1e4cb5580a9b3a0262b",
+"sha256": "093c3d176f1bc8c7a85733e7e3494f4c6165949752ed60a1bec9d2155b087acb",
 "size": 874255
 },
 ".obsidian/plugins/greekquent-student-layout/manifest.json": {
@@ -174,8 +174,8 @@
 "size": 7575
 },
 "Extras/What's New.md": {
-"sha256": "258270233f7b57d136acefd6e1c949d56136f11560eb79b6277d953e8eab56f6",
-"size": 85364
+"sha256": "a5fcc532eef6c5efbfe774f771b3fa5f7b3a1c12b5ef86ba8ec3f1913f8b61ea",
+"size": 85627
 },
 "Extras/Word lists/Words 0001-0150.md": {
 "sha256": "270a87b8416f52e2fe5bc2df29fccd7be6b751cacea5a357906f5da98c1c57ba",
@@ -218,8 +218,8 @@
 "size": 10063
 },
 "Fluent in a Year/FY01 Whats in your bag.md": {
-"sha256": "9c39f88221667deb62f7596a1b9b5af1272521ed2dfc01804f4586cdc9c3c037",
-"size": 7898
+"sha256": "184f2920a530977eb7f4cb400f8279582f2703b3a984cf283b5c5ffd1f3795ce",
+"size": 7948
 },
 "Fluent in a Year/FY02 Guest at home.md": {
 "sha256": "733027ce5c407ea9df012511e1029766f70dd4e01d6b3be32a22388284b5a7a9",

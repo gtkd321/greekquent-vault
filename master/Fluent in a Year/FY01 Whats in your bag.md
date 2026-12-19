@@ -16,7 +16,7 @@ One line a day, same people, one scene. Read it from the top each day, then add 
 [Watch this week's story](obsidian://greekquent?open=story&hash=%23d%3D1) as a short cartoon with Greek subtitles, or [play it as a text adventure](obsidian://greekquent?open=story&hash=%23play%26d%3D1) where the scene only moves when you type the right Greek word.
 
 > [!quote]- The week in six lines
-> 1. Εσύ κι εγώ είμαστε σε ένα μάθημα. (You and I are in a class.)
+> 1. Είμαι σε ένα μάθημα. Είσαι σε ένα μάθημα; (I am in a class. Are you in a class?)
 > 2. Τι έχεις; — Έχω το κινητό σου. — Όχι! — Ναι! (What do you have? — I have your phone. — No! — Yes!)
 > 3. Πώς σε λένε, παρακαλώ; — Μαρία. — Ευχαριστώ. (What's your name, please? — Maria. — Thank you.)
 > 4. Γεια! Ορίστε το νερό, το βιβλίο και το κλειδί. (Hi! Here are the water, the book and the key.)
@@ -30,7 +30,7 @@ Five sentences a day, one new word in each. The words are still the next most fr
 **Pattern:** Έχω ___ · Τι έχεις; (I have ___ · What do you have?)
 
 > [!todo]- Mon · day 1 of 300
-> **Today's line:** Εσύ κι εγώ είμαστε σε ένα μάθημα. (You and I are in a class.)
+> **Today's line:** Είμαι σε ένα μάθημα. Είσαι σε ένα μάθημα; (I am in a class. Are you in a class?)
 > - [[ένας, μία, ένα]] **a, one** (#10): Έχω ένα κινητό. (I have a phone.) · start
 > - [[και]] **and** (#2): Έχω ένα κινητό και ένα βιβλίο. (I have a phone and a book.) · add
 > - [[σε]] **in, at, to** (#8): Σε μια τσάντα έχω ένα κινητό και ένα βιβλίο. (In a bag I have a phone and a book.) · where

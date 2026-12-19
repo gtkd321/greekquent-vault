@@ -3,7 +3,7 @@
 // this adds the tutor rules and the key, asks the model, and returns one short reply.
 // Settings (Cloudflare dashboard > Worker > Settings > Variables and Secrets):
 //   GEMINI_KEY  secret, required. From Google AI Studio. Never put it in the app or in this file.
-//   MODEL       optional, default gemini-3.5-flash-lite
+//   MODEL       optional, default gemini-3.5-flash (falls back to gemini-3.5-flash-lite when busy)
 //   ORIGINS     optional, comma list of sites allowed to call this; default https://gtkd321.github.io
 // It stores nothing and receives no names: only the sentence, what the student meant, and the turns of this one chat.
 const RULES = [
@@ -38,14 +38,14 @@ export default {
     if (!sentence) return json({ error: 'empty' }, 400, h);
     const turns = (Array.isArray(b.turns) ? b.turns : []).slice(-MAX_TURNS).map(t => ({ role: t && t.role === 'tutor' ? 'model' : 'user', parts: [{ text: clip(t && t.text, MAX_T) }] })).filter(t => t.parts[0].text);
     const first = { role: 'user', parts: [{ text: 'My sentence: «' + sentence + '»' + (meant ? ' (I meant: ' + meant + ')' : '') }] };
-    const model = env.MODEL || 'gemini-3.5-flash-lite';
+    const model = env.MODEL || 'gemini-3.5-flash', backup = 'gemini-3.5-flash-lite';
+    const ask = m => fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY || '' },
+      body: JSON.stringify({ system_instruction: { parts: [{ text: RULES }] }, contents: [first].concat(turns), generationConfig: { temperature: 0.2, maxOutputTokens: 1500 } }),
+    });
     let r;
-    try {
-      r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY || '' },
-        body: JSON.stringify({ system_instruction: { parts: [{ text: RULES }] }, contents: [first].concat(turns), generationConfig: { temperature: 0.2, maxOutputTokens: 400 } }),
-      });
-    } catch (e) { return json({ error: 'upstream' }, 502, h); }
+    // The larger model is more accurate; when it is busy, the small one answers instead.
+    try { r = await ask(model); if (!r.ok && model !== backup) r = await ask(backup); } catch (e) { try { r = await ask(backup); } catch (e2) { return json({ error: 'upstream' }, 502, h); } }
     if (!r.ok) return json({ error: r.status === 429 ? 'busy' : 'upstream' }, r.status === 429 ? 429 : 502, h);
     let text = '';
     try { const j = await r.json(); text = ((((j.candidates || [])[0] || {}).content || {}).parts || []).map(p => p.text || '').join('').trim(); } catch (e) {}

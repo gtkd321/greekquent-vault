@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-19a
+> - **Day 1 starts with I.** The first cartoon line is now Είμαι σε ένα μάθημα (I am in a class), then it turns to you: Είσαι σε ένα μάθημα; (Are you in a class?). It used to open with the two of us together.
+
 > [!tip] 2026-12-16c
 > - **The day moves on without a reload.** Left open overnight, or asleep in a pocket, the app kept yesterday's cartoon. It now notices the new day when the phone wakes, and on its own while the app is open. Nothing to tap.
 > - **Homework, ready to send.** A new card at the end of Today appears only when there is something to send. It gathers this week's sentences by itself, with no note to open first. Copy puts the whole thing on the clipboard to paste to your teacher; Text it opens a message as before. Sending counts the same 3 φόρα, once a day.

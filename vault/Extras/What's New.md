@@ -2,6 +2,9 @@
 
 Back to [[Today]].
 
+> [!tip] 2026-12-22a
+> - **Looked-up words stay with you.** A word from outside the 1,500 now shows under Mine on Words. Clearing the search no longer loses it. Words you already had saved show up too.
+
 > [!tip] 2026-12-19b
 > - **Look-ups no longer show junk.** When the free translator is busy or at its daily limit, a look-up now says so instead of showing a stray line of text. Try again in a bit.
 
